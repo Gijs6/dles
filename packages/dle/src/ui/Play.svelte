@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { DayData } from '../types.ts';
-	import { sendGuess } from './api.ts';
+	import { fetchBoard, sendGuess } from './api.ts';
 	import { useDle } from './context.ts';
 	import Countdown from './Countdown.svelte';
 	import GuessForm from './GuessForm.svelte';
@@ -28,6 +28,17 @@
 		duplicate: config.text.duplicate,
 		network: 'Er ging iets mis. Probeer het opnieuw.'
 	};
+
+	const refreshed = new Set<string>();
+
+	$effect(() => {
+		const stored = store.board(data.date);
+		if (!stored || stored.status === 'playing' || refreshed.has(stored.date)) return;
+		refreshed.add(stored.date);
+		fetchBoard(stored)
+			.then((board) => store.save(board))
+			.catch(() => {});
+	});
 
 	async function guess(name: string): Promise<boolean> {
 		pending = true;

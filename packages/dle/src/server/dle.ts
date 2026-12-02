@@ -66,6 +66,17 @@ export function createDle<E extends Entry>(def: DleDefinition<E>) {
 		});
 	}
 
+	async function board({ request, cookies }: RequestEvent): Promise<Response> {
+		const { date, guesses } = (await request.json().catch(() => null)) ?? {};
+		if (typeof date !== 'string' || !isStrings(guesses)) return text(400, 'Invalid request');
+		if (!game.isPlayable(date)) return text(404, 'Not Found');
+		const prior = game.resolve(guesses);
+		if (!prior) return text(400, 'Unknown guesses');
+		return json(game.board(date, prior, answerFor(date, cookies)), {
+			headers: { 'cache-control': 'no-store' }
+		});
+	}
+
 	async function image(date: string, slot: string, cookies: Cookies): Promise<Response> {
 		const url = game.isPlayable(date) ? game.imageUrl(answerFor(date, cookies), slot) : null;
 		return url ? images.respond(url, dev) : text(404, 'Not Found');
@@ -83,6 +94,7 @@ export function createDle<E extends Entry>(def: DleDefinition<E>) {
 		const { method } = event.request;
 		const path = event.url.pathname;
 		if (method === 'POST' && path === '/api/guess') return guess(event);
+		if (method === 'POST' && path === '/api/board') return board(event);
 		if (method === 'POST' && path === '/api/dev' && dev) return devAnswer(event);
 		const match = method === 'GET' ? IMAGE_PATH.exec(path) : null;
 		if (match) return image(match[1], match[2], event.cookies);

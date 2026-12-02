@@ -17,6 +17,11 @@ export function sendGuess(board: Board, guess: string): Promise<GuessOutcome> {
 	return post('/api/guess', { date: board.date, guesses, guess }, [409, 422]);
 }
 
+export function fetchBoard(board: Board): Promise<Board> {
+	const guesses = board.guesses.map((g) => g.name);
+	return post('/api/board', { date: board.date, guesses });
+}
+
 export async function setDevAnswer(answer: string | null): Promise<string | null> {
 	const result = await post<{ answer: string | null }>('/api/dev', { answer });
 	return result.answer;
