@@ -1,5 +1,5 @@
 registry: ghcr.io
-runner: dec
+cluster: dupunk.to
 services:
   - name: gemeentle
     image: gijs6/gemeentle
