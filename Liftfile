@@ -1,5 +1,4 @@
+name: dles
+image: gijs6/dles
 registry: ghcr.io
 cluster: dupunk.to
-services:
-  - name: dles
-    image: gijs6/dles

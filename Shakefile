@@ -35,5 +35,5 @@ deploy() {
   [ -f binas.pdf ] || _shake_err "binas.pdf is missing"
   test || _shake_err "tests failed"
   i:version
-  lift deploy dles && echo "Deployed dles"
+  lift deploy && echo "Deployed dles"
 }
