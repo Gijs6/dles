@@ -13,7 +13,7 @@
 	<ul class="home__games">
 		{#each data.games as game (game.id)}
 			<li>
-				<a class="home__game" href="/{game.id}" style:--main={game.main}>
+				<a class="home__game" href={game.href} style:--main={game.main}>
 					<b class="home__name">{game.name}</b>
 					<span class="home__description">{game.description}</span>
 				</a>
