@@ -10,6 +10,16 @@
 	}: { rounds: Round[]; routes: boolean; current?: number } = $props();
 
 	const { t } = useGame();
+
+	const SHORT: [RegExp, string][] = [
+		[/^Intercity direct\b/, 'ICD'],
+		[/^Intercity\b/, 'IC'],
+		[/^Sprinter\b/, 'SPR'],
+		[/^Stoptrein\b/, 'ST']
+	];
+
+	const line = (train: string) =>
+		SHORT.reduce((name, [pattern, short]) => name.replace(pattern, short), train);
 </script>
 
 <ol class="round-list">
@@ -42,19 +52,13 @@
 						)}</span
 					>
 				{/if}
-				{#if routes && round.legs}
-					<ol class="round-list__legs">
-						{#each round.legs as leg, j (j)}
-							<li class="round-list__leg">
-								<span class="round-list__leg-dot" aria-hidden="true"></span>
-								<span
-									><b class="round-list__train">{leg.train}</b>: {leg.from}
-									{leg.departure} → {leg.to}
-									{leg.arrival}</span
-								>
-							</li>
-						{/each}
-					</ol>
+				{#if routes && round.legs?.length}
+					<span class="round-list__route"
+						>{round.legs[0].from}{#each round.legs as leg, j (j)}
+							<span class="round-list__line">{line(leg.train)}</span>
+							<span aria-hidden="true">→</span>
+							{leg.to}{/each}</span
+					>
 				{/if}
 			</span>
 			{#if !open}
@@ -134,31 +138,19 @@
 		color: var(--tone-text);
 	}
 
-	.round-list__legs {
-		margin: 4px 0 0;
-		padding: 0;
-		list-style: none;
+	.round-list__route {
+		margin-top: 2px;
 		font-size: 13px;
 		color: var(--muted);
 	}
 
-	.round-list__leg {
-		display: grid;
-		grid-template-columns: 10px minmax(0, 1fr);
-		gap: 10px;
-		padding: 2px 0;
-	}
-
-	.round-list__train {
+	.round-list__line {
+		display: inline-block;
+		padding: 0 6px;
+		border-radius: 999px;
+		background: var(--divider);
 		font-weight: 600;
 		color: var(--ink);
-	}
-
-	.round-list__leg-dot {
-		width: 8px;
-		height: 8px;
-		margin-top: 5px;
-		border-radius: 50%;
-		background: var(--main-text);
+		white-space: nowrap;
 	}
 </style>

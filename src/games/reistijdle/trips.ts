@@ -9,6 +9,7 @@ import type { Pair, Trip } from '#lib/server/puzzles/estimate.ts';
 const API = 'https://gateway.apiportal.ns.nl/reisinformatie-api/api/v3/trips';
 const GAP_MS = 1500;
 const TUESDAY = 1;
+const WEEKS = 8;
 
 interface NsStop {
 	name: string;
@@ -19,7 +20,7 @@ interface NsStop {
 interface NsLeg {
 	travelType: string;
 	cancelled?: boolean;
-	product?: { number?: string; longCategoryName?: string; categoryCode?: string };
+	product?: { number?: string; longCategoryName?: string; categoryCode?: string; type?: string };
 	origin: NsStop;
 	destination: NsStop;
 }
@@ -36,11 +37,16 @@ const key = (pair: Pair) => `${pair.from}-${pair.to}`;
 
 const clock = (iso: string) => iso.slice(11, 16);
 
-export function midday(from: string): string {
+export function tuesday(from: string): string {
 	let date = addDays(from, 2);
 	while (weekday(date) !== TUESDAY) date = addDays(date, 1);
-	return `${date}T12:00:00`;
+	return date;
 }
+
+const isBus = (leg: NsLeg) =>
+	leg.product?.type === 'BUS' || /bus/i.test(leg.product?.longCategoryName ?? '');
+
+const hasBus = (trip: Trip) => trip.legs.some((l) => /bus/i.test(l.train));
 
 export function fastest(trips: NsTrip[]): Trip | null {
 	const usable = trips.filter(
@@ -63,6 +69,7 @@ export function fastest(trips: NsTrip[]): Trip | null {
 			arrival: clock(l.destination.plannedDateTime),
 			arrivalTrack: l.destination.plannedTrack ?? null
 		}));
+	if (best.legs.some(isBus)) return null;
 	return { minutes: best.plannedDurationInMinutes, legs };
 }
 
@@ -83,7 +90,8 @@ export class TripCache {
 		for (const file of readdirSync(this.dir)) {
 			if (!file.endsWith('.json')) continue;
 			try {
-				this.known.set(file.slice(0, -5), JSON.parse(readFileSync(join(this.dir, file), 'utf8')));
+				const trip: Trip = JSON.parse(readFileSync(join(this.dir, file), 'utf8'));
+				if (!hasBus(trip)) this.known.set(file.slice(0, -5), trip);
 			} catch (err) {
 				report(err, 'trips');
 			}
@@ -98,6 +106,7 @@ export class TripCache {
 		if (!existsSync(file)) return null;
 		try {
 			const trip: Trip = JSON.parse(readFileSync(file, 'utf8'));
+			if (hasBus(trip)) return null;
 			this.known.set(key(pair), trip);
 			return trip;
 		} catch (err) {
@@ -133,10 +142,21 @@ export class TripCache {
 	}
 
 	private async fetch(pair: Pair, apiKey: string): Promise<Trip | null> {
+		let date = tuesday(today());
+		for (let week = 0; week < WEEKS; week++) {
+			const trip = await this.fetchOn(pair, date, apiKey);
+			if (trip) return trip;
+			date = addDays(date, 7);
+			await sleep(GAP_MS);
+		}
+		return null;
+	}
+
+	private async fetchOn(pair: Pair, date: string, apiKey: string): Promise<Trip | null> {
 		const params = new URLSearchParams({
 			fromStation: pair.from,
 			toStation: pair.to,
-			dateTime: midday(today()),
+			dateTime: `${date}T12:00:00`,
 			searchForArrival: 'false'
 		});
 		const response = await fetch(`${API}?${params}`, {
