@@ -75,9 +75,9 @@
 
 {#snippet status()}
 	{#if missed}
-		<Verdict tone="poor" points={score} unit={t.unitStreak} title="{capitalize(t.bad)}!" />
+		<Verdict tone="poor" points={score} unit={t.unitStreak} title="{capitalize(t.bad)}!" final />
 	{:else if done}
-		<Verdict tone="top" points={score} title={t.unitStreak} />
+		<Verdict tone="top" points={score} title={t.unitStreak} final />
 	{:else if last}
 		<Verdict tone="top" points={score} unit={t.unitStreak} title="{capitalize(t.good)}!" />
 	{:else}
@@ -128,6 +128,7 @@
 	{status}
 	{action}
 	{left}
+	{done}
 	archive={puzzleHref(puzzle, `/${t.path.archive}`)}
 	stats={puzzle.key}
 />

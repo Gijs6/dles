@@ -109,6 +109,7 @@
 {#snippet status()}
 	{#if result}
 		<Verdict
+			final
 			tone={result.won ? 'top' : 'poor'}
 			title={result.won ? t.won : t.lost}
 			text={result.won
@@ -178,6 +179,7 @@
 	stage={stageHint ? stage : undefined}
 	{status}
 	{action}
+	{done}
 	left={hasSide ? left : undefined}
 	archive={puzzleHref(puzzle, `/${t.path.archive}`)}
 	stats={puzzle.key}

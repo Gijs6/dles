@@ -236,30 +236,35 @@ a {
 
 .tone-neutral {
 	--tone: var(--main);
+	--tone-strong: var(--main);
 	--tone-soft: var(--card);
 	--tone-text: var(--ink);
 }
 
 .tone-top {
 	--tone: var(--hit);
+	--tone-strong: #237a46;
 	--tone-soft: var(--hit-soft);
 	--tone-text: var(--hit-text);
 }
 
 .tone-good {
 	--tone: #d9a400;
+	--tone-strong: #8a6700;
 	--tone-soft: light-dark(#fdf4d6, #3a3214);
 	--tone-text: light-dark(#8a6700, #f1cd5c);
 }
 
 .tone-fair {
 	--tone: #ee8a2c;
+	--tone-strong: #a8540c;
 	--tone-soft: light-dark(#fdebdb, #3d2a17);
 	--tone-text: light-dark(#a8540c, #f6b072);
 }
 
 .tone-poor {
 	--tone: var(--miss);
+	--tone-strong: var(--miss-strong);
 	--tone-soft: var(--miss-soft);
 	--tone-text: var(--miss-text);
 }

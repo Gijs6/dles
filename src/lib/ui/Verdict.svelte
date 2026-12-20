@@ -9,6 +9,7 @@
 		text = '',
 		points = null,
 		unit = '',
+		final = false,
 		progress
 	}: {
 		tone: Tone;
@@ -16,17 +17,23 @@
 		text?: string;
 		points?: number | null;
 		unit?: string;
+		final?: boolean;
 		progress?: Snippet;
 	} = $props();
 </script>
 
-<div class="verdict tone-{tone}" class:verdict--bare={!title} role="status">
+<div
+	class="verdict tone-{tone}"
+	class:verdict--bare={!title}
+	class:verdict--final={final}
+	role="status"
+>
 	{#if points !== null}
 		<span class="verdict__mark tabular" aria-hidden="true">{points}</span>
 		<span class="visually-hidden">{points} {unit}</span>
 	{:else if tone !== 'neutral'}
 		<span class="verdict__mark"
-			><Icon name={tone === 'poor' ? 'x' : 'check'} size={28} stroke={3.2} /></span
+			><Icon name={tone === 'poor' ? 'x' : 'check'} size={final ? 36 : 28} stroke={3.2} /></span
 		>
 	{/if}
 	{#if title}
@@ -80,6 +87,38 @@
 	.verdict__progress {
 		flex: none;
 		margin-left: auto;
+	}
+
+	.verdict--final {
+		min-height: 96px;
+		padding: 18px 20px;
+		background: var(--tone-strong);
+		color: #fff;
+		box-shadow: var(--shadow-high);
+
+		.verdict__mark,
+		.verdict__title {
+			color: #fff;
+		}
+
+		.verdict__mark {
+			font-size: 44px;
+		}
+
+		.verdict__title {
+			font-size: 24px;
+			line-height: 1.15;
+		}
+
+		.verdict__text {
+			font-size: 16px;
+		}
+
+		.verdict__progress {
+			padding: 7px 10px;
+			border-radius: var(--radius-pill);
+			background: var(--card);
+		}
 	}
 
 	.verdict--bare {

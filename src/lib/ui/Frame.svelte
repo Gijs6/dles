@@ -11,7 +11,8 @@
 		left,
 		archive = null,
 		stats = null,
-		wide = false
+		wide = false,
+		done = false
 	}: {
 		hero: Snippet;
 		stage?: Snippet;
@@ -21,6 +22,7 @@
 		archive?: string | null;
 		stats?: string | null;
 		wide?: boolean;
+		done?: boolean;
 	} = $props();
 
 	const { game, t, href, openHelp, openStats } = useGame();
@@ -63,10 +65,11 @@
 	<div class="frame__hero">{@render hero()}</div>
 	{#if play}
 		<div class="frame__column">
+			{#if done}{@render status?.()}{/if}
 			{#if stage}
 				<div class="frame__stage">{@render stage()}</div>
 			{/if}
-			{@render status?.()}
+			{#if !done}{@render status?.()}{/if}
 			{#if action}
 				<div class="frame__action">{@render action()}</div>
 			{/if}

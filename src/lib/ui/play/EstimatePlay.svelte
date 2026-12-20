@@ -66,7 +66,17 @@
 {/snippet}
 
 {#snippet status()}
-	{#if last && last.points !== null && last.guess !== null && last.actual !== null}
+	{#if done}
+		<Verdict
+			tone={pointsTone(total / rounds.length)}
+			points={total}
+			unit={t.unitPoints}
+			title={t.verdict(Math.round(total / rounds.length))}
+			text="{t.pointsOf(max)} {t.unitPoints}"
+			final
+			{progress}
+		/>
+	{:else if last && last.points !== null && last.guess !== null && last.actual !== null}
 		<Verdict
 			tone={pointsTone(last.points)}
 			points={last.points}
@@ -147,6 +157,7 @@
 	{hero}
 	{status}
 	{action}
+	{done}
 	left={played.length ? left : undefined}
 	archive={puzzleHref(puzzle, `/${t.path.archive}`)}
 	stats={puzzle.key}
