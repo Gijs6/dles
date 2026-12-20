@@ -14,7 +14,6 @@ export const CROPS = 'src/data/binasdle/crops.json';
 export const CACHE = '.cache/binas';
 export const PAGES = `${CACHE}/pages`;
 export const PROPOSALS = `${CACHE}/proposals.json`;
-export const REJECTED = `${CACHE}/rejected.json`;
 
 export function pagePath(page: number): string {
 	return `${PAGES}/p-${String(page - 1).padStart(3, '0')}.jpg`;

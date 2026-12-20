@@ -245,7 +245,7 @@ async function cut() {
 		string,
 		Crop
 	>;
-	if (!Object.keys(crops).length) throw new Error(`${source} has no crops: approve some first`);
+	if (!Object.keys(crops).length) throw new Error(`${source} has no crops`);
 	rmSync(OUT, { recursive: true, force: true });
 	mkdirSync(OUT, { recursive: true });
 	const manifest: Record<
