@@ -7,6 +7,7 @@ export interface Table {
 	id: string;
 	page: number;
 	title: string;
+	subject?: string;
 	path: string[];
 	full: string;
 	parent?: string;
@@ -27,6 +28,11 @@ type Raw = Omit<Table, 'index' | 'main' | 'path' | 'full'>;
 const raw = book.tables as Raw[];
 const byId = new Map(raw.map((t) => [t.id, t]));
 
+function subject(t: Raw): string | undefined {
+	const parent = t.parent ? byId.get(t.parent) : undefined;
+	return t.subject ?? (parent && subject(parent));
+}
+
 function parents(t: Raw): string[] {
 	const parent = t.parent ? byId.get(t.parent) : undefined;
 	return parent ? [...parents(parent), parent.title] : [];
@@ -36,6 +42,7 @@ export const tables: Table[] = raw.map((t, index) => {
 	const path = parents(t);
 	return {
 		...t,
+		subject: subject(t),
 		index,
 		main: /^\d+/.exec(t.id)![0],
 		path,

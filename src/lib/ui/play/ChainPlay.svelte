@@ -1,11 +1,12 @@
 <script lang="ts">
-	import type { Board, ChainView, Day } from '#lib/board.ts';
+	import type { Board, ChainStep, ChainView, Day } from '#lib/board.ts';
 	import type { ChainConfig } from '#lib/config.ts';
 	import Card from '#lib/ui/Card.svelte';
 	import { useGame } from '#lib/ui/context.ts';
 	import DayNav from '#lib/ui/DayNav.svelte';
 	import Frame from '#lib/ui/Frame.svelte';
 	import Icon from '#lib/ui/Icon.svelte';
+	import PuzzleNav from '#lib/ui/PuzzleNav.svelte';
 	import Result from '#lib/ui/Result.svelte';
 	import Verdict from '#lib/ui/Verdict.svelte';
 	import ChainTimeline from './ChainTimeline.svelte';
@@ -13,8 +14,10 @@
 
 	let { day, puzzle, play }: { day: Day; puzzle: ChainConfig; play: Play } = $props();
 
-	const { t, locale, puzzleHref } = useGame();
+	const { game, t, locale, href, puzzleHref } = useGame();
 	const text = $derived(puzzle.text);
+	const more = $derived(text.more ?? t.more);
+	const less = $derived(text.less ?? t.less);
 	const number = $derived(new Intl.NumberFormat(locale));
 
 	const board = $derived(play.board as Board<ChainView>);
@@ -44,31 +47,38 @@
 	$effect(() => play.sync());
 </script>
 
-{#snippet side(name: string, value: number | null)}
-	<div class="chain-play__side">
-		<span class="chain-play__side-name">{name}</span>
-		{#if value === null}
-			<span class="chain-play__side-value chain-play__side-value--hidden" aria-hidden="true">?</span
-			>
-			<span class="visually-hidden">{t.unknown}</span>
-		{:else}
-			<span class="chain-play__side-value">{number.format(value)}</span>
+{#snippet side(step: ChainStep)}
+	<figure class="chain-play__side">
+		{#if step.src}
+			<img class="chain-play__image" src={href(step.src)} alt="" />
 		{/if}
-		<span class="chain-play__side-unit">{text.unit}</span>
-	</div>
+		<figcaption class="chain-play__caption">
+			<span class="chain-play__side-name">{step.name}</span>
+			{#if step.value === null}
+				<span class="chain-play__side-value chain-play__side-value--hidden" aria-hidden="true"
+					>?</span
+				>
+				<span class="visually-hidden">{t.unknown}</span>
+			{:else}
+				<span class="chain-play__side-value">{step.label ?? number.format(step.value)}</span>
+			{/if}
+			{#if text.unit && !step.label}<span class="chain-play__side-unit">{text.unit}</span>{/if}
+		</figcaption>
+	</figure>
 {/snippet}
 
 {#snippet hero()}
 	{#if !day.isToday}<DayNav {day} {puzzle} />{/if}
 	<div class="chain-play__hero">
+		{#if game.puzzles.length > 1}<PuzzleNav current={puzzle.key} date={day.date} />{/if}
 		<h1 class="hero-title chain-play__question">
 			{#each question as part, i (i)}{#if 'name' in part}<b class="chain-play__name">{part.name}</b
 					>{:else}{part.text}{/if}{/each}
 		</h1>
 		<div class="chain-play__sides">
-			{@render side(known.name, known.value)}
+			{@render side(known)}
 			<span class="chain-play__divider" aria-hidden="true"></span>
-			{@render side(current.name, done ? current.value : null)}
+			{@render side(current)}
 		</div>
 	</div>
 {/snippet}
@@ -87,7 +97,7 @@
 
 {#snippet left()}
 	<Card title={done ? t.wholeChain : null} label={t.yourChain}>
-		<ChainTimeline steps={shown} unit={text.unit} fresh={play.fresh} />
+		<ChainTimeline steps={shown} unit={text.unit} {more} {less} fresh={play.fresh} />
 	</Card>
 {/snippet}
 
@@ -109,7 +119,7 @@
 				aria-disabled={play.pending || undefined}
 				onclick={() => play.move('more')}
 			>
-				<Icon name="up" size={20} stroke={2.4} />{t.more}
+				<Icon name="up" size={20} stroke={2.4} />{more}
 			</button>
 			<button
 				type="button"
@@ -117,7 +127,7 @@
 				aria-disabled={play.pending || undefined}
 				onclick={() => play.move('less')}
 			>
-				<Icon name="down" size={20} stroke={2.4} />{t.less}
+				<Icon name="down" size={20} stroke={2.4} />{less}
 			</button>
 		</div>
 	</div>
@@ -166,6 +176,23 @@
 		flex-direction: column;
 		gap: 2px;
 		min-width: 0;
+		margin: 0;
+	}
+
+	.chain-play__caption {
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
+	}
+
+	.chain-play__image {
+		width: min(100%, 320px);
+		aspect-ratio: 1;
+		margin-bottom: 8px;
+		border-radius: var(--radius);
+		background: var(--image-bg);
+		object-fit: cover;
+		object-position: top;
 	}
 
 	.chain-play__side-name {

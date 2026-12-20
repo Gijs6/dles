@@ -49,15 +49,15 @@
 						>{t.offBy(
 							Math.abs((round.guess ?? 0) - (round.actual ?? 0)),
 							(round.guess ?? 0) > (round.actual ?? 0)
-						)}</span
+						)} · {t.actual(round.actual ?? 0)}</span
 					>
 				{/if}
 				{#if routes && round.legs?.length}
 					<span class="round-list__route"
-						>{round.legs[0].from}{#each round.legs as leg, j (j)}
+						><span class="round-list__stop">{round.legs[0].from}</span
+						>{#each round.legs as leg, j (j)}
 							<span class="round-list__line">{line(leg.train)}</span>
-							<span aria-hidden="true">→</span>
-							{leg.to}{/each}</span
+							<span class="round-list__stop">{leg.to}</span>{/each}</span
 					>
 				{/if}
 			</span>
@@ -144,13 +144,38 @@
 		color: var(--muted);
 	}
 
+	.round-list__stop {
+		white-space: nowrap;
+	}
+
 	.round-list__line {
-		display: inline-block;
-		padding: 0 6px;
-		border-radius: 999px;
-		background: var(--divider);
+		display: inline-flex;
+		flex-direction: column;
+		align-items: center;
+		margin: 0 4px;
+		padding: 0 2px;
+		vertical-align: -2px;
+		font-size: 11px;
 		font-weight: 600;
+		line-height: 1.1;
 		color: var(--ink);
 		white-space: nowrap;
+	}
+
+	.round-list__line::after {
+		content: '';
+		align-self: stretch;
+		min-width: 28px;
+		height: 8px;
+		background: var(--main-text);
+		clip-path: polygon(
+			0 3px,
+			calc(100% - 8px) 3px,
+			calc(100% - 8px) 0,
+			100% 50%,
+			calc(100% - 8px) 100%,
+			calc(100% - 8px) 5px,
+			0 5px
+		);
 	}
 </style>

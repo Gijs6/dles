@@ -33,7 +33,7 @@ const ranges = (size: number, last: string) => ({
 });
 
 export function bucketsFor(puzzle: PuzzleConfig): Buckets {
-	if (puzzle.kind === 'guess') {
+	if (puzzle.kind === 'guess' || puzzle.kind === 'order') {
 		const max = puzzle.max;
 		return {
 			labels: [...Array.from({ length: max }, (_, i) => String(i + 1)), '✗'],

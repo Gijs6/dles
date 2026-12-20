@@ -91,7 +91,7 @@ export class TripCache {
 			if (!file.endsWith('.json')) continue;
 			try {
 				const trip: Trip = JSON.parse(readFileSync(join(this.dir, file), 'utf8'));
-				if (!hasBus(trip)) this.known.set(file.slice(0, -5), trip);
+				this.known.set(file.slice(0, -5), trip);
 			} catch (err) {
 				report(err, 'trips');
 			}
@@ -106,7 +106,6 @@ export class TripCache {
 		if (!existsSync(file)) return null;
 		try {
 			const trip: Trip = JSON.parse(readFileSync(file, 'utf8'));
-			if (hasBus(trip)) return null;
 			this.known.set(key(pair), trip);
 			return trip;
 		} catch (err) {
@@ -122,7 +121,8 @@ export class TripCache {
 		try {
 			await mkdir(this.dir, { recursive: true });
 			for (const pair of pairs) {
-				if (this.known.has(key(pair))) continue;
+				const cached = this.known.get(key(pair));
+				if (cached && !hasBus(cached)) continue;
 				try {
 					const trip = await this.fetch(pair, apiKey);
 					if (trip) {

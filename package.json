@@ -37,5 +37,8 @@
 		"#lib/*": "./src/lib/*",
 		"#games/*": "./src/games/*",
 		"#data/*": "./src/data/*"
+	},
+	"dependencies": {
+		"svelte-dnd-action": "^0.9.82"
 	}
 }

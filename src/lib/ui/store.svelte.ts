@@ -34,6 +34,15 @@ export function migrate(days: Record<string, LegacyDay>): Record<string, StoredD
 	return result;
 }
 
+function settle(days: Record<string, StoredDay>, puzzle: PuzzleConfig) {
+	if (puzzle.kind !== 'chain') return days;
+	for (const day of Object.values(days)) {
+		if (day.result) day.result.won = true;
+		if (day.board?.result) day.board.result.won = true;
+	}
+	return days;
+}
+
 function read(key: string): Record<string, StoredDay> {
 	try {
 		const saved = JSON.parse(localStorage.getItem(key) ?? 'null');
@@ -55,10 +64,10 @@ export class PuzzleStore {
 	}
 
 	load() {
-		this.days = read(this.key);
+		this.days = settle(read(this.key), this.puzzle);
 		this.loaded = true;
 		window.addEventListener('storage', (event) => {
-			if (event.key === this.key) this.days = read(this.key);
+			if (event.key === this.key) this.days = settle(read(this.key), this.puzzle);
 		});
 	}
 

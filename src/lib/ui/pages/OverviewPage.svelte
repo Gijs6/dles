@@ -77,12 +77,13 @@
 	</Card>
 	<ul class="overview-page__tiles">
 		{#each tiles as tile (tile.puzzle.key)}
+			{@const { mode, level } = tile.puzzle.variant!}
 			<li>
 				<a class="overview-page__tile" href={puzzleHref(tile.puzzle)}>
 					<span class="overview-page__top">
 						<span class="overview-page__name">
-							<span class="overview-page__mode">{tile.puzzle.variant!.mode}</span>
-							<span class="overview-page__level">{tile.puzzle.variant!.level}</span>
+							{#if level}<span class="overview-page__mode">{mode}</span>{/if}
+							<span class="overview-page__level">{level ?? mode}</span>
 						</span>
 						<span
 							class="overview-page__state overview-page__state--{tile.state}"

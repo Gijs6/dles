@@ -1,7 +1,9 @@
 <script lang="ts">
 	import { untrack } from 'svelte';
+	import config from '#games/binasdle/config.ts';
 	import type { Crop } from '#games/binasdle/crops.ts';
 	import '#lib/ui/base.css';
+	import { themeVars } from '#lib/ui/theme.ts';
 
 	type Entry = { id: string; title: string; page: number; crop: Crop | null; status: string };
 
@@ -67,7 +69,7 @@
 	function keys(event: KeyboardEvent) {
 		if (saving || event.target instanceof HTMLInputElement) return;
 		if (event.key === 'a') save('approved');
-		else if (event.key === 'r') save('rejected');
+		else if (event.key === 'f') save('rejected');
 		else if (event.key === 'ArrowRight') index = Math.min(entries.length - 1, index + 1);
 		else if (event.key === 'ArrowLeft') index = Math.max(0, index - 1);
 		else return;
@@ -78,7 +80,7 @@
 <svelte:head><title>Binasdle crops nakijken</title></svelte:head>
 <svelte:window onkeydown={keys} />
 
-<div class="review">
+<div class="review" style={themeVars(config)}>
 	<aside>
 		<h1>Crops nakijken</h1>
 		<p class="counts tabular">
@@ -121,7 +123,7 @@
 					type="button"
 					class="button button--secondary"
 					disabled={saving}
-					onclick={() => save('rejected')}>Afkeuren (r)</button
+					onclick={() => save('rejected')}>Afkeuren (f)</button
 				>
 				<button
 					type="button"

@@ -7,6 +7,7 @@
 	import ChainPlay from '#lib/ui/play/ChainPlay.svelte';
 	import EstimatePlay from '#lib/ui/play/EstimatePlay.svelte';
 	import GuessPlay from '#lib/ui/play/GuessPlay.svelte';
+	import OrderPlay from '#lib/ui/play/OrderPlay.svelte';
 	import { Play } from '#lib/ui/play/play.svelte.ts';
 	import { settings } from '#lib/ui/settings.svelte.ts';
 
@@ -38,6 +39,8 @@
 		<GuessPlay {day} {puzzle} {play} extra={settings.extraNames} />
 	{:else if puzzle.kind === 'chain'}
 		<ChainPlay {day} {puzzle} {play} />
+	{:else if puzzle.kind === 'order'}
+		<OrderPlay {day} {puzzle} {play} />
 	{:else}
 		<EstimatePlay {day} {puzzle} {play} />
 	{/if}

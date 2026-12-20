@@ -3,7 +3,13 @@
 	import { useGame } from '#lib/ui/context.ts';
 	import Icon from '#lib/ui/Icon.svelte';
 
-	let { steps, unit, fresh }: { steps: ChainStep[]; unit: string; fresh: number } = $props();
+	let {
+		steps,
+		unit,
+		more,
+		less,
+		fresh
+	}: { steps: ChainStep[]; unit: string; more: string; less: string; fresh: number } = $props();
 
 	const { t, locale } = useGame();
 	const number = $derived(new Intl.NumberFormat(locale));
@@ -30,12 +36,14 @@
 			</span>
 			<span class="chain-timeline__what">
 				<span class="chain-timeline__name">{step.name}</span>
-				<span class="chain-timeline__value tabular">{number.format(step.value ?? 0)} {unit}</span>
+				<span class="chain-timeline__value"
+					>{step.label ?? [number.format(step.value ?? 0), unit].filter(Boolean).join(' ')}</span
+				>
 			</span>
 			{#if step.answer}
 				<span class="chain-timeline__answer">
 					<Icon name={step.answer === 'more' ? 'up' : 'down'} size={15} stroke={2.6} />
-					{step.answer === 'more' ? t.more.toLowerCase() : t.less.toLowerCase()}
+					{step.answer === 'more' ? more.toLowerCase() : less.toLowerCase()}
 					<span class="visually-hidden">, {step.correct ? t.good : t.bad}</span>
 				</span>
 			{:else}

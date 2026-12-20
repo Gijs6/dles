@@ -55,7 +55,7 @@
 						class:hint-list__fact--wide={(fact as { wide?: boolean }).wide}
 					>
 						<dt class="hint-list__term">{fact.label}</dt>
-						<dd class="hint-list__value tabular">{@render value(fact)}</dd>
+						<dd class="hint-list__value">{@render value(fact)}</dd>
 					</div>
 				{/each}
 			</dl>

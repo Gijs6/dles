@@ -21,7 +21,7 @@
 	const heading = $derived(
 		!config
 			? t.solvedPerDay
-			: config.kind === 'guess'
+			: config.kind === 'guess' || config.kind === 'order'
 				? t.tries
 				: config.kind === 'chain'
 					? t.chainLengths

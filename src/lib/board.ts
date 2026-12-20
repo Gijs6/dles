@@ -56,6 +56,8 @@ export interface GuessView {
 export interface ChainStep {
 	name: string;
 	value: number | null;
+	label?: string;
+	src?: string;
 	answer: 'more' | 'less' | null;
 	correct: boolean | null;
 }
@@ -90,7 +92,33 @@ export interface EstimateView {
 	rounds: Round[];
 }
 
-export type View = GuessView | ChainView | EstimateView;
+export interface OrderCard {
+	title: string;
+	src?: string;
+}
+
+export interface OrderItem extends OrderCard {
+	id: string;
+}
+
+export interface OrderAnswer extends OrderCard {
+	code: string;
+}
+
+export interface OrderAttempt {
+	order: string[];
+	correct: boolean[];
+}
+
+export interface OrderView {
+	kind: 'order';
+	max: number;
+	items: OrderItem[];
+	attempts: OrderAttempt[];
+	solution: OrderAnswer[] | null;
+}
+
+export type View = GuessView | ChainView | EstimateView | OrderView;
 
 export interface Result {
 	score: number;

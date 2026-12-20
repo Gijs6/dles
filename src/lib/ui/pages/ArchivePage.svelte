@@ -43,15 +43,19 @@
 		}
 		const late = day.finishedOn !== date;
 		const won = day.result.won;
-		const mark =
-			puzzle.kind === 'guess' ? (won ? String(day.result.score) : '✗') : String(day.result.score);
+		const tries = puzzle.kind === 'guess' || puzzle.kind === 'order';
+		const mark = tries && !won ? '✗' : String(day.result.score);
 		const cls = !won ? 'lost' : late ? 'late' : 'won';
 		const what = !won ? t.legend.lost : late ? t.legend.late : t.legend.won;
 		return { cls, label: `${name}, ${what}, ${mark}`, mark };
 	}
 
 	const note = $derived(
-		puzzle.kind === 'guess' ? t.tries : puzzle.kind === 'chain' ? t.chainLengths : t.points
+		puzzle.kind === 'guess' || puzzle.kind === 'order'
+			? t.tries
+			: puzzle.kind === 'chain'
+				? t.chainLengths
+				: t.points
 	);
 </script>
 

@@ -1,6 +1,6 @@
 import type { GameConfig, PuzzleConfig } from '#lib/config.ts';
 import type { Board, ChainStep, ChainView, MoveOutcome } from '#lib/board.ts';
-import { Puzzle } from './puzzle.ts';
+import { Puzzle, type ImageRequest, type ImageResponse } from './puzzle.ts';
 import { PyRandom } from '#lib/server/random.ts';
 
 export interface ChainDef<E> {
@@ -8,11 +8,14 @@ export interface ChainDef<E> {
 	entries: E[];
 	name: (entry: E) => string;
 	value: (entry: E) => number;
+	label?: (entry: E) => string;
+	image?: (entry: E, dev: boolean) => ImageResponse;
 }
 
 const SAMPLE = 24;
 const EMOJI_CAP = 10;
 const MOVES = new Set(['more', 'less']);
+const STEP_IMAGE = /^s(\d{1,4})$/;
 
 export function target(step: number, roll: number): number {
 	const base = 0.12 + 1.5 * 0.86 ** step;
@@ -59,36 +62,29 @@ export class ChainPuzzle<E> extends Puzzle<ChainView> {
 
 	board(date: string, moves: string[]): Board<ChainView> | null {
 		if (!moves.every((m) => MOVES.has(m))) return null;
-		const { name, value } = this.def;
+		const { value } = this.def;
 		const chain = this.sequence(date, moves.length + 2);
-		const steps: ChainStep[] = [
-			{ name: name(chain[0]), value: value(chain[0]), answer: null, correct: null }
-		];
+		const step = (i: number, revealed: boolean) => this.step(date, chain[i], i, revealed);
+		const steps: ChainStep[] = [{ ...step(0, true), answer: null, correct: null }];
 		let missed = false;
 		for (const [i, move] of moves.entries()) {
 			const next = chain[i + 1];
 			if (!next || missed) return null;
 			const diff = value(next) - value(chain[i]);
 			const correct = diff === 0 || (move === 'more') === diff > 0;
-			steps.push({
-				name: name(next),
-				value: value(next),
-				answer: move as 'more' | 'less',
-				correct
-			});
+			steps.push({ ...step(i + 1, true), answer: move as 'more' | 'less', correct });
 			missed = !correct;
 		}
 		const exhausted = moves.length + 1 >= chain.length;
 		const done = missed || exhausted;
 		if (!done) {
-			const next = chain[moves.length + 1];
-			steps.push({ name: name(next), value: null, answer: null, correct: null });
+			steps.push({ ...step(moves.length + 1, false), answer: null, correct: null });
 		}
 		const score = moves.length - (missed ? 1 : 0);
 		const result = done
 			? {
 					score,
-					won: !missed,
+					won: true,
 					label: this.t.inARow(score),
 					emoji:
 						'🟩'.repeat(Math.min(score, EMOJI_CAP)) +
@@ -97,6 +93,22 @@ export class ChainPuzzle<E> extends Puzzle<ChainView> {
 				}
 			: null;
 		return this.assemble(date, moves, { kind: 'chain', steps }, result);
+	}
+
+	image(request: ImageRequest, dev: boolean): ImageResponse {
+		const index = Number(STEP_IMAGE.exec(request.name)?.[1] ?? NaN);
+		const entry = Number.isNaN(index) ? null : this.sequence(request.date, index + 1)[index];
+		return entry && this.def.image ? this.def.image(entry, dev) : null;
+	}
+
+	private step(date: string, entry: E, index: number, revealed: boolean) {
+		const { name, value, label, image } = this.def;
+		return {
+			name: name(entry),
+			value: revealed ? value(entry) : null,
+			...(revealed && label ? { label: label(entry) } : {}),
+			...(image ? { src: this.imagePath(date, `s${index}`) } : {})
+		};
 	}
 
 	move(date: string, moves: string[], input: string): MoveOutcome | null {

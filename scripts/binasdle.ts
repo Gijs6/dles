@@ -48,50 +48,85 @@ async function pixels(page: number) {
 
 type Page = Awaited<ReturnType<typeof pixels>>;
 
-function rowStats(img: Page, y: number, x0 = 0, x1 = img.width) {
-	let ink = 0;
-	let colour = 0;
-	for (let x = x0; x < x1; x++) {
-		const i = (y * img.width + x) * 3;
-		const r = img.data[i];
-		const g = img.data[i + 1];
-		const b = img.data[i + 2];
-		const max = Math.max(r, g, b);
-		const min = Math.min(r, g, b);
-		if (max - min > 45) colour++;
-		else if (max - min < 40 && max < 140) ink++;
-	}
-	const n = x1 - x0;
-	return { ink: ink / n, colour: colour / n };
+const WHITE = 225;
+const MARGIN = 0.04;
+const NOISE = 2;
+const NEAR = 0.005;
+const BAR = 0.93;
+const EDGE = 0.9;
+const STUB = 0.1;
+const RULE = 0.005;
+
+function white(img: Page, x: number, y: number): boolean {
+	const i = (y * img.width + x) * 3;
+	return Math.min(img.data[i], img.data[i + 1], img.data[i + 2]) >= WHITE;
 }
 
-function propose(img: Page, start: number, end: number): Omit<Crop, 'page'> | null {
-	const y0 = Math.round(start * img.height);
-	const y1 = Math.round(end * img.height);
-	const edge = Math.round(img.width * 0.9);
-	const isHeader = (row: number) => rowStats(img, row, edge, img.width - 4).colour > 0.015;
-	const isBlank = (row: number) => {
-		const { ink, colour } = rowStats(img, row);
-		return ink + colour < 0.002;
+function filled(img: Page, y: number, x0: number, x1: number): number {
+	let count = 0;
+	for (let x = x0; x < x1; x++) if (!white(img, x, y)) count++;
+	return count;
+}
+
+function propose(
+	img: Page,
+	start: number,
+	end: number,
+	titled: boolean,
+	min = MIN_HEIGHT
+): Omit<Crop, 'page'> | null {
+	const x0 = Math.round(img.width * MARGIN);
+	const x1 = img.width - x0;
+	const near = Math.round(img.height * NEAR);
+	const isHeader = (y: number) => filled(img, y, 0, img.width) > img.width * BAR;
+	const isEdge = (y: number) => {
+		const left = filled(img, y, 0, x0) >= x0 * EDGE;
+		const right = filled(img, y, x1, img.width) >= x0 * EDGE;
+		return (left && right) || ((left || right) && filled(img, y, x0, x1) < img.width * STUB);
 	};
-	let y = y0;
-	while (y < y1 && (isHeader(y) || isBlank(y))) y++;
-	let bottom = y1 - 1;
-	while (bottom > y) {
-		const { ink, colour } = rowStats(img, bottom);
-		if (ink >= 0.002 || colour >= 0.004) break;
-		bottom--;
-	}
-	if ((bottom - y) / img.height < MIN_HEIGHT) return null;
-	let left = img.width;
-	let right = 0;
-	for (let yy = y; yy <= bottom; yy += 2) {
-		if (isHeader(yy)) continue;
-		for (let x = 0; x < img.width; x++) {
-			const i = (yy * img.width + x) * 3;
-			if (Math.max(img.data[i], img.data[i + 1], img.data[i + 2]) < 200) {
-				if (x < left) left = x;
-				if (x > right) right = x;
+	const isBreak = (y: number) => isHeader(y) || isEdge(y);
+	const isBlank = (y: number) => filled(img, y, x0, x1) <= NOISE;
+	const y1 = Math.round(end * img.height);
+	const skipEmpty = (y: number) => {
+		for (;;) {
+			while (y < y1 && (isBreak(y) || isBlank(y))) y++;
+			let ahead = y;
+			while (ahead < Math.min(y1, y + near) && !isBreak(ahead)) ahead++;
+			if (ahead >= Math.min(y1, y + near)) return y;
+			y = ahead;
+		}
+	};
+	let top = skipEmpty(Math.round(start * img.height));
+	const block = (y: number) => {
+		while (y < y1 && !isBlank(y) && !isBreak(y)) y++;
+		return y;
+	};
+	const skipRules = (y: number) => {
+		while (y < y1 && block(y) - y < img.height * RULE) y = skipEmpty(block(y));
+		return y;
+	};
+	if (titled) top = skipRules(skipEmpty(block(skipRules(top))));
+	let stop = top;
+	while (stop < y1 && !isBreak(stop)) stop++;
+	let bottom = stop - 1;
+	let gap = bottom;
+	while (gap > stop - near && !isBlank(gap)) gap--;
+	if (isBlank(gap)) bottom = gap;
+	while (bottom > top && isBlank(bottom)) bottom--;
+	if (bottom <= top || (bottom - top) / img.height < min) return null;
+	let left = x1;
+	let right = x0;
+	for (let y = top; y <= bottom; y++) {
+		for (let x = x0; x < left; x++) {
+			if (!white(img, x, y)) {
+				left = x;
+				break;
+			}
+		}
+		for (let x = x1 - 1; x > right; x--) {
+			if (!white(img, x, y)) {
+				right = x;
+				break;
 			}
 		}
 	}
@@ -99,7 +134,7 @@ function propose(img: Page, start: number, end: number): Omit<Crop, 'page'> | nu
 	const pad = 14;
 	const clamp = (v: number, max: number) => Math.min(max, Math.max(0, v));
 	return {
-		top: clamp(y - pad, img.height) / img.height,
+		top: clamp(top - pad, img.height) / img.height,
 		bottom: clamp(bottom + pad, img.height) / img.height,
 		left: clamp(left - pad, img.width) / img.width,
 		right: clamp(right + pad, img.width) / img.width
@@ -126,7 +161,11 @@ async function proposeAll() {
 			.filter((t) => t.page === table.page && (t.offset ?? 0) > start)
 			.map((t) => t.offset ?? 0)
 			.sort((a, b) => a - b)[0];
-		const crop = propose(img, start, next ?? 1);
+		const end = next ?? 1;
+		const crop =
+			propose(img, start, end, /[A-Z]\d+$/.test(table.id)) ??
+			propose(img, start, end, false) ??
+			propose(img, start, end, false, 0);
 		proposals[table.id] = crop
 			? {
 					page: table.page,
@@ -206,6 +245,7 @@ async function cut() {
 		string,
 		Crop
 	>;
+	if (!Object.keys(crops).length) throw new Error(`${source} has no crops: approve some first`);
 	rmSync(OUT, { recursive: true, force: true });
 	mkdirSync(OUT, { recursive: true });
 	const manifest: Record<

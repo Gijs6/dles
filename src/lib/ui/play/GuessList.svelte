@@ -43,7 +43,7 @@
 								{guess.value}
 							{/if}
 						</span>
-						<span class="guess-list__meta tabular">
+						<span class="guess-list__meta">
 							{#if guess.outcome === 'partial'}
 								<span class="guess-list__partial">{t.partial}</span>
 							{:else}

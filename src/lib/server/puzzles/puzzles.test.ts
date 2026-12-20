@@ -3,6 +3,7 @@ import { defineGame, type PuzzleConfig } from '#lib/config.ts';
 import { ChainPuzzle } from './chain.ts';
 import { EstimatePuzzle, points } from './estimate.ts';
 import { GuessPuzzle } from './guess.ts';
+import { OrderPuzzle } from './order.ts';
 
 const guessConfig: PuzzleConfig = {
 	key: '',
@@ -111,8 +112,75 @@ describe('chain puzzle', () => {
 		const right = (i: number) => (seq[i + 1].value > seq[i].value ? 'more' : 'less');
 		const wrong = (i: number) => (right(i) === 'more' ? 'less' : 'more');
 		const board = chain.board('2026-12-12', [right(0), right(1), wrong(2)])!;
-		expect(board.result).toMatchObject({ score: 2 });
+		expect(board.result).toMatchObject({ score: 2, won: true });
 		expect(chain.board('2026-12-12', [wrong(0), right(1)])).toBeNull();
+	});
+
+	it('shows a label instead of the value once a step is known', () => {
+		const labelled = new ChainPuzzle(game, chainConfig, { ...chain.def, label: (e) => e.name });
+		const view = labelled.board('2026-12-12', [])!.view;
+		if (view.kind !== 'chain') throw new Error('wrong view');
+		expect(view.steps[0].label).toBe(view.steps[0].name);
+		expect(view.steps[1].label).toBeUndefined();
+	});
+});
+
+describe('order puzzle', () => {
+	const orderConfig: PuzzleConfig = {
+		key: '',
+		id: 'test-order',
+		variant: null,
+		kind: 'order',
+		max: 3,
+		countdown: '',
+		text: { question: '', submit: '', duplicate: '', reveal: '' }
+	};
+	const items = ['a', 'b', 'c', 'd'];
+	const order = new OrderPuzzle(game, orderConfig, {
+		items: () => items,
+		title: (e) => e,
+		code: (e) => e.toUpperCase()
+	});
+	const date = '2026-12-12';
+	const ids = () => {
+		const view = order.board(date, [])!.view;
+		if (view.kind !== 'order') throw new Error('wrong view');
+		return view.items;
+	};
+	const solution = () => items.map((item) => ids().find((i) => i.title === item)!.id).join(',');
+
+	it('shows the items shuffled and hides the solution', () => {
+		const view = order.board(date, [])!.view;
+		if (view.kind !== 'order') throw new Error('wrong view');
+		expect(view.items.map((i) => i.title)).not.toEqual(items);
+		expect(view.solution).toBeNull();
+	});
+
+	it('marks the items in the right place', () => {
+		const shown = ids().map((i) => i.id);
+		const right = solution().split(',');
+		const swapped = [right[1], right[0], right[2], right[3]].join(',');
+		const first = order.move(date, [], swapped)!;
+		expect(first.error).toBeNull();
+		const view = first.board.view;
+		if (view.kind !== 'order') throw new Error('wrong view');
+		expect(view.attempts[0].correct).toEqual([false, false, true, true]);
+		expect(shown).toHaveLength(4);
+		const second = order.move(date, first.board.moves, solution())!;
+		expect(second.board.result).toMatchObject({ won: true, label: '2/3', emoji: '🟥🟩⬛' });
+		const done = second.board.view;
+		if (done.kind !== 'order') throw new Error('wrong view');
+		expect(done.solution?.map((s) => s.code)).toEqual(['A', 'B', 'C', 'D']);
+	});
+
+	it('rejects broken, repeated and extra attempts', () => {
+		expect(order.move(date, [], '0,1,2')!.error).toBe('invalid');
+		expect(order.move(date, [], '0,0,1,2')!.error).toBe('invalid');
+		expect(order.move(date, ['0,1,2,3'], '0,1,2,3')!.error).toBe('duplicate');
+		expect(order.board(date, [solution(), '0,1,2,3'])).toBeNull();
+		const right = solution().split(',');
+		const wrong = [1, 2, 3].map((k) => [...right.slice(k), ...right.slice(0, k)].join(','));
+		expect(order.board(date, wrong)?.result).toMatchObject({ won: false, label: 'X/3' });
 	});
 });
 

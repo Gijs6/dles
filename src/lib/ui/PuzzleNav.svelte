@@ -10,7 +10,7 @@
 	const rows = $derived.by(() => {
 		const out: { label: string; puzzles: PuzzleConfig[] }[] = [];
 		for (const p of game.puzzles) {
-			const row = p.variant!.mode;
+			const row = p.variant!.level ? p.variant!.mode : '';
 			if (out.at(-1)?.label !== row) out.push({ label: row, puzzles: [] });
 			out.at(-1)!.puzzles.push(p);
 		}
@@ -20,8 +20,14 @@
 
 <nav class="puzzle-nav" aria-label={t.puzzles}>
 	{#each rows as row (row.label)}
-		<div class="puzzle-nav__row" role="group" aria-labelledby="puzzle-nav-{row.label}">
-			<span class="puzzle-nav__label" id="puzzle-nav-{row.label}">{row.label}</span>
+		<div
+			class="puzzle-nav__row"
+			role="group"
+			aria-labelledby={row.label ? `puzzle-nav-${row.label}` : undefined}
+		>
+			{#if row.label}
+				<span class="puzzle-nav__label" id="puzzle-nav-{row.label}">{row.label}</span>
+			{/if}
 			{#each row.puzzles as p (p.key)}
 				{@const result = stores[p.key]?.day(date)?.result}
 				<a
@@ -30,7 +36,7 @@
 					class:puzzle-nav__link--current={p.key === current}
 					aria-current={p.key === current ? 'page' : undefined}
 				>
-					{p.variant!.level}
+					{p.variant!.level ?? p.variant!.mode}
 					{#if result}
 						<span class="marker puzzle-nav__result {result.won ? 'tone-top' : 'tone-poor'}"
 							><Icon name={result.won ? 'check' : 'x'} size={12} stroke={3.4} /></span
@@ -52,6 +58,7 @@
 
 	.puzzle-nav__row {
 		display: flex;
+		flex-wrap: wrap;
 		align-items: center;
 		gap: 6px;
 	}
