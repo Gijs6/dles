@@ -115,9 +115,9 @@
 		}
 
 		.verdict__progress {
-			--dot-edge: 0 0 0 2px #fff;
-			--dot-empty: rgba(255, 255, 255, 0.3);
-			--dot-ring: transparent;
+			padding: 8px 10px;
+			border-radius: var(--radius-pill);
+			background: var(--chip);
 		}
 	}
 
