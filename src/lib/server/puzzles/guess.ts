@@ -46,7 +46,7 @@ export interface GuessDef<E> {
 	answerLabel?: (entry: E) => string;
 	normalize?: (value: string) => string;
 	input?: 'search' | 'code';
-	search?: (query: string, extra: boolean) => Suggestion[];
+	search?: (query: string) => Suggestion[];
 	choices?: (answer: E, date: string) => E[];
 	judge?: (guess: E, answer: E) => Judgement;
 	guessSrc?: (entry: E, date: string) => string;
@@ -99,8 +99,8 @@ export class GuessPuzzle<E> extends Puzzle<GuessView> {
 		return this.def.entries.map((e) => this.def.value(e));
 	}
 
-	search(query: string, extra: boolean): Suggestion[] | null {
-		return this.def.search?.(query, extra) ?? null;
+	search(query: string): Suggestion[] | null {
+		return this.def.search?.(query) ?? null;
 	}
 
 	findAnswer(name: string): string | null {

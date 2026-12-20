@@ -1,12 +1,10 @@
 <script lang="ts">
-	import { settings } from '#lib/ui/settings.svelte.ts';
-
 	let { data }: { data: { name: string; cldr: string | null } } = $props();
 </script>
 
 <div class="unicode-name" role="group" aria-label="The character to pick">
 	<p class="unicode-name__name">{data.name}</p>
-	{#if settings.extraNames && data.cldr && data.cldr.toUpperCase() !== data.name}
+	{#if data.cldr && data.cldr.toUpperCase() !== data.name}
 		<p class="unicode-name__cldr">{data.cldr}</p>
 	{/if}
 </div>

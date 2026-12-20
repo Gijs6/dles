@@ -4,8 +4,6 @@ export const LOCALES: Record<Lang, string> = { nl: 'nl-NL', en: 'en-GB' };
 
 const nl = {
 	path: { day: 'dag', archive: 'archief' },
-	help: 'Hulp',
-	howTo: (name: string) => `Hoe speel je ${name}?`,
 	stats: 'Statistieken',
 	archive: 'Archief',
 	close: 'Sluiten',
@@ -109,8 +107,6 @@ export type Strings = typeof nl;
 
 const en: Strings = {
 	path: { day: 'day', archive: 'archive' },
-	help: 'Help',
-	howTo: (name) => `How to play ${name}`,
 	stats: 'Statistics',
 	archive: 'Archive',
 	close: 'Close',

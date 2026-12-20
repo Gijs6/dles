@@ -9,7 +9,6 @@
 	import GuessPlay from '#lib/ui/play/GuessPlay.svelte';
 	import OrderPlay from '#lib/ui/play/OrderPlay.svelte';
 	import { Play } from '#lib/ui/play/play.svelte.ts';
-	import { settings } from '#lib/ui/settings.svelte.ts';
 
 	let { puzzle, day }: { puzzle: PuzzleConfig; day: Day } = $props();
 
@@ -36,7 +35,7 @@
 
 {#key `${puzzle.key}:${day.date}`}
 	{#if puzzle.kind === 'guess'}
-		<GuessPlay {day} {puzzle} {play} extra={settings.extraNames} />
+		<GuessPlay {day} {puzzle} {play} />
 	{:else if puzzle.kind === 'chain'}
 		<ChainPlay {day} {puzzle} {play} />
 	{:else if puzzle.kind === 'order'}

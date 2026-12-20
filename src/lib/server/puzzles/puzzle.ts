@@ -89,7 +89,7 @@ export abstract class Puzzle<V extends View = View> {
 		return null;
 	}
 
-	search(_query: string, _extra: boolean): Suggestion[] | null {
+	search(_query: string): Suggestion[] | null {
 		return null;
 	}
 

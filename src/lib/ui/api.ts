@@ -29,10 +29,9 @@ export function fetchMove(base: string, board: Board, input: string): Promise<Mo
 export async function fetchSuggestions(
 	base: string,
 	puzzle: string,
-	query: string,
-	extra: boolean
+	query: string
 ): Promise<Suggestion[]> {
-	const params = new URLSearchParams({ puzzle, q: query, extra: extra ? '1' : '0' });
+	const params = new URLSearchParams({ puzzle, q: query });
 	const response = await fetch(`${base}/api/search?${params}`);
 	return response.ok ? response.json() : [];
 }

@@ -27,7 +27,7 @@
 		done?: boolean;
 	} = $props();
 
-	const { game, t, href, openHelp, openStats } = useGame();
+	const { game, t, href, openStats } = useGame();
 
 	const play = $derived(!!(stage || status || action));
 	const split = $derived(play && !!left);
@@ -49,15 +49,6 @@
 <header class="frame__header" class:frame__header--wide={roomy}>
 	<a class="frame__name" href={href('/')}>{game.name}</a>
 	<nav class="frame__nav" aria-label={t.options}>
-		<button
-			type="button"
-			class="frame__tool"
-			aria-label={t.help}
-			aria-haspopup="dialog"
-			onclick={openHelp}
-		>
-			<Icon name="help" size={22} stroke={2} />
-		</button>
 		<button
 			type="button"
 			class="frame__tool"

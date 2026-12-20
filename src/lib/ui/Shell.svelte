@@ -8,7 +8,6 @@
 	import DevPanel from './DevPanel.svelte';
 	import Dialog from './Dialog.svelte';
 	import StatsView from './StatsView.svelte';
-	import { settings } from './settings.svelte.ts';
 	import { clearLegacyStorage, PuzzleStore } from './store.svelte.ts';
 	import { favicon, themeVars } from './theme.ts';
 
@@ -26,7 +25,6 @@
 		children: Snippet;
 	} = $props();
 
-	let helpOpen = $state(false);
 	let statsOpen = $state(false);
 	let statsFor = $state<string | null>(null);
 	let devOpen = $state(false);
@@ -45,7 +43,6 @@
 			href,
 			puzzleHref: (puzzle: PuzzleConfig, path = '') =>
 				href(`${puzzle.key ? `/${puzzle.key}` : ''}${path}`),
-			openHelp: () => (helpOpen = true),
 			openStats: (puzzle) => {
 				statsFor = puzzle;
 				statsOpen = true;
@@ -54,12 +51,9 @@
 	});
 	setGameContext(context);
 
-	const Help = $derived(ui.help);
-
 	onMount(() => {
 		for (const store of Object.values(context.stores)) store.load();
 		clearLegacyStorage(game.legacyStorageKeys);
-		settings.load();
 	});
 </script>
 
@@ -76,10 +70,6 @@
 </svelte:head>
 
 {@render children()}
-
-<Dialog bind:open={helpOpen} title={context.t.howTo(game.name)} close={context.t.close}>
-	<Help />
-</Dialog>
 
 <Dialog bind:open={statsOpen} title={context.t.stats} close={context.t.close}>
 	<StatsView puzzle={statsFor} />

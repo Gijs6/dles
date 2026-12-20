@@ -129,22 +129,20 @@ function judge(guess: Char, answer: Char): Judgement {
 	};
 }
 
-function searchPool(level: Level, query: string, extra: boolean): Suggestion[] {
+function searchPool(level: Level, query: string): Suggestion[] {
 	const q = normalize(query);
 	if (q.length < 2) return [];
 	const starts: Char[] = [];
 	const contains: Char[] = [];
 	for (const c of pool(level)) {
-		const keys = [c.name, ...(extra && c.cldr ? [c.cldr] : []), ...(c.aliases ?? [])].map(
-			normalize
-		);
+		const keys = [c.name, ...(c.cldr ? [c.cldr] : []), ...(c.aliases ?? [])].map(normalize);
 		if (keys.some((k) => k.startsWith(q))) starts.push(c);
 		else if (keys.some((k) => k.includes(q))) contains.push(c);
 		if (starts.length >= SEARCH_LIMIT) break;
 	}
 	return [...starts, ...contains]
 		.slice(0, SEARCH_LIMIT)
-		.map((c) => ({ value: c.name, extra: extra ? c.cldr : null }));
+		.map((c) => ({ value: c.name, extra: c.cldr }));
 }
 
 function namePuzzle(puzzle: PuzzleConfig): GuessPuzzle<Char> {
@@ -154,7 +152,7 @@ function namePuzzle(puzzle: PuzzleConfig): GuessPuzzle<Char> {
 		entries: pool(level),
 		answer: (date) => day(date).answers.get(puzzle.key)!,
 		value: (c) => c.name,
-		search: (query, extra) => searchPool(level, query, extra),
+		search: (query) => searchPool(level, query),
 		judge,
 		guessSrc: (c, date) => imagePath(puzzle.key, date, `g${c.cp.toString(16)}.svg`),
 		hero: (_answer, stage) =>

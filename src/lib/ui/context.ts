@@ -6,7 +6,6 @@ import type { PuzzleStore } from './store.svelte.ts';
 export type Components = Record<string, Component<{ data: any }>>;
 
 export interface GameUi {
-	help: Component;
 	components?: Components;
 }
 
@@ -21,7 +20,6 @@ export interface GameContext {
 	href: (path: string) => string;
 	puzzleHref: (puzzle: PuzzleConfig, path?: string) => string;
 	openStats: (puzzle: string | null) => void;
-	openHelp: () => void;
 }
 
 const KEY = Symbol('game');

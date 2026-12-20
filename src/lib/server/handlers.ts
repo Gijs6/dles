@@ -175,7 +175,7 @@ async function move(event: RequestEvent): Promise<Response> {
 function search(event: RequestEvent): Response {
 	const params = event.url.searchParams;
 	const puzzle = puzzleOf(event.params.game ?? '', params.get('puzzle') ?? '');
-	const results = puzzle?.search(params.get('q') ?? '', params.get('extra') === '1');
+	const results = puzzle?.search(params.get('q') ?? '');
 	if (!results) return text(404, 'Not Found');
 	return json(results, { headers: { 'cache-control': 'public, max-age=3600' } });
 }

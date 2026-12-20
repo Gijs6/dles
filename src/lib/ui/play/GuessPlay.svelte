@@ -19,8 +19,7 @@
 	import NameMask from './NameMask.svelte';
 	import type { Play } from './play.svelte.ts';
 
-	let { day, puzzle, play, extra }: { day: Day; puzzle: GuessConfig; play: Play; extra: boolean } =
-		$props();
+	let { day, puzzle, play }: { day: Day; puzzle: GuessConfig; play: Play } = $props();
 
 	const { game, t, base, names, puzzleHref } = useGame();
 	const text = $derived(puzzle.text);
@@ -70,9 +69,7 @@
 		const list = names[puzzle.key];
 		if (list) return (q) => suggest(list, q, guessed).map((value) => ({ value }));
 		return async (q) =>
-			(await fetchSuggestions(base, puzzle.key, q, extra)).filter(
-				(s) => !guessed.includes(s.value)
-			);
+			(await fetchSuggestions(base, puzzle.key, q)).filter((s) => !guessed.includes(s.value));
 	});
 
 	$effect(() => play.sync());

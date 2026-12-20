@@ -1,6 +1,5 @@
 <script lang="ts" module>
 	export const PATHS = {
-		help: '<circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 1 1 3.4 2.4c-.6.3-1 .8-1 1.5v.4"/><circle cx="12" cy="17" r=".6" fill="currentColor"/>',
 		stats: '<path d="M5 19V11M12 19V5M19 19v-6"/>',
 		archive: '<rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/>',
 		x: '<path d="M7 7l10 10M17 7L7 17"/>',
