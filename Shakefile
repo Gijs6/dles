@@ -24,7 +24,8 @@ build() {
 data() {
   case "${1:-}" in
     stations) npm run data:stations ;;
-    *) _shake_err "usage: shake $TARGET <stations>" ;;
+    unicodle) npm run data:unicodle ;;
+    *) _shake_err "usage: shake $TARGET <stations|unicodle>" ;;
   esac
 }
 

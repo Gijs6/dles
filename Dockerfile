@@ -20,6 +20,7 @@ ENV HOST_HEADER=x-forwarded-host
 ENV DATA_DIR=/data
 COPY --from=build /app/build build
 COPY --from=build /app/package.json package.json
+COPY src/data/unicodle data/unicodle
 RUN mkdir -p /data
 VOLUME ["/data"]
 EXPOSE 4000

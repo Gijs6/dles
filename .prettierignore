@@ -2,4 +2,5 @@ package-lock.json
 **/.svelte-kit
 **/build
 .data
+src/data/unicodle
 src/data/*.json
