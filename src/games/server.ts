@@ -1,0 +1,6 @@
+import type { Puzzle } from '#lib/server/puzzles/puzzle.ts';
+import gemeentle from './gemeentle/server.ts';
+
+export const PUZZLES: Record<string, Puzzle[]> = {
+	gemeentle,
+};

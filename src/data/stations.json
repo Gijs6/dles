@@ -1,0 +1,1764 @@
+{
+	"source": "https://dashboards.ns.nl/reizigersgedrag",
+	"year": 2025,
+	"metric": "In- en uitstappers per gemiddelde werkdag in NS-treinen",
+	"stations": [
+		{
+			"code": "HT",
+			"name": "'s-Hertogenbosch",
+			"lat": 51.6908164541108,
+			"lon": 5.29376542767079,
+			"reizigers": 40902
+		},
+		{
+			"code": "HTO",
+			"name": "'s-Hertogenbosch  Oost",
+			"lat": 51.7005119711507,
+			"lon": 5.3178467634544,
+			"reizigers": 1053
+		},
+		{
+			"code": "AC",
+			"name": "Abcoude",
+			"lat": 52.2788999996516,
+			"lon": 4.976799999648,
+			"reizigers": 1966
+		},
+		{
+			"code": "AKM",
+			"name": "Akkrum",
+			"lat": 53.047599999878,
+			"lon": 5.84279999958396,
+			"reizigers": 668
+		},
+		{
+			"code": "AMR",
+			"name": "Alkmaar",
+			"lat": 52.6378000002333,
+			"lon": 4.74090000028221,
+			"reizigers": 15233
+		},
+		{
+			"code": "AMRN",
+			"name": "Alkmaar Noord",
+			"lat": 52.6438000002541,
+			"lon": 4.76389999957678,
+			"reizigers": 3507
+		},
+		{
+			"code": "AML",
+			"name": "Almelo",
+			"lat": 52.3571999996504,
+			"lon": 6.65580000000488,
+			"reizigers": 6334
+		},
+		{
+			"code": "AMRI",
+			"name": "Almelo de Riet",
+			"lat": 52.3424000001312,
+			"lon": 6.66629999959703,
+			"reizigers": 180
+		},
+		{
+			"code": "ALMB",
+			"name": "Almere Buiten",
+			"lat": 52.3944999998667,
+			"lon": 5.27830000030894,
+			"reizigers": 4884
+		},
+		{
+			"code": "ALM",
+			"name": "Almere Centrum",
+			"lat": 52.3751999996125,
+			"lon": 5.21889999991517,
+			"reizigers": 20321
+		},
+		{
+			"code": "ALMM",
+			"name": "Almere Muziekwijk",
+			"lat": 52.3675999998044,
+			"lon": 5.19060000029748,
+			"reizigers": 4332
+		},
+		{
+			"code": "ALMO",
+			"name": "Almere Oostvaarders",
+			"lat": 52.4029409450488,
+			"lon": 5.29947131030612,
+			"reizigers": 3534
+		},
+		{
+			"code": "ALMP",
+			"name": "Almere Parkwijk",
+			"lat": 52.376999999651,
+			"lon": 5.24449999964213,
+			"reizigers": 1943
+		},
+		{
+			"code": "AMPO",
+			"name": "Almere Poort",
+			"lat": 52.3600394738945,
+			"lon": 5.174552858545,
+			"reizigers": 5669
+		},
+		{
+			"code": "APN",
+			"name": "Alphen aan den Rijn",
+			"lat": 52.1243000004558,
+			"lon": 4.65779999933552,
+			"reizigers": 9146
+		},
+		{
+			"code": "AMF",
+			"name": "Amersfoort Centraal",
+			"lat": 52.1534999999817,
+			"lon": 5.37390000012637,
+			"reizigers": 35465
+		},
+		{
+			"code": "AMFS",
+			"name": "Amersfoort Schothorst",
+			"lat": 52.1755000004529,
+			"lon": 5.40489999955956,
+			"reizigers": 5173
+		},
+		{
+			"code": "AVAT",
+			"name": "Amersfoort Vathorst",
+			"lat": 52.1921999999785,
+			"lon": 5.43340000046283,
+			"reizigers": 3722
+		},
+		{
+			"code": "ASA",
+			"name": "Amsterdam Amstel",
+			"lat": 52.34590000045,
+			"lon": 4.91800000034269,
+			"reizigers": 25898
+		},
+		{
+			"code": "ASB",
+			"name": "Amsterdam Bijlmer ArenA",
+			"lat": 52.3116000002125,
+			"lon": 4.94770000047875,
+			"reizigers": 25708
+		},
+		{
+			"code": "ASD",
+			"name": "Amsterdam Centraal",
+			"lat": 52.3787000001493,
+			"lon": 4.90050000064912,
+			"reizigers": 152968
+		},
+		{
+			"code": "ASHD",
+			"name": "Amsterdam Holendrecht",
+			"lat": 52.2979499136406,
+			"lon": 4.96005810530645,
+			"reizigers": 4349
+		},
+		{
+			"code": "ASDL",
+			"name": "Amsterdam Lelylaan",
+			"lat": 52.3579000002002,
+			"lon": 4.83389999981133,
+			"reizigers": 12621
+		},
+		{
+			"code": "ASDM",
+			"name": "Amsterdam Muiderpoort",
+			"lat": 52.3609000004205,
+			"lon": 4.93120000055736,
+			"reizigers": 11742
+		},
+		{
+			"code": "RAI",
+			"name": "Amsterdam RAI",
+			"lat": 52.3373000001621,
+			"lon": 4.88949999931211,
+			"reizigers": 4717
+		},
+		{
+			"code": "ASSP",
+			"name": "Amsterdam Science Park",
+			"lat": 52.3525233589925,
+			"lon": 4.94903923029427,
+			"reizigers": 3887
+		},
+		{
+			"code": "ASS",
+			"name": "Amsterdam Sloterdijk",
+			"lat": 52.3890621762409,
+			"lon": 4.83813569366142,
+			"reizigers": 51480
+		},
+		{
+			"code": "ASDZ",
+			"name": "Amsterdam Zuid",
+			"lat": 52.3390000004285,
+			"lon": 4.87310000016789,
+			"reizigers": 69716
+		},
+		{
+			"code": "ANA",
+			"name": "Anna Paulowna",
+			"lat": 52.8675999997375,
+			"lon": 4.81160000068226,
+			"reizigers": 1521
+		},
+		{
+			"code": "APD",
+			"name": "Apeldoorn",
+			"lat": 52.2095000002374,
+			"lon": 5.97040000041971,
+			"reizigers": 12031
+		},
+		{
+			"code": "APDO",
+			"name": "Apeldoorn Osseveld",
+			"lat": 52.2161000003298,
+			"lon": 6.00660000056976,
+			"reizigers": 1150
+		},
+		{
+			"code": "ARN",
+			"name": "Arnemuiden",
+			"lat": 51.5014999999555,
+			"lon": 3.66979999996197,
+			"reizigers": 370
+		},
+		{
+			"code": "AH",
+			"name": "Arnhem Centraal",
+			"lat": 51.9844681065043,
+			"lon": 5.90122153456556,
+			"reizigers": 36960
+		},
+		{
+			"code": "AHPR",
+			"name": "Arnhem Presikhaaf",
+			"lat": 51.9877184603281,
+			"lon": 5.9432741602631,
+			"reizigers": 1954
+		},
+		{
+			"code": "AHP",
+			"name": "Arnhem Velperpoort",
+			"lat": 51.9849000000292,
+			"lon": 5.92029999948355,
+			"reizigers": 1905
+		},
+		{
+			"code": "AHZ",
+			"name": "Arnhem Zuid",
+			"lat": 51.955200000444,
+			"lon": 5.85200000028577,
+			"reizigers": 3280
+		},
+		{
+			"code": "ASN",
+			"name": "Assen",
+			"lat": 52.9920000001005,
+			"lon": 6.57079999991723,
+			"reizigers": 7279
+		},
+		{
+			"code": "BRN",
+			"name": "Baarn",
+			"lat": 52.208100000193,
+			"lon": 5.28219999945182,
+			"reizigers": 3941
+		},
+		{
+			"code": "BRD",
+			"name": "Barendrecht",
+			"lat": 51.8547000003188,
+			"lon": 4.55239999945891,
+			"reizigers": 5634
+		},
+		{
+			"code": "BL",
+			"name": "Beilen",
+			"lat": 52.8550000001094,
+			"lon": 6.52100000039028,
+			"reizigers": 1737
+		},
+		{
+			"code": "BGN",
+			"name": "Bergen op Zoom",
+			"lat": 51.4953000001509,
+			"lon": 4.29590000068663,
+			"reizigers": 5444
+		},
+		{
+			"code": "BET",
+			"name": "Best",
+			"lat": 51.5095000001642,
+			"lon": 5.38919999966911,
+			"reizigers": 4950
+		},
+		{
+			"code": "BV",
+			"name": "Beverwijk",
+			"lat": 52.4785519549153,
+			"lon": 4.65669314058001,
+			"reizigers": 3676
+		},
+		{
+			"code": "BHV",
+			"name": "Bilthoven",
+			"lat": 52.1297000001073,
+			"lon": 5.20420000006345,
+			"reizigers": 4129
+		},
+		{
+			"code": "BR",
+			"name": "Blerick",
+			"lat": 51.3722000003521,
+			"lon": 6.15529999946296,
+			"reizigers": 1295
+		},
+		{
+			"code": "BLL",
+			"name": "Bloemendaal",
+			"lat": 52.4037914086871,
+			"lon": 4.62739571443483,
+			"reizigers": 1334
+		},
+		{
+			"code": "BDG",
+			"name": "Bodegraven",
+			"lat": 52.0817000001702,
+			"lon": 4.74600000016911,
+			"reizigers": 3003
+		},
+		{
+			"code": "BN",
+			"name": "Borne",
+			"lat": 52.2983000002126,
+			"lon": 6.74870000007739,
+			"reizigers": 302
+		},
+		{
+			"code": "BSK",
+			"name": "Boskoop",
+			"lat": 52.0765000002997,
+			"lon": 4.64660000045649,
+			"reizigers": 1188
+		},
+		{
+			"code": "BSKS",
+			"name": "Boskoop Snijdelwijk",
+			"lat": 52.0662852559314,
+			"lon": 4.64642960124514,
+			"reizigers": 633
+		},
+		{
+			"code": "BKF",
+			"name": "Bovenkarspel Flora",
+			"lat": 52.6960292189898,
+			"lon": 5.25326997902073,
+			"reizigers": 550
+		},
+		{
+			"code": "BKG",
+			"name": "Bovenkarspel-Grootebroek",
+			"lat": 52.695060042455,
+			"lon": 5.23605539131476,
+			"reizigers": 1698
+		},
+		{
+			"code": "BTL",
+			"name": "Boxtel",
+			"lat": 51.5848000004096,
+			"lon": 5.31909999967188,
+			"reizigers": 5053
+		},
+		{
+			"code": "BD",
+			"name": "Breda",
+			"lat": 51.5951000001386,
+			"lon": 4.7801000001554,
+			"reizigers": 30989
+		},
+		{
+			"code": "BDPB",
+			"name": "Breda Prinsenbeek",
+			"lat": 51.6052193582967,
+			"lon": 4.72195445718746,
+			"reizigers": 1263
+		},
+		{
+			"code": "BKL",
+			"name": "Breukelen",
+			"lat": 52.1711000003528,
+			"lon": 4.99059999973623,
+			"reizigers": 5454
+		},
+		{
+			"code": "BMN",
+			"name": "Brummen",
+			"lat": 52.0917000002295,
+			"lon": 6.14769999935625,
+			"reizigers": 872
+		},
+		{
+			"code": "BNK",
+			"name": "Bunnik",
+			"lat": 52.0633000003113,
+			"lon": 5.19570000047992,
+			"reizigers": 2126
+		},
+		{
+			"code": "BSMZ",
+			"name": "Bussum Zuid",
+			"lat": 52.2653000001792,
+			"lon": 5.16309999961011,
+			"reizigers": 3712
+		},
+		{
+			"code": "CPS",
+			"name": "Capelle Schollevaar",
+			"lat": 51.9542000002013,
+			"lon": 4.58399999968594,
+			"reizigers": 1919
+		},
+		{
+			"code": "CAS",
+			"name": "Castricum",
+			"lat": 52.5454750915561,
+			"lon": 4.65880813935573,
+			"reizigers": 6353
+		},
+		{
+			"code": "CL",
+			"name": "Culemborg",
+			"lat": 51.9466999997454,
+			"lon": 5.22719999946887,
+			"reizigers": 7765
+		},
+		{
+			"code": "DVNK",
+			"name": "De Vink",
+			"lat": 52.1465999998368,
+			"lon": 4.45610000024394,
+			"reizigers": 2757
+		},
+		{
+			"code": "DT",
+			"name": "Delft",
+			"lat": 52.0066999998968,
+			"lon": 4.35659999997187,
+			"reizigers": 36699
+		},
+		{
+			"code": "DTCP",
+			"name": "Delft Campus",
+			"lat": 51.9908999996167,
+			"lon": 4.36470000006379,
+			"reizigers": 4773
+		},
+		{
+			"code": "DLD",
+			"name": "Den Dolder",
+			"lat": 52.1400999995822,
+			"lon": 5.24169999933438,
+			"reizigers": 1700
+		},
+		{
+			"code": "GVC",
+			"name": "Den Haag Centraal",
+			"lat": 52.0813000003328,
+			"lon": 4.32400000041691,
+			"reizigers": 74382
+		},
+		{
+			"code": "GV",
+			"name": "Den Haag HS",
+			"lat": 52.0703000001253,
+			"lon": 4.32259999996419,
+			"reizigers": 32040
+		},
+		{
+			"code": "LAA",
+			"name": "Den Haag Laan van NOI",
+			"lat": 52.0794000000746,
+			"lon": 4.34340000059556,
+			"reizigers": 16955
+		},
+		{
+			"code": "GVM",
+			"name": "Den Haag Mariahoeve",
+			"lat": 52.0912000001047,
+			"lon": 4.36989999954584,
+			"reizigers": 2263
+		},
+		{
+			"code": "GVMW",
+			"name": "Den Haag Moerwijk",
+			"lat": 52.0545000001554,
+			"lon": 4.30890000008193,
+			"reizigers": 3111
+		},
+		{
+			"code": "YPB",
+			"name": "Den Haag Ypenburg",
+			"lat": 52.0552000003423,
+			"lon": 4.39299999934345,
+			"reizigers": 1892
+		},
+		{
+			"code": "HDR",
+			"name": "Den Helder",
+			"lat": 52.956900000181,
+			"lon": 4.76070000073627,
+			"reizigers": 2966
+		},
+		{
+			"code": "HDRZ",
+			"name": "Den Helder Zuid",
+			"lat": 52.9329000000447,
+			"lon": 4.76430000073263,
+			"reizigers": 1393
+		},
+		{
+			"code": "DN",
+			"name": "Deurne",
+			"lat": 51.4563999998326,
+			"lon": 5.78810000043793,
+			"reizigers": 3739
+		},
+		{
+			"code": "DV",
+			"name": "Deventer",
+			"lat": 52.2570999998533,
+			"lon": 6.16100000051114,
+			"reizigers": 17589
+		},
+		{
+			"code": "DVC",
+			"name": "Deventer Colmschate",
+			"lat": 52.2505000001871,
+			"lon": 6.21549999938198,
+			"reizigers": 1100
+		},
+		{
+			"code": "DMN",
+			"name": "Diemen",
+			"lat": 52.3456000003404,
+			"lon": 4.96729999929012,
+			"reizigers": 2250
+		},
+		{
+			"code": "DMNZ",
+			"name": "Diemen Zuid",
+			"lat": 52.3304999995836,
+			"lon": 4.95620000010982,
+			"reizigers": 3033
+		},
+		{
+			"code": "DR",
+			"name": "Dieren",
+			"lat": 52.0446999996929,
+			"lon": 6.10340000069525,
+			"reizigers": 3290
+		},
+		{
+			"code": "DDR",
+			"name": "Dordrecht",
+			"lat": 51.8075999999375,
+			"lon": 4.668400000678,
+			"reizigers": 18365
+		},
+		{
+			"code": "DDZD",
+			"name": "Dordrecht Zuid",
+			"lat": 51.7901000001837,
+			"lon": 4.67190000037129,
+			"reizigers": 1002
+		},
+		{
+			"code": "DB",
+			"name": "Driebergen-Zeist",
+			"lat": 52.0650999996679,
+			"lon": 5.25989999933585,
+			"reizigers": 8735
+		},
+		{
+			"code": "DRH",
+			"name": "Driehuis",
+			"lat": 52.442975389317,
+			"lon": 4.63916708815287,
+			"reizigers": 801
+		},
+		{
+			"code": "DRON",
+			"name": "Dronten",
+			"lat": 52.5343337814489,
+			"lon": 5.72179490989639,
+			"reizigers": 2773
+		},
+		{
+			"code": "DVD",
+			"name": "Duivendrecht",
+			"lat": 52.3235999999595,
+			"lon": 4.93660000053917,
+			"reizigers": 8237
+		},
+		{
+			"code": "ED",
+			"name": "Ede-Wageningen",
+			"lat": 52.0278302936266,
+			"lon": 5.67183604635098,
+			"reizigers": 15744
+		},
+		{
+			"code": "EHV",
+			"name": "Eindhoven Centraal",
+			"lat": 51.4430368769951,
+			"lon": 5.4808872014916,
+			"reizigers": 55990
+		},
+		{
+			"code": "EHS",
+			"name": "Eindhoven Strijp-S",
+			"lat": 51.4509137079074,
+			"lon": 5.45633271347852,
+			"reizigers": 3843
+		},
+		{
+			"code": "EST",
+			"name": "Elst",
+			"lat": 51.9169999999525,
+			"lon": 5.85479999967506,
+			"reizigers": 3818
+		},
+		{
+			"code": "EKZ",
+			"name": "Enkhuizen",
+			"lat": 52.6995999996724,
+			"lon": 5.28759999981736,
+			"reizigers": 1748
+		},
+		{
+			"code": "ES",
+			"name": "Enschede",
+			"lat": 52.2224000003975,
+			"lon": 6.89030000049335,
+			"reizigers": 8079
+		},
+		{
+			"code": "ESK",
+			"name": "Enschede Kennispark",
+			"lat": 52.2369000002461,
+			"lon": 6.83889999935563,
+			"reizigers": 310
+		},
+		{
+			"code": "EML",
+			"name": "Ermelo",
+			"lat": 52.3008999999749,
+			"lon": 5.61430000070196,
+			"reizigers": 2306
+		},
+		{
+			"code": "ETN",
+			"name": "Etten-Leur",
+			"lat": 51.5754999999176,
+			"lon": 4.63739999987319,
+			"reizigers": 3036
+		},
+		{
+			"code": "GDM",
+			"name": "Geldermalsen",
+			"lat": 51.8825999996362,
+			"lon": 5.27169999958674,
+			"reizigers": 5433
+		},
+		{
+			"code": "GP",
+			"name": "Geldrop",
+			"lat": 51.4200999999782,
+			"lon": 5.55080000009401,
+			"reizigers": 1500
+		},
+		{
+			"code": "GZ",
+			"name": "Gilze-Rijen",
+			"lat": 51.5840000001298,
+			"lon": 4.92460000059484,
+			"reizigers": 2486
+		},
+		{
+			"code": "GS",
+			"name": "Goes",
+			"lat": 51.4982999996927,
+			"lon": 3.89069999981042,
+			"reizigers": 5693
+		},
+		{
+			"code": "GD",
+			"name": "Gouda",
+			"lat": 52.017199999828,
+			"lon": 4.7062999996771,
+			"reizigers": 20287
+		},
+		{
+			"code": "GDG",
+			"name": "Gouda Goverwelle",
+			"lat": 52.0150999996171,
+			"lon": 4.74130000004755,
+			"reizigers": 2515
+		},
+		{
+			"code": "GN",
+			"name": "Groningen",
+			"lat": 53.2108999998704,
+			"lon": 6.56370000010818,
+			"reizigers": 14265
+		},
+		{
+			"code": "GERP",
+			"name": "Groningen Europapark",
+			"lat": 53.2062000003048,
+			"lon": 6.58229999978825,
+			"reizigers": 2987
+		},
+		{
+			"code": "GW",
+			"name": "Grou-Jirnsum",
+			"lat": 53.0900999996699,
+			"lon": 5.82229999997928,
+			"reizigers": 736
+		},
+		{
+			"code": "HLM",
+			"name": "Haarlem",
+			"lat": 52.3881000004446,
+			"lon": 4.63849999964528,
+			"reizigers": 33093
+		},
+		{
+			"code": "HLMS",
+			"name": "Haarlem Spaarnwoude",
+			"lat": 52.3830000000918,
+			"lon": 4.67120000071824,
+			"reizigers": 3825
+		},
+		{
+			"code": "HWZB",
+			"name": "Halfweg-Zwanenburg",
+			"lat": 52.3860028954846,
+			"lon": 4.7468770501358,
+			"reizigers": 2692
+		},
+		{
+			"code": "HDE",
+			"name": "Harde ‘t",
+			"lat": 52.4091000000431,
+			"lon": 5.89219999995016,
+			"reizigers": 1167
+		},
+		{
+			"code": "HD",
+			"name": "Harderwijk",
+			"lat": 52.3375999996243,
+			"lon": 5.61989999999714,
+			"reizigers": 5020
+		},
+		{
+			"code": "HRN",
+			"name": "Haren",
+			"lat": 53.1748999998591,
+			"lon": 6.6181000006733,
+			"reizigers": 1020
+		},
+		{
+			"code": "HK",
+			"name": "Heemskerk",
+			"lat": 52.4944999998353,
+			"lon": 4.68560000032269,
+			"reizigers": 2218
+		},
+		{
+			"code": "HAD",
+			"name": "Heemstede-Aerdenhout",
+			"lat": 52.3594000003067,
+			"lon": 4.60729999979337,
+			"reizigers": 5826
+		},
+		{
+			"code": "HR",
+			"name": "Heerenveen",
+			"lat": 52.9606999996584,
+			"lon": 5.91550000033215,
+			"reizigers": 4938
+		},
+		{
+			"code": "HWD",
+			"name": "Heerhugowaard",
+			"lat": 52.6706000000195,
+			"lon": 4.82409999941827,
+			"reizigers": 5621
+		},
+		{
+			"code": "HRL",
+			"name": "Heerlen",
+			"lat": 50.8905999997399,
+			"lon": 5.97539999941321,
+			"reizigers": 3687
+		},
+		{
+			"code": "HZE",
+			"name": "Heeze",
+			"lat": 51.3853000002521,
+			"lon": 5.56960000032675,
+			"reizigers": 1405
+		},
+		{
+			"code": "HLO",
+			"name": "Heiloo",
+			"lat": 52.6000999997615,
+			"lon": 4.70100000042444,
+			"reizigers": 3880
+		},
+		{
+			"code": "HM",
+			"name": "Helmond",
+			"lat": 51.4759000001399,
+			"lon": 5.66169999971795,
+			"reizigers": 6483
+		},
+		{
+			"code": "HMH",
+			"name": "Helmond 't Hout",
+			"lat": 51.4678999998497,
+			"lon": 5.63090000032313,
+			"reizigers": 1205
+		},
+		{
+			"code": "HMBV",
+			"name": "Helmond Brandevoort",
+			"lat": 51.4625000002255,
+			"lon": 5.60880000003128,
+			"reizigers": 1765
+		},
+		{
+			"code": "HMBH",
+			"name": "Helmond Brouwhuis",
+			"lat": 51.4713000001538,
+			"lon": 5.70049999986354,
+			"reizigers": 1444
+		},
+		{
+			"code": "HGL",
+			"name": "Hengelo",
+			"lat": 52.2621999996313,
+			"lon": 6.79359999945313,
+			"reizigers": 5924
+		},
+		{
+			"code": "HIL",
+			"name": "Hillegom",
+			"lat": 52.3026999996248,
+			"lon": 4.56600000006033,
+			"reizigers": 2054
+		},
+		{
+			"code": "HVS",
+			"name": "Hilversum",
+			"lat": 52.226400000027,
+			"lon": 5.18130000054662,
+			"reizigers": 21507
+		},
+		{
+			"code": "HVSM",
+			"name": "Hilversum Media Park",
+			"lat": 52.2386999999327,
+			"lon": 5.1739999994275,
+			"reizigers": 4042
+		},
+		{
+			"code": "HVSP",
+			"name": "Hilversum Sportpark",
+			"lat": 52.2164000002915,
+			"lon": 5.18729999978498,
+			"reizigers": 5865
+		},
+		{
+			"code": "HOR",
+			"name": "Hollandsche Rading",
+			"lat": 52.1780999998483,
+			"lon": 5.17919999968445,
+			"reizigers": 946
+		},
+		{
+			"code": "HON",
+			"name": "Holten",
+			"lat": 52.2841000002424,
+			"lon": 6.42140000027581,
+			"reizigers": 1137
+		},
+		{
+			"code": "HFD",
+			"name": "Hoofddorp",
+			"lat": 52.2924000002502,
+			"lon": 4.69780000002081,
+			"reizigers": 15994
+		},
+		{
+			"code": "HGV",
+			"name": "Hoogeveen",
+			"lat": 52.7336000004048,
+			"lon": 6.47270000044554,
+			"reizigers": 3931
+		},
+		{
+			"code": "HKS",
+			"name": "Hoogkarspel",
+			"lat": 52.6904999997819,
+			"lon": 5.18240000025161,
+			"reizigers": 1625
+		},
+		{
+			"code": "HN",
+			"name": "Hoorn",
+			"lat": 52.6451000002339,
+			"lon": 5.05460000008585,
+			"reizigers": 11330
+		},
+		{
+			"code": "HNK",
+			"name": "Hoorn Kersenboogerd",
+			"lat": 52.6530999999036,
+			"lon": 5.08470000058832,
+			"reizigers": 3832
+		},
+		{
+			"code": "HRT",
+			"name": "Horst-Sevenum",
+			"lat": 51.4271000002015,
+			"lon": 6.04189999966538,
+			"reizigers": 2326
+		},
+		{
+			"code": "HTN",
+			"name": "Houten",
+			"lat": 52.0346999998651,
+			"lon": 5.16800000033412,
+			"reizigers": 6212
+		},
+		{
+			"code": "HTNC",
+			"name": "Houten Castellum",
+			"lat": 52.0172999995992,
+			"lon": 5.17949999959388,
+			"reizigers": 5151
+		},
+		{
+			"code": "KPNZ",
+			"name": "Kampen Zuid",
+			"lat": 52.5332656631104,
+			"lon": 5.91261497233135,
+			"reizigers": 1502
+		},
+		{
+			"code": "BZL",
+			"name": "Kapelle-Biezelinge",
+			"lat": 51.4805999996228,
+			"lon": 3.95680000040701,
+			"reizigers": 810
+		},
+		{
+			"code": "KZ",
+			"name": "Koog aan de Zaan",
+			"lat": 52.4580000004205,
+			"lon": 4.80590000016999,
+			"reizigers": 2786
+		},
+		{
+			"code": "KBD",
+			"name": "Krabbendijke",
+			"lat": 51.4330999995697,
+			"lon": 4.11739999989384,
+			"reizigers": 680
+		},
+		{
+			"code": "KMA",
+			"name": "Krommenie-Assendelft",
+			"lat": 52.4950999999629,
+			"lon": 4.75419999961773,
+			"reizigers": 4933
+		},
+		{
+			"code": "KRG",
+			"name": "Kruiningen-Yerseke",
+			"lat": 51.4653000003731,
+			"lon": 4.03639999934836,
+			"reizigers": 695
+		},
+		{
+			"code": "ZLW",
+			"name": "Lage Zwaluwe",
+			"lat": 51.6904999997248,
+			"lon": 4.66369999954812,
+			"reizigers": 730
+		},
+		{
+			"code": "LLZM",
+			"name": "Lansingerland-Zoetermeer",
+			"lat": 52.0414688851682,
+			"lon": 4.51741209883997,
+			"reizigers": 2577
+		},
+		{
+			"code": "LW",
+			"name": "Leeuwarden",
+			"lat": 53.1965000003571,
+			"lon": 5.79270000030497,
+			"reizigers": 7823
+		},
+		{
+			"code": "LEDN",
+			"name": "Leiden Centraal",
+			"lat": 52.166484099902,
+			"lon": 4.48235678058485,
+			"reizigers": 68511
+		},
+		{
+			"code": "LDL",
+			"name": "Leiden Lammenschans",
+			"lat": 52.1466999997943,
+			"lon": 4.49260000067578,
+			"reizigers": 4778
+		},
+		{
+			"code": "LLS",
+			"name": "Lelystad Centrum",
+			"lat": 52.5079000003801,
+			"lon": 5.47279999929144,
+			"reizigers": 11055
+		},
+		{
+			"code": "MZ",
+			"name": "Maarheeze",
+			"lat": 51.3031171145376,
+			"lon": 5.63144667496296,
+			"reizigers": 1286
+		},
+		{
+			"code": "MRN",
+			"name": "Maarn",
+			"lat": 52.0644999996268,
+			"lon": 5.37040000002648,
+			"reizigers": 1357
+		},
+		{
+			"code": "MAS",
+			"name": "Maarssen",
+			"lat": 52.1356000002449,
+			"lon": 5.03320000032738,
+			"reizigers": 4026
+		},
+		{
+			"code": "MT",
+			"name": "Maastricht",
+			"lat": 50.8499999995806,
+			"lon": 5.7055000006698,
+			"reizigers": 9456
+		},
+		{
+			"code": "MP",
+			"name": "Meppel",
+			"lat": 52.6918999996777,
+			"lon": 6.19759999990187,
+			"reizigers": 5735
+		},
+		{
+			"code": "MDB",
+			"name": "Middelburg",
+			"lat": 51.4951999999044,
+			"lon": 3.61820000039994,
+			"reizigers": 3906
+		},
+		{
+			"code": "NDB",
+			"name": "Naarden-Bussum",
+			"lat": 52.2809999996871,
+			"lon": 5.15699999961779,
+			"reizigers": 8399
+		},
+		{
+			"code": "NVP",
+			"name": "Nieuw Vennep",
+			"lat": 52.2591999995854,
+			"lon": 4.64580000017413,
+			"reizigers": 3041
+		},
+		{
+			"code": "NWK",
+			"name": "Nieuwerkerk a/d IJssel",
+			"lat": 51.9653000002799,
+			"lon": 4.61670000072836,
+			"reizigers": 3019
+		},
+		{
+			"code": "NKK",
+			"name": "Nijkerk",
+			"lat": 52.2223999998669,
+			"lon": 5.49389999981821,
+			"reizigers": 2933
+		},
+		{
+			"code": "NM",
+			"name": "Nijmegen",
+			"lat": 51.8432999997896,
+			"lon": 5.85300000039605,
+			"reizigers": 39464
+		},
+		{
+			"code": "NMD",
+			"name": "Nijmegen Dukenburg",
+			"lat": 51.8239000001643,
+			"lon": 5.7951000002047,
+			"reizigers": 2223
+		},
+		{
+			"code": "NMGO",
+			"name": "Nijmegen Goffert",
+			"lat": 51.827926820246,
+			"lon": 5.82677170321407,
+			"reizigers": 1463
+		},
+		{
+			"code": "NML",
+			"name": "Nijmegen Lent",
+			"lat": 51.8639999995992,
+			"lon": 5.85949999980743,
+			"reizigers": 1644
+		},
+		{
+			"code": "NS",
+			"name": "Nunspeet",
+			"lat": 52.3710000004196,
+			"lon": 5.78469999936987,
+			"reizigers": 2244
+		},
+		{
+			"code": "OBD",
+			"name": "Obdam",
+			"lat": 52.6780000002826,
+			"lon": 4.90919999961447,
+			"reizigers": 1026
+		},
+		{
+			"code": "OT",
+			"name": "Oisterwijk",
+			"lat": 51.5819999999038,
+			"lon": 5.19360000051789,
+			"reizigers": 2295
+		},
+		{
+			"code": "OST",
+			"name": "Olst",
+			"lat": 52.3357999998626,
+			"lon": 6.11329999974075,
+			"reizigers": 1154
+		},
+		{
+			"code": "OTB",
+			"name": "Oosterbeek",
+			"lat": 51.9944999997674,
+			"lon": 5.84120000020141,
+			"reizigers": 540
+		},
+		{
+			"code": "O",
+			"name": "Oss",
+			"lat": 51.7648999998532,
+			"lon": 5.52960000037323,
+			"reizigers": 6802
+		},
+		{
+			"code": "OW",
+			"name": "Oss West",
+			"lat": 51.7583000001759,
+			"lon": 5.50680000063047,
+			"reizigers": 1585
+		},
+		{
+			"code": "ODB",
+			"name": "Oudenbosch",
+			"lat": 51.5877999998663,
+			"lon": 4.53310000020402,
+			"reizigers": 1056
+		},
+		{
+			"code": "OVN",
+			"name": "Overveen",
+			"lat": 52.3909999998246,
+			"lon": 4.60759999947824,
+			"reizigers": 1794
+		},
+		{
+			"code": "PMR",
+			"name": "Purmerend",
+			"lat": 52.5037999999346,
+			"lon": 4.95419999987677,
+			"reizigers": 1980
+		},
+		{
+			"code": "PMO",
+			"name": "Purmerend Overwhere",
+			"lat": 52.5114000002182,
+			"lon": 4.96769999998335,
+			"reizigers": 1838
+		},
+		{
+			"code": "PMW",
+			"name": "Purmerend Weidevenne",
+			"lat": 52.4960892207628,
+			"lon": 4.93406115087043,
+			"reizigers": 1397
+		},
+		{
+			"code": "PT",
+			"name": "Putten",
+			"lat": 52.2655999999345,
+			"lon": 5.57590000065531,
+			"reizigers": 1570
+		},
+		{
+			"code": "RVS",
+			"name": "Ravenstein",
+			"lat": 51.7945000002977,
+			"lon": 5.6367999993558,
+			"reizigers": 1108
+		},
+		{
+			"code": "RH",
+			"name": "Rheden",
+			"lat": 52.010200000304,
+			"lon": 6.03130000049928,
+			"reizigers": 840
+		},
+		{
+			"code": "RHN",
+			"name": "Rhenen",
+			"lat": 51.9576000000708,
+			"lon": 5.57790000016169,
+			"reizigers": 1419
+		},
+		{
+			"code": "RSN",
+			"name": "Rijssen",
+			"lat": 52.3119000002376,
+			"lon": 6.51929999950222,
+			"reizigers": 2052
+		},
+		{
+			"code": "RSW",
+			"name": "Rijswijk",
+			"lat": 52.0396000002267,
+			"lon": 4.31970000037625,
+			"reizigers": 6112
+		},
+		{
+			"code": "RB",
+			"name": "Rilland-Bath",
+			"lat": 51.4222000004535,
+			"lon": 4.16039999968729,
+			"reizigers": 353
+		},
+		{
+			"code": "RM",
+			"name": "Roermond",
+			"lat": 51.1932000003632,
+			"lon": 5.9945000002938,
+			"reizigers": 8964
+		},
+		{
+			"code": "RSD",
+			"name": "Roosendaal",
+			"lat": 51.5404999999521,
+			"lon": 4.45929999976352,
+			"reizigers": 7557
+		},
+		{
+			"code": "RS",
+			"name": "Rosmalen",
+			"lat": 51.7151999999577,
+			"lon": 5.36909999929428,
+			"reizigers": 2188
+		},
+		{
+			"code": "RTA",
+			"name": "Rotterdam Alexander",
+			"lat": 51.9513999998338,
+			"lon": 4.55189999938326,
+			"reizigers": 14655
+		},
+		{
+			"code": "RTB",
+			"name": "Rotterdam Blaak",
+			"lat": 51.9199,
+			"lon": 4.48920000038726,
+			"reizigers": 22277
+		},
+		{
+			"code": "RTD",
+			"name": "Rotterdam Centraal",
+			"lat": 51.9251000000979,
+			"lon": 4.46940000059334,
+			"reizigers": 86794
+		},
+		{
+			"code": "RLB",
+			"name": "Rotterdam Lombardijen",
+			"lat": 51.8800000001234,
+			"lon": 4.53080000031679,
+			"reizigers": 5695
+		},
+		{
+			"code": "RTN",
+			"name": "Rotterdam Noord",
+			"lat": 51.942100000453,
+			"lon": 4.48109999970884,
+			"reizigers": 2062
+		},
+		{
+			"code": "RTZ",
+			"name": "Rotterdam Zuid",
+			"lat": 51.9029000002419,
+			"lon": 4.51160000049287,
+			"reizigers": 3313
+		},
+		{
+			"code": "SPTN",
+			"name": "Santpoort Noord",
+			"lat": 52.4335832685946,
+			"lon": 4.63243159199599,
+			"reizigers": 639
+		},
+		{
+			"code": "SPTZ",
+			"name": "Santpoort Zuid",
+			"lat": 52.4193999997963,
+			"lon": 4.63119999958765,
+			"reizigers": 825
+		},
+		{
+			"code": "SSH",
+			"name": "Sassenheim",
+			"lat": 52.2207850581765,
+			"lon": 4.54410086546431,
+			"reizigers": 3981
+		},
+		{
+			"code": "SGN",
+			"name": "Schagen",
+			"lat": 52.7852999999018,
+			"lon": 4.80509999928025,
+			"reizigers": 3976
+		},
+		{
+			"code": "SDM",
+			"name": "Schiedam Centrum",
+			"lat": 51.9215999999036,
+			"lon": 4.40929999975344,
+			"reizigers": 19741
+		},
+		{
+			"code": "SHL",
+			"name": "Schiphol Airport",
+			"lat": 52.3088668586917,
+			"lon": 4.76170806516444,
+			"reizigers": 75397
+		},
+		{
+			"code": "STD",
+			"name": "Sittard",
+			"lat": 51.0023999998701,
+			"lon": 5.85949999946254,
+			"reizigers": 7717
+		},
+		{
+			"code": "ST",
+			"name": "Soest",
+			"lat": 52.1729000003179,
+			"lon": 5.31029999976995,
+			"reizigers": 214
+		},
+		{
+			"code": "STZ",
+			"name": "Soest Zuid",
+			"lat": 52.1654000003041,
+			"lon": 5.30350000026663,
+			"reizigers": 1602
+		},
+		{
+			"code": "SD",
+			"name": "Soestdijk",
+			"lat": 52.1839000001353,
+			"lon": 5.29959999995034,
+			"reizigers": 711
+		},
+		{
+			"code": "SWK",
+			"name": "Steenwijk",
+			"lat": 52.7910000004614,
+			"lon": 6.11669999978557,
+			"reizigers": 3074
+		},
+		{
+			"code": "TL",
+			"name": "Tiel",
+			"lat": 51.8895999997527,
+			"lon": 5.42310000028499,
+			"reizigers": 2845
+		},
+		{
+			"code": "TPSW",
+			"name": "Tiel Passewaaij",
+			"lat": 51.8740999999846,
+			"lon": 5.39259999973522,
+			"reizigers": 1134
+		},
+		{
+			"code": "TB",
+			"name": "Tilburg",
+			"lat": 51.5603999996013,
+			"lon": 5.08389999951084,
+			"reizigers": 29017
+		},
+		{
+			"code": "TBR",
+			"name": "Tilburg Reeshof",
+			"lat": 51.5739000002637,
+			"lon": 4.99310000043347,
+			"reizigers": 2718
+		},
+		{
+			"code": "TBU",
+			"name": "Tilburg Universiteit",
+			"lat": 51.5651000004299,
+			"lon": 5.05119999934671,
+			"reizigers": 5915
+		},
+		{
+			"code": "TWL",
+			"name": "Twello",
+			"lat": 52.2388000001038,
+			"lon": 6.10190000021405,
+			"reizigers": 1100
+		},
+		{
+			"code": "UTG",
+			"name": "Uitgeest",
+			"lat": 52.5217565560911,
+			"lon": 4.70198238281227,
+			"reizigers": 3512
+		},
+		{
+			"code": "UT",
+			"name": "Utrecht Centraal",
+			"lat": 52.0915407598483,
+			"lon": 5.11083135240234,
+			"reizigers": 179514
+		},
+		{
+			"code": "UTLR",
+			"name": "Utrecht Leidsche Rijn",
+			"lat": 52.0986089455293,
+			"lon": 5.06832626064814,
+			"reizigers": 5057
+		},
+		{
+			"code": "UTLN",
+			"name": "Utrecht Lunetten",
+			"lat": 52.0659000004407,
+			"lon": 5.14350000044856,
+			"reizigers": 3189
+		},
+		{
+			"code": "UTO",
+			"name": "Utrecht Overvecht",
+			"lat": 52.1104000002791,
+			"lon": 5.12519999941573,
+			"reizigers": 7354
+		},
+		{
+			"code": "UTT",
+			"name": "Utrecht Terwijde",
+			"lat": 52.1005999998733,
+			"lon": 5.04040000059582,
+			"reizigers": 4075
+		},
+		{
+			"code": "UTVR",
+			"name": "Utrecht Vaartsche Rijn",
+			"lat": 52.0736396304072,
+			"lon": 5.13589570465864,
+			"reizigers": 8492
+		},
+		{
+			"code": "UTZL",
+			"name": "Utrecht Zuilen",
+			"lat": 52.1031999996812,
+			"lon": 5.08969999983353,
+			"reizigers": 2639
+		},
+		{
+			"code": "VNDC",
+			"name": "Veenendaal Centrum",
+			"lat": 52.0198999999299,
+			"lon": 5.54890000052966,
+			"reizigers": 2042
+		},
+		{
+			"code": "VNDW",
+			"name": "Veenendaal West",
+			"lat": 52.0277999999671,
+			"lon": 5.53290000020499,
+			"reizigers": 1267
+		},
+		{
+			"code": "KLP",
+			"name": "Veenendaal-De Klomp",
+			"lat": 52.0457999997231,
+			"lon": 5.57339999994288,
+			"reizigers": 3705
+		},
+		{
+			"code": "VP",
+			"name": "Velp",
+			"lat": 51.9949972592615,
+			"lon": 5.98099078447878,
+			"reizigers": 1420
+		},
+		{
+			"code": "VL",
+			"name": "Venlo",
+			"lat": 51.3650000003559,
+			"lon": 6.17160000057179,
+			"reizigers": 3019
+		},
+		{
+			"code": "VTN",
+			"name": "Vleuten",
+			"lat": 52.1028999998003,
+			"lon": 5.00979999953691,
+			"reizigers": 4419
+		},
+		{
+			"code": "VS",
+			"name": "Vlissingen",
+			"lat": 51.4445000002662,
+			"lon": 3.59530000030698,
+			"reizigers": 1824
+		},
+		{
+			"code": "VSS",
+			"name": "Vlissingen Souburg",
+			"lat": 51.4647000001278,
+			"lon": 3.59530000059056,
+			"reizigers": 771
+		},
+		{
+			"code": "VB",
+			"name": "Voorburg",
+			"lat": 52.0663000003009,
+			"lon": 4.35950000064881,
+			"reizigers": 1291
+		},
+		{
+			"code": "VH",
+			"name": "Voorhout",
+			"lat": 52.2238999996613,
+			"lon": 4.48450000071684,
+			"reizigers": 2788
+		},
+		{
+			"code": "VST",
+			"name": "Voorschoten",
+			"lat": 52.1260999997898,
+			"lon": 4.43359999982903,
+			"reizigers": 2761
+		},
+		{
+			"code": "VG",
+			"name": "Vught",
+			"lat": 51.6556999998715,
+			"lon": 5.29170000003203,
+			"reizigers": 1479
+		},
+		{
+			"code": "WAD",
+			"name": "Waddinxveen",
+			"lat": 52.0446999996806,
+			"lon": 4.65010000008021,
+			"reizigers": 1640
+		},
+		{
+			"code": "WADN",
+			"name": "Waddinxveen Noord",
+			"lat": 52.0552999998614,
+			"lon": 4.64840000042019,
+			"reizigers": 779
+		},
+		{
+			"code": "WADT",
+			"name": "Waddinxveen Triangel",
+			"lat": 52.0343874075139,
+			"lon": 4.64943440065055,
+			"reizigers": 1144
+		},
+		{
+			"code": "WT",
+			"name": "Weert",
+			"lat": 51.2490999996347,
+			"lon": 5.70399999955198,
+			"reizigers": 6383
+		},
+		{
+			"code": "WP",
+			"name": "Weesp",
+			"lat": 52.3120999998124,
+			"lon": 5.04420000050508,
+			"reizigers": 9179
+		},
+		{
+			"code": "WZ",
+			"name": "Wezep",
+			"lat": 52.4537000002736,
+			"lon": 6.00170000032607,
+			"reizigers": 895
+		},
+		{
+			"code": "WDN",
+			"name": "Wierden",
+			"lat": 52.3615000004478,
+			"lon": 6.59239999985755,
+			"reizigers": 1007
+		},
+		{
+			"code": "WC",
+			"name": "Wijchen",
+			"lat": 51.811199999907,
+			"lon": 5.73020000035366,
+			"reizigers": 3889
+		},
+		{
+			"code": "WH",
+			"name": "Wijhe",
+			"lat": 52.3908999996114,
+			"lon": 6.14159999949832,
+			"reizigers": 1003
+		},
+		{
+			"code": "WD",
+			"name": "Woerden",
+			"lat": 52.0850000004239,
+			"lon": 4.89290000044662,
+			"reizigers": 12051
+		},
+		{
+			"code": "WF",
+			"name": "Wolfheze",
+			"lat": 52.0060000000789,
+			"lon": 5.79270000027776,
+			"reizigers": 530
+		},
+		{
+			"code": "WV",
+			"name": "Wolvega",
+			"lat": 52.8800000003528,
+			"lon": 6.00499999932292,
+			"reizigers": 1406
+		},
+		{
+			"code": "WM",
+			"name": "Wormerveer",
+			"lat": 52.4895000004391,
+			"lon": 4.79330000012646,
+			"reizigers": 3808
+		},
+		{
+			"code": "ZD",
+			"name": "Zaandam",
+			"lat": 52.4382630619097,
+			"lon": 4.81404757050215,
+			"reizigers": 21456
+		},
+		{
+			"code": "ZDK",
+			"name": "Zaandam Kogerveld",
+			"lat": 52.4566000001459,
+			"lon": 4.81979999988836,
+			"reizigers": 1338
+		},
+		{
+			"code": "ZZS",
+			"name": "Zaandijk Zaanse Schans",
+			"lat": 52.4683999997263,
+			"lon": 4.80530000038071,
+			"reizigers": 4267
+		},
+		{
+			"code": "ZBM",
+			"name": "Zaltbommel",
+			"lat": 51.8079999999161,
+			"lon": 5.26310000055024,
+			"reizigers": 3243
+		},
+		{
+			"code": "ZVT",
+			"name": "Zandvoort aan Zee",
+			"lat": 52.3758999998479,
+			"lon": 4.5309999999418,
+			"reizigers": 5077
+		},
+		{
+			"code": "ZVB",
+			"name": "Zevenbergen",
+			"lat": 51.6418000001897,
+			"lon": 4.6103000006823,
+			"reizigers": 971
+		},
+		{
+			"code": "ZTM",
+			"name": "Zoetermeer",
+			"lat": 52.0475000000131,
+			"lon": 4.47809999945156,
+			"reizigers": 2367
+		},
+		{
+			"code": "ZTMO",
+			"name": "Zoetermeer Oost",
+			"lat": 52.0465000002289,
+			"lon": 4.49240000022925,
+			"reizigers": 1515
+		},
+		{
+			"code": "ZP",
+			"name": "Zutphen",
+			"lat": 52.1447000004043,
+			"lon": 6.19420000001933,
+			"reizigers": 10085
+		},
+		{
+			"code": "ZWD",
+			"name": "Zwijndrecht",
+			"lat": 51.8157000003539,
+			"lon": 4.6409000004668,
+			"reizigers": 4487
+		},
+		{
+			"code": "ZL",
+			"name": "Zwolle",
+			"lat": 52.5056,
+			"lon": 6.08979999966119,
+			"reizigers": 33807
+		}
+	]
+}

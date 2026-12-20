@@ -1,15 +1,13 @@
-FROM node:26-slim AS manifests
+FROM node:26-slim AS deps
 WORKDIR /app
-COPY . .
-RUN find . -type f ! -name package.json ! -name package-lock.json ! -name .npmrc -delete
+COPY package.json package-lock.json .npmrc ./
+RUN npm ci --ignore-scripts
 
 FROM node:26-slim AS build
 WORKDIR /app
-COPY --from=manifests /app .
-RUN npm ci
+COPY --from=deps /app/node_modules node_modules
 COPY . .
-RUN npm run build
-RUN for app in apps/*; do mkdir -p /out/$app && cp -r $app/build /out/$app/; done
+RUN npx svelte-kit sync && npm run build
 
 FROM node:26-slim
 WORKDIR /app
@@ -19,10 +17,10 @@ ENV HOST=0.0.0.0
 ENV PORT=4000
 ENV PROTOCOL_HEADER=x-forwarded-proto
 ENV HOST_HEADER=x-forwarded-host
-ENV IMAGE_CACHE_DIR=/data/images
-ENV APP=gemeentle
-COPY --from=build /out/apps apps
+ENV DATA_DIR=/data
+COPY --from=build /app/build build
+COPY --from=build /app/package.json package.json
 RUN mkdir -p /data
 VOLUME ["/data"]
 EXPOSE 4000
-CMD ["sh", "-c", "exec node apps/$APP/build"]
+CMD ["node", "build"]

@@ -4,9 +4,10 @@
 .env
 **/.env
 **/node_modules
-**/.svelte-kit
-**/build
-**/.cache
+.svelte-kit
+build
+.cache
+.data
 Shakefile
 Liftfile
 *.md

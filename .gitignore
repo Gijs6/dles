@@ -2,6 +2,7 @@ node_modules
 .svelte-kit
 build
 .cache
+.data
 .env
 VERSION
 vite.config.ts.timestamp-*

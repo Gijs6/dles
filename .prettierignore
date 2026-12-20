@@ -1,5 +1,5 @@
 package-lock.json
 **/.svelte-kit
 **/build
-.claude
-PROMPT.md
+.data
+src/data/*.json

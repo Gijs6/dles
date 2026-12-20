@@ -1,16 +1,11 @@
 #!/bin/bash
 
-_app() {
-  [ -n "$1" ] && [ -d "apps/$1" ] || _shake_err "usage: shake $TARGET <$(ls apps | paste -sd '|')>"
-}
-
 setup() {
   i:npm_install
 }
 
 serve() {
-  _app "${1:-}"
-  npm run dev -w "apps/$1"
+  npm run dev
 }
 
 test() {
@@ -26,9 +21,15 @@ build() {
   npm run build
 }
 
+data() {
+  case "${1:-}" in
+    stations) npm run data:stations ;;
+    *) _shake_err "usage: shake $TARGET <stations>" ;;
+  esac
+}
+
 deploy() {
-  _app "${1:-}"
   test || _shake_err "tests failed"
   i:version
-  lift deploy "$1" && echo "Deployed $1"
+  lift deploy dles && echo "Deployed dles"
 }

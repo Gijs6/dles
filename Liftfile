@@ -1,7 +1,5 @@
 registry: ghcr.io
 cluster: dupunk.to
 services:
-  - name: gemeentle
-    image: gijs6/gemeentle
-  - name: stationdle
-    image: gijs6/stationdle
+  - name: dles
+    image: gijs6/dles

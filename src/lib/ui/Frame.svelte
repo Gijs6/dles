@@ -1,0 +1,190 @@
+<script lang="ts">
+	import type { Snippet } from 'svelte';
+	import { useGame } from './context.ts';
+	import Icon from './Icon.svelte';
+
+	let {
+		hero,
+		stage,
+		status,
+		action,
+		left,
+		archive = null,
+		stats = null
+	}: {
+		hero: Snippet;
+		stage?: Snippet;
+		status?: Snippet;
+		action?: Snippet;
+		left?: Snippet;
+		archive?: string | null;
+		stats?: string | null;
+	} = $props();
+
+	const { game, t, href, openHelp, openStats } = useGame();
+</script>
+
+<header class="frame__header">
+	<a class="frame__name" href={href('/')}>{game.name}</a>
+	<nav class="frame__nav" aria-label={t.options}>
+		<button
+			type="button"
+			class="frame__tool"
+			aria-label={t.help}
+			aria-haspopup="dialog"
+			onclick={openHelp}
+		>
+			<Icon name="help" size={22} stroke={2} />
+		</button>
+		<button
+			type="button"
+			class="frame__tool"
+			aria-label={t.stats}
+			aria-haspopup="dialog"
+			onclick={() => openStats(stats)}
+		>
+			<Icon name="stats" size={22} stroke={2} />
+		</button>
+		{#if archive}
+			<a class="frame__tool" href={archive} aria-label={t.archive}
+				><Icon name="archive" size={22} stroke={2} /></a
+			>
+		{/if}
+	</nav>
+</header>
+
+<main class="frame__main">
+	<div class="frame__hero">{@render hero()}</div>
+	{#if stage}
+		<div class="frame__stage">{@render stage()}</div>
+	{/if}
+	{@render status?.()}
+	{#if action}
+		<div class="frame__action">{@render action()}</div>
+	{/if}
+	{@render left?.()}
+</main>
+
+<footer class="frame__footer">
+	{t.madeBy}
+	<a href="https://gijs6.nl" target="_blank" rel="noopener noreferrer external">gijs6</a>
+</footer>
+
+<style>
+	.frame__header,
+	.frame__hero {
+		background: var(--band);
+		color: var(--on-band);
+		box-shadow: var(--shadow-high);
+
+		:global(:focus-visible) {
+			outline-color: var(--on-band);
+		}
+	}
+
+	.frame__header {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+		height: 60px;
+		margin: 10px 10px 0;
+		padding: 0 4px 0 16px;
+		border-radius: var(--radius) var(--radius) 0 0;
+	}
+
+	.frame__name {
+		flex: 1;
+		color: var(--on-band);
+		font-size: 20px;
+		font-weight: 700;
+		letter-spacing: -0.02em;
+		text-decoration: none;
+
+		&:hover {
+			color: var(--on-band);
+		}
+	}
+
+	.frame__nav {
+		display: flex;
+		gap: 2px;
+	}
+
+	.frame__tool {
+		display: grid;
+		place-items: center;
+		width: 44px;
+		height: 44px;
+		padding: 0;
+		border: 0;
+		border-radius: 50%;
+		background: none;
+		color: var(--on-band);
+		cursor: pointer;
+
+		&:hover {
+			background: var(--on-band-fill);
+			color: var(--on-band);
+		}
+	}
+
+	.frame__main {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+		padding: 0 12px;
+	}
+
+	.frame__hero {
+		margin: 0 -2px;
+		padding: 6px 16px 22px;
+		border-radius: 0 0 var(--radius) var(--radius);
+	}
+
+	.frame__stage,
+	.frame__action {
+		padding: 16px;
+		border-radius: var(--radius);
+		background: var(--card);
+		box-shadow: var(--shadow-high);
+	}
+
+	.frame__action {
+		display: flex;
+		align-items: flex-end;
+		gap: 14px;
+	}
+
+	.frame__footer {
+		padding: 20px 12px 32px;
+		font-size: 13px;
+		color: var(--muted);
+		text-align: center;
+	}
+
+	@media (min-width: 768px) {
+		.frame__header {
+			margin: 16px max(12px, calc((100% - var(--wide) - 48px) / 2)) 0;
+			padding: 0 24px;
+		}
+
+		.frame__name {
+			font-size: 22px;
+		}
+
+		.frame__main {
+			gap: 16px;
+			padding: 0 max(24px, calc((100% - var(--wide)) / 2));
+		}
+
+		.frame__hero {
+			margin: 0 -24px -86px;
+			padding: 28px 24px 110px;
+		}
+
+		.frame__action {
+			padding: 18px 20px;
+		}
+	}
+</style>
