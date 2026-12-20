@@ -13,7 +13,7 @@ export const variables = defineEnvVars({
 	},
 	BINAS_DIR: {
 		schema: optional,
-		description: 'Folder with the generated Binasdle crops and tiles (default .binas).'
+		description: 'Folder with the generated Binasle crops and tiles (default .binas).'
 	},
 	NS_API_KEY: {
 		schema: optional,

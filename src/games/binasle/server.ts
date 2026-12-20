@@ -35,7 +35,7 @@ const puzzleOf = (key: string) => config.puzzles.find((p) => p.key === key)!;
 
 function cut(): Table[] {
 	const list = pool();
-	if (!list.length) throw new Error(`binasdle: no tiles in ${binasDir('manifest.json')}`);
+	if (!list.length) throw new Error(`binasle: no tiles in ${binasDir('manifest.json')}`);
 	return list;
 }
 
@@ -53,7 +53,7 @@ async function webp(table: Table, name: string, cache: string): Promise<Response
 	}
 }
 
-const schedule = memoize((...parts: string[]) => cycle(cut(), seed('binasdle', ...parts)), {
+const schedule = memoize((...parts: string[]) => cycle(cut(), seed('binasle', ...parts)), {
 	key: (...parts) => parts.join(':')
 });
 
@@ -73,7 +73,7 @@ const tileKey = (table: Table, date: string) => `${date}:${table.id}`;
 const tileOrder = memoize(
 	(table: Table, date: string): number[] => {
 		const { ink } = tiles()[table.id];
-		const random = new PyRandom(seed('binasdle', tileKey(table, date)));
+		const random = new PyRandom(seed('binasle', tileKey(table, date)));
 		const all = ink.map((_, i) => i);
 		return [
 			...random.shuffle(all.filter((i) => ink[i] >= INKED)),
@@ -83,7 +83,7 @@ const tileOrder = memoize(
 	{ key: tileKey, limit: 64 }
 );
 
-const secret = () => seed('binasdle', 'tiles');
+const secret = () => seed('binasle', 'tiles');
 
 function signedPath(puzzle: PuzzleConfig, date: string, name: string): string {
 	return `${imagePath(puzzle.key, date, name)}?t=${sign(secret(), puzzle.id, date, name)}`;
@@ -170,7 +170,7 @@ const chapters = memoize(() => Map.groupBy(cut(), (table) => table.main));
 
 const row = memoize(
 	(date: string): Table[] => {
-		const random = new PyRandom(seed('binasdle', 'volgorde', date));
+		const random = new PyRandom(seed('binasle', 'volgorde', date));
 		return random
 			.shuffle([...chapters().values()])
 			.slice(0, ROW_SIZE)
@@ -193,7 +193,7 @@ const volgorde = new OrderPuzzle(config, puzzleOf('volgorde'), {
 const rank = memoize(() => new Map(cut().map((table, i) => [table, i])));
 
 const eerder = new ChainPuzzle(config, puzzleOf('eerder'), {
-	seed: () => seed('binasdle', 'eerder'),
+	seed: () => seed('binasle', 'eerder'),
 	get entries() {
 		return cut();
 	},

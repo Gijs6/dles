@@ -5,7 +5,7 @@ import config from './config.ts';
 
 export default [
 	new ChainPuzzle(config, config.puzzles[0], {
-		seed: () => seed('inwonerdle'),
+		seed: () => seed('bevolkle'),
 		entries: gemeenten.filter((g) => g.inwoners),
 		name: (g) => g.name,
 		value: (g) => g.inwoners!

@@ -5,7 +5,7 @@ import config from './config.ts';
 
 export default [
 	new ChainPuzzle(config, config.puzzles[0], {
-		seed: () => seed('reizigerdle'),
+		seed: () => seed('reizigersle'),
 		entries: stations,
 		name: (s) => s.name,
 		value: (s) => s.reizigers

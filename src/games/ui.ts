@@ -1,16 +1,16 @@
 import type { GameUi } from '#lib/ui/context.ts';
 import gemeentle from './gemeentle/ui.ts';
-import inwonerdle from './inwonerdle/ui.ts';
-import reizigerdle from './reizigerdle/ui.ts';
+import bevolkle from './bevolkle/ui.ts';
+import reizigersle from './reizigersle/ui.ts';
 import reistijdle from './reistijdle/ui.ts';
 import unicodle from './unicodle/ui.ts';
-import binasdle from './binasdle/ui.ts';
+import binasle from './binasle/ui.ts';
 
 export const UI: Record<string, GameUi> = {
 	gemeentle,
-	inwonerdle,
-	reizigerdle,
+	bevolkle,
+	reizigersle,
 	reistijdle,
 	unicodle,
-	binasdle
+	binasle
 };

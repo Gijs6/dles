@@ -28,8 +28,8 @@ data() {
   case "${1:-}" in
     stations) npm run data:stations ;;
     unicodle) npm run data:unicodle ;;
-    binasdle) npm run data:binasdle ;;
-    *) _shake_err "usage: shake $TARGET <stations|unicodle|binasdle>" ;;
+    binasle) npm run data:binasle ;;
+    *) _shake_err "usage: shake $TARGET <stations|unicodle|binasle>" ;;
   esac
 }
 

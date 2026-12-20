@@ -9,8 +9,8 @@ export interface Crop {
 	rotate?: 0 | 90 | 180 | 270;
 }
 
-export const BOOK = 'src/data/binasdle/book.json';
-export const CROPS = 'src/data/binasdle/crops.json';
+export const BOOK = 'src/data/binasle/book.json';
+export const CROPS = 'src/data/binasle/crops.json';
 export const CACHE = '.cache/binas';
 export const PAGES = `${CACHE}/pages`;
 export const PROPOSALS = `${CACHE}/proposals.json`;

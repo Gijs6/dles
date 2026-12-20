@@ -10,10 +10,10 @@ RUN apt-get update \
 WORKDIR /app
 COPY --from=deps /app/node_modules node_modules
 COPY package.json binas.pdf ./
-COPY scripts/binasdle.ts scripts/binasdle.ts
-COPY src/games/binasdle/crops.ts src/games/binasdle/crops.ts
-COPY src/data/binasdle src/data/binasdle
-RUN BINAS_DIR=/out/binas node scripts/binasdle.ts cut
+COPY scripts/binasle.ts scripts/binasle.ts
+COPY src/games/binasle/crops.ts src/games/binasle/crops.ts
+COPY src/data/binasle src/data/binasle
+RUN BINAS_DIR=/out/binas node scripts/binasle.ts cut
 
 FROM node:26-slim AS build
 WORKDIR /app

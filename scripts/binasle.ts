@@ -12,7 +12,7 @@ import {
 	readJson,
 	writeJson,
 	type Crop
-} from '#games/binasdle/crops.ts';
+} from '#games/binasle/crops.ts';
 
 interface Table {
 	id: string;
@@ -273,6 +273,6 @@ if (command === 'propose') await proposeAll();
 else if (command === 'cut') await cut();
 else if (command === 'pages') extract();
 else {
-	console.error('usage: node scripts/binasdle.ts propose | cut [--proposals] | pages');
+	console.error('usage: node scripts/binasle.ts propose | cut [--proposals] | pages');
 	process.exit(1);
 }

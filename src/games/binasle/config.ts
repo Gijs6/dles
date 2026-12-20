@@ -11,9 +11,9 @@ const code = {
 };
 
 export default defineGame({
-	id: 'binasdle',
-	name: 'Binasdle',
-	domain: 'binasdle.gijs6.nl',
+	id: 'binasle',
+	name: 'Binasle',
+	domain: 'binasle.gijs6.nl',
 	lang: 'nl',
 	description: 'Welke Binas-tabel is dit?',
 	main: '#0e5aa7',
@@ -22,7 +22,7 @@ export default defineGame({
 	puzzles: [
 		{
 			key: 'tegels',
-			id: 'binasdle',
+			id: 'binasle',
 			variant: { mode: 'Tegels' },
 			kind: 'guess',
 			max: 6,
@@ -31,7 +31,7 @@ export default defineGame({
 		},
 		{
 			key: 'titel',
-			id: 'binasdle-titel',
+			id: 'binasle-titel',
 			variant: { mode: 'Titel' },
 			kind: 'guess',
 			max: 6,
@@ -40,7 +40,7 @@ export default defineGame({
 		},
 		{
 			key: 'volgorde',
-			id: 'binasdle-volgorde',
+			id: 'binasle-volgorde',
 			variant: { mode: 'Volgorde' },
 			kind: 'order',
 			max: 5,
@@ -54,7 +54,7 @@ export default defineGame({
 		},
 		{
 			key: 'eerder',
-			id: 'binasdle-eerder',
+			id: 'binasle-eerder',
 			variant: { mode: 'Eerder of later' },
 			kind: 'chain',
 			countdown: 'Volgende reeks over',

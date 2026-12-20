@@ -1,9 +1,9 @@
 import { defineGame } from '#lib/config.ts';
 
 export default defineGame({
-	id: 'inwonerdle',
-	name: 'Inwonerdle',
-	domain: 'inwonerdle.gijs6.nl',
+	id: 'bevolkle',
+	name: 'Bevolkle',
+	domain: 'bevolkle.gijs6.nl',
 	lang: 'nl',
 	description: 'Meer of minder inwoners?',
 	main: '#2b3a8f',
@@ -12,7 +12,7 @@ export default defineGame({
 	puzzles: [
 		{
 			key: '',
-			id: 'inwonerdle',
+			id: 'bevolkle',
 			variant: null,
 			kind: 'chain',
 			countdown: 'Volgende reeks over',

@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { BINAS_DIR } from '$app/env/private';
-import book from '#data/binasdle/book.json' with { type: 'json' };
+import book from '#data/binasle/book.json' with { type: 'json' };
 
 export interface Table {
 	id: string;

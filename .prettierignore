@@ -5,4 +5,4 @@ package-lock.json
 .binas
 src/data/unicodle
 src/data/*.json
-src/data/binasdle/book.json
+src/data/binasle/book.json

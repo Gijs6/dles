@@ -1,9 +1,9 @@
 import { defineGame } from '#lib/config.ts';
 
 export default defineGame({
-	id: 'reizigerdle',
-	name: 'Reizigerdle',
-	domain: 'reizigerdle.gijs6.nl',
+	id: 'reizigersle',
+	name: 'Reizigersle',
+	domain: 'reizigersle.gijs6.nl',
 	lang: 'nl',
 	description: 'Meer of minder reizigers?',
 	main: '#5a3d2e',
@@ -12,7 +12,7 @@ export default defineGame({
 	puzzles: [
 		{
 			key: '',
-			id: 'reizigerdle',
+			id: 'reizigersle',
 			variant: null,
 			kind: 'chain',
 			countdown: 'Volgende reeks over',
