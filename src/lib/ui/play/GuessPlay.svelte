@@ -34,7 +34,7 @@
 	const revealOnStage = $derived(view.reveal?.length === 1 && view.reveal[0].kind === 'custom');
 	const stageHint = $derived(done && revealOnStage ? view.reveal![0] : view.hero);
 	const showReveal = $derived(done && !!view.reveal?.length && !revealOnStage);
-	const hasSide = $derived(showReveal || view.hints.length > 0 || wrong.length > 0);
+	const hasSide = $derived(showReveal || view.hints.length > 0);
 
 	const fresh = $derived(view.guesses.slice(play.fresh).map((g) => g.value));
 
@@ -169,6 +169,9 @@
 			<HintList hints={view.hints} />
 		</Card>
 	{/if}
+{/snippet}
+
+{#snippet moves()}
 	{#if wrong.length}
 		<GuessList guesses={wrong} choices={view.choices} {fresh} />
 	{/if}
@@ -179,6 +182,7 @@
 	stage={stageHint ? stage : undefined}
 	{status}
 	{action}
+	{moves}
 	{done}
 	left={hasSide ? left : undefined}
 	archive={puzzleHref(puzzle, `/${t.path.archive}`)}

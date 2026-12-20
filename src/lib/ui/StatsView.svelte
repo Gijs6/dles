@@ -34,15 +34,15 @@
 <dl class="stats-view__cards">
 	<div class="stats-view__card">
 		<dt class="stats-view__term">{t.played}</dt>
-		<dd class="stats-view__value tabular">{stats.played}</dd>
+		<dd class="stats-view__value">{stats.played}</dd>
 	</div>
 	<div class="stats-view__card">
 		<dt class="stats-view__term">{t.streak}</dt>
-		<dd class="stats-view__value tabular">{stats.currentStreak}</dd>
+		<dd class="stats-view__value">{stats.currentStreak}</dd>
 	</div>
 	<div class="stats-view__card">
 		<dt class="stats-view__term">{t.best}</dt>
-		<dd class="stats-view__value tabular">{stats.bestStreak}</dd>
+		<dd class="stats-view__value">{stats.bestStreak}</dd>
 	</div>
 </dl>
 

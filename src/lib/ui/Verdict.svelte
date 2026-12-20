@@ -29,7 +29,7 @@
 	role="status"
 >
 	{#if points !== null}
-		<span class="verdict__mark tabular" aria-hidden="true">{points}</span>
+		<span class="verdict__mark" aria-hidden="true">{points}</span>
 		<span class="visually-hidden">{points} {unit}</span>
 	{:else if tone !== 'neutral'}
 		<span class="verdict__mark"
@@ -115,9 +115,9 @@
 		}
 
 		.verdict__progress {
-			padding: 7px 10px;
-			border-radius: var(--radius-pill);
-			background: var(--card);
+			--dot-edge: 0 0 0 2px #fff;
+			--dot-empty: rgba(255, 255, 255, 0.3);
+			--dot-ring: transparent;
 		}
 	}
 

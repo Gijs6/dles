@@ -8,6 +8,7 @@
 		stage,
 		status,
 		action,
+		moves,
 		left,
 		archive = null,
 		stats = null,
@@ -18,6 +19,7 @@
 		stage?: Snippet;
 		status?: Snippet;
 		action?: Snippet;
+		moves?: Snippet;
 		left?: Snippet;
 		archive?: string | null;
 		stats?: string | null;
@@ -31,6 +33,18 @@
 	const split = $derived(play && !!left);
 	const roomy = $derived(split || wide);
 </script>
+
+{#snippet stageCard()}
+	{#if stage}
+		<div class="frame__stage">{@render stage()}</div>
+	{/if}
+{/snippet}
+
+{#snippet actionCard()}
+	{#if action}
+		<div class="frame__action">{@render action()}</div>
+	{/if}
+{/snippet}
 
 <header class="frame__header" class:frame__header--wide={roomy}>
 	<a class="frame__name" href={href('/')}>{game.name}</a>
@@ -65,14 +79,16 @@
 	<div class="frame__hero">{@render hero()}</div>
 	{#if play}
 		<div class="frame__column">
-			{#if done}{@render status?.()}{/if}
-			{#if stage}
-				<div class="frame__stage">{@render stage()}</div>
+			{#if done}
+				{@render status?.()}
+				{@render actionCard()}
+				{@render stageCard()}
+			{:else}
+				{@render stageCard()}
+				{@render status?.()}
+				{@render actionCard()}
 			{/if}
-			{#if !done}{@render status?.()}{/if}
-			{#if action}
-				<div class="frame__action">{@render action()}</div>
-			{/if}
+			{@render moves?.()}
 		</div>
 	{/if}
 	{#if left}

@@ -32,27 +32,25 @@
 </script>
 
 <div class="countdown">
-	<span class="countdown__label" {id}>{label}</span>
 	<output class="countdown__value tabular" role="timer" aria-live="off" aria-labelledby={id}
 		>{text}</output
 	>
+	<span class="countdown__label" {id}>{label}</span>
 </div>
 
 <style>
 	.countdown {
 		display: flex;
-		align-items: baseline;
-		justify-content: space-between;
-		gap: 12px;
-		padding-top: 12px;
-		border-top: 1px solid var(--divider);
-		font-size: 14px;
+		flex-direction: column;
+		gap: 2px;
+		font-size: 13px;
 		color: var(--muted);
 	}
 
 	.countdown__value {
-		font-size: 20px;
+		font-size: 26px;
 		font-weight: 700;
+		line-height: 1.1;
 		color: var(--ink);
 	}
 </style>

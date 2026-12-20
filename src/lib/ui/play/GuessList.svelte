@@ -17,7 +17,7 @@
 	const choiceSrc = (id: string) => choices?.find((c) => c.id === id)?.src;
 </script>
 
-<Card title={t.guesses}>
+<Card label={t.guesses}>
 	{#if detailed}
 		<ol class="guess-list">
 			{#each guesses as guess (guess.value)}
@@ -96,7 +96,7 @@
 	.guess-chips {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 8px;
+		gap: 8px 18px;
 		margin: 0;
 		padding: 0;
 		list-style: none;
@@ -106,11 +106,8 @@
 		display: inline-flex;
 		align-items: center;
 		gap: 6px;
-		height: 34px;
-		padding: 0 12px 0 6px;
-		border-radius: var(--radius-pill);
-		background: var(--chip);
 		font-size: 15px;
+		font-weight: 600;
 	}
 
 	.guess-chips__chip--fresh,
@@ -189,7 +186,7 @@
 	.guess-list__meta {
 		display: flex;
 		flex-wrap: wrap;
-		gap: 6px;
+		gap: 4px 14px;
 		margin-top: 4px;
 		font-size: 13px;
 		color: var(--muted);
@@ -204,10 +201,6 @@
 		display: inline-flex;
 		align-items: center;
 		gap: 3px;
-		height: 24px;
-		padding: 0 8px;
-		border-radius: var(--radius-pill);
-		background: var(--chip);
 	}
 
 	.guess-list__info--strong {

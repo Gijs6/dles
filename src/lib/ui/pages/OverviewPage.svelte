@@ -62,8 +62,8 @@
 			{formatDate(today, locale, { weekday: 'long', day: 'numeric', month: 'long' })}
 		</h1>
 		<p class="overview-page__streak">
-			<span class="overview-page__streak-value tabular">{streak}</span>
-			<span class="overview-page__streak-label">{t.dayStreak}</span>
+			<span class="overview-page__streak-value">{streak}</span>
+			<span class="overview-page__streak-label">{t.dayStreak(streak)}</span>
 		</p>
 	</div>
 {/snippet}

@@ -15,7 +15,7 @@
 
 {#snippet hero()}
 	<div class="error-page__hero">
-		<p class="error-page__code tabular">{page.status}</p>
+		<p class="error-page__code">{page.status}</p>
 		<h1 class="hero-title">{title}</h1>
 	</div>
 {/snippet}

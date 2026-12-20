@@ -52,7 +52,7 @@
 			>
 			<span class="visually-hidden">{t.unknown}</span>
 		{:else}
-			<span class="chain-play__side-value tabular">{number.format(value)}</span>
+			<span class="chain-play__side-value">{number.format(value)}</span>
 		{/if}
 		<span class="chain-play__side-unit">{text.unit}</span>
 	</div>
@@ -86,7 +86,7 @@
 {/snippet}
 
 {#snippet left()}
-	<Card title={done ? t.wholeChain : t.yourChain}>
+	<Card title={done ? t.wholeChain : null} label={t.yourChain}>
 		<ChainTimeline steps={shown} unit={text.unit} fresh={play.fresh} />
 	</Card>
 {/snippet}

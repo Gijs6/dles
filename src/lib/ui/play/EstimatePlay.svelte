@@ -6,6 +6,7 @@
 	import DayNav from '#lib/ui/DayNav.svelte';
 	import Dots from '#lib/ui/Dots.svelte';
 	import Frame from '#lib/ui/Frame.svelte';
+	import Icon from '#lib/ui/Icon.svelte';
 	import Result from '#lib/ui/Result.svelte';
 	import { pointsTone } from '#lib/ui/tones.ts';
 	import Verdict from '#lib/ui/Verdict.svelte';
@@ -23,7 +24,12 @@
 	const rounds = $derived(board.view.rounds);
 	const done = $derived(!!board.result);
 	const index = $derived(rounds.findIndex((r) => r.guess === null));
-	const current = $derived(index >= 0 ? rounds[index] : rounds.at(-1)!);
+	let revealed = $state<number | null>(null);
+	const current = $derived(
+		revealed !== null ? rounds[revealed] : index >= 0 ? rounds[index] : rounds.at(-1)!
+	);
+	const finished = $derived(done && revealed === null);
+	let nextButton = $state<HTMLButtonElement>();
 	const total = $derived(rounds.reduce((sum, r) => sum + (r.points ?? 0), 0));
 	const max = $derived(rounds.length * 100);
 
@@ -35,9 +41,20 @@
 
 	async function submit(event: SubmitEvent) {
 		event.preventDefault();
-		await play.move(String(minutes));
+		const round = index;
+		if (await play.move(String(minutes))) {
+			revealed = round;
+			requestAnimationFrame(() => nextButton?.focus());
+		}
 	}
 
+	function advance(event?: Event) {
+		event?.preventDefault();
+		revealed = null;
+		requestAnimationFrame(() => document.getElementById('estimate')?.focus());
+	}
+
+	const at = (m: number) => Math.min(m, SLIDER_MAX) / SLIDER_MAX;
 	const hours = (m: number) => (m >= 60 ? t.hoursMinutes(Math.floor(m / 60), m % 60) : '');
 
 	const played = $derived(rounds.filter((r) => r.guess !== null));
@@ -66,7 +83,7 @@
 {/snippet}
 
 {#snippet status()}
-	{#if done}
+	{#if finished}
 		<Verdict
 			tone={pointsTone(total / rounds.length)}
 			points={total}
@@ -91,56 +108,81 @@
 {/snippet}
 
 {#snippet action()}
-	{#if done}
+	{#if finished}
 		<Result {puzzle} {board} date={day.date} isToday={day.isToday} />
 	{:else}
-		{@render bar()}
+		{@render bar(revealed !== null ? rounds[revealed] : null)}
 	{/if}
 {/snippet}
 
 {#snippet left()}
-	{#if played.length}
-		<Card title={done ? t.routes : t.ridesDone}>
-			{#snippet aside()}
-				<span class="estimate-play__total"
-					><b class="estimate-play__total-value tabular">{total}</b> {t.pointsOf(max)}</span
-				>
-			{/snippet}
-			<RoundList rounds={played} routes={done} />
-		</Card>
-	{/if}
+	<Card title={finished ? t.routes : t.rides}>
+		{#snippet aside()}
+			<span class="estimate-play__total"
+				><b class="estimate-play__total-value">{total}</b> {t.pointsOf(max)}</span
+			>
+		{/snippet}
+		<RoundList {rounds} routes={finished} current={revealed ?? index} />
+	</Card>
 {/snippet}
 
-{#snippet bar()}
-	<form class="estimate-play__form" onsubmit={submit} novalidate>
+{#snippet bar(round: (typeof rounds)[number] | null)}
+	{@const guess = round?.guess ?? minutes}
+	{@const actual = round?.actual ?? null}
+	<form class="estimate-play__form" onsubmit={round ? advance : submit} novalidate>
 		{#if play.error}<p class="form-error" role="alert">{t.network}</p>{/if}
 		<label class="estimate-play__question" for="estimate">{text.question}</label>
-		<input
-			id="estimate"
-			class="estimate-play__slider"
-			type="range"
-			min="1"
-			max={SLIDER_MAX}
-			value={Math.min(minutes, SLIDER_MAX)}
-			oninput={slide}
-			aria-valuetext="{minutes} {t.minutes.toLowerCase()}{hours(minutes)
-				? ` (${hours(minutes)})`
-				: ''}"
-			style:--fill="{(Math.min(minutes, SLIDER_MAX) / SLIDER_MAX) * 100}%"
-		/>
-		<div class="estimate-play__scale">
+		<div class="estimate-play__control">
+			<input
+				id="estimate"
+				class="estimate-play__slider tone-{round ? pointsTone(round.points ?? 0) : 'neutral'}"
+				type="range"
+				min="1"
+				max={SLIDER_MAX}
+				value={Math.min(guess, SLIDER_MAX)}
+				disabled={!!round}
+				class:estimate-play__slider--revealed={round && actual !== null}
+				style:--from={round && actual !== null ? Math.min(at(guess), at(actual)) : 0}
+				style:--to={round && actual !== null ? Math.max(at(guess), at(actual)) : 0}
+				oninput={slide}
+				aria-valuetext="{guess} {t.minutes.toLowerCase()}{hours(guess) ? ` (${hours(guess)})` : ''}"
+				style:--fill="{at(guess) * 100}%"
+			/>
+			{#if round && actual !== null}
+				<span class="estimate-play__actual" style:--at={at(actual)} aria-hidden="true">
+					<span class="estimate-play__actual-label"
+						>{actual > SLIDER_MAX ? `${SLIDER_MAX}+` : actual}</span
+					>
+				</span>
+			{/if}
+		</div>
+		<div class="estimate-play__scale" class:estimate-play__scale--hidden={!!round}>
 			<span>0 {t.minutesShort}</span><span>{t.sliderEnd}</span>
 		</div>
 		<div class="estimate-play__row">
-			<p class="estimate-play__readout">
-				<span class="estimate-play__value tabular">{minutes}</span>
-				<span class="estimate-play__unit"
-					>{t.minutes.toLowerCase()}{hours(minutes) ? ` (${hours(minutes)})` : ''}</span
+			{#if round && actual !== null}
+				<p class="estimate-play__readout">
+					<span class="visually-hidden">{t.actualTime}:</span>
+					<span class="estimate-play__value">{actual}</span>
+					<span class="estimate-play__unit"
+						>{t.minutes.toLowerCase()}{hours(actual) ? ` (${hours(actual)})` : ''}</span
+					>
+				</p>
+				<button type="submit" class="button" bind:this={nextButton}>
+					{done ? t.showResult : t.nextRide}
+					<Icon name="next" size={20} stroke={2.4} />
+				</button>
+			{:else}
+				<p class="estimate-play__readout">
+					<span class="estimate-play__value">{minutes}</span>
+					<span class="estimate-play__unit"
+						>{t.minutes.toLowerCase()}{hours(minutes) ? ` (${hours(minutes)})` : ''}</span
+					>
+				</p>
+				<button type="submit" class="button" aria-disabled={play.pending || undefined}
+					>{t.submit}</button
 				>
-			</p>
-			<button type="submit" class="button" aria-disabled={play.pending || undefined}
-				>{t.submit}</button
-			>
+			{/if}
 		</div>
 	</form>
 {/snippet}
@@ -157,8 +199,8 @@
 	{hero}
 	{status}
 	{action}
-	{done}
-	left={played.length ? left : undefined}
+	done={finished}
+	{left}
 	archive={puzzleHref(puzzle, `/${t.path.archive}`)}
 	stats={puzzle.key}
 />
@@ -204,6 +246,8 @@
 	}
 
 	.estimate-play__slider {
+		--track: linear-gradient(to right, var(--main-text) var(--fill), var(--tint) var(--fill));
+		display: block;
 		width: 100%;
 		height: 40px;
 		margin: 0;
@@ -214,13 +258,13 @@
 		&::-webkit-slider-runnable-track {
 			height: 4px;
 			border-radius: 2px;
-			background: linear-gradient(to right, var(--main-text) var(--fill), var(--tint) var(--fill));
+			background: var(--track);
 		}
 
 		&::-moz-range-track {
 			height: 4px;
 			border-radius: 2px;
-			background: linear-gradient(to right, var(--main-text) var(--fill), var(--tint) var(--fill));
+			background: var(--track);
 		}
 
 		&::-webkit-slider-thumb {
@@ -280,12 +324,54 @@
 	}
 
 	.estimate-play__distance {
-		align-self: flex-start;
-		padding: 4px 10px;
-		border-radius: var(--radius-pill);
-		background: var(--on-band-fill);
 		font-size: 14px;
 		font-weight: 600;
+		color: var(--on-band-muted);
+	}
+
+	.estimate-play__control {
+		position: relative;
+	}
+
+	.estimate-play__actual {
+		position: absolute;
+		top: 50%;
+		left: calc(12px + (100% - 24px) * var(--at));
+		width: 4px;
+		height: 24px;
+		border-radius: 2px;
+		background: var(--ink);
+		transform: translate(-50%, -50%);
+	}
+
+	.estimate-play__actual-label {
+		position: absolute;
+		top: calc(100% + 2px);
+		left: 50%;
+		font-size: 13px;
+		font-weight: 600;
+		white-space: nowrap;
+		transform: translateX(-50%);
+	}
+
+	.estimate-play__slider--revealed {
+		--a: calc(12px + (100% - 24px) * var(--from));
+		--b: calc(12px + (100% - 24px) * var(--to));
+		--track: linear-gradient(
+			to right,
+			var(--tint) var(--a),
+			var(--tone) var(--a) var(--b),
+			var(--tint) var(--b)
+		);
+		cursor: default;
+	}
+
+	.estimate-play__slider:disabled {
+		opacity: 1;
+	}
+
+	.estimate-play__scale--hidden {
+		visibility: hidden;
 	}
 
 	.estimate-play__form {

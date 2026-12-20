@@ -26,10 +26,11 @@
 		height: 18px;
 		border-radius: 50%;
 		background: var(--tone);
+		box-shadow: var(--dot-edge, none);
 	}
 
 	.dots__dot--empty {
-		background: none;
-		box-shadow: inset 0 0 0 2px var(--ring);
+		background: var(--dot-empty, none);
+		box-shadow: inset 0 0 0 2px var(--dot-ring, var(--ring));
 	}
 </style>
