@@ -1,6 +1,6 @@
 import type { Board, Day, MoveOutcome, Suggestion, View } from '#lib/board.ts';
 import type { GameConfig, PuzzleConfig } from '#lib/config.ts';
-import { addDays, dayNumber, isDate, today } from '#lib/day.ts';
+import { EPOCH, addDays, dayNumber, isDate, today } from '#lib/day.ts';
 import { STRINGS, type Strings } from '#lib/i18n.ts';
 
 export class Unavailable extends Error {}
@@ -42,11 +42,11 @@ export abstract class Puzzle<V extends View = View> {
 	}
 
 	number(date: string): number {
-		return dayNumber(this.game.epoch, date);
+		return dayNumber(date);
 	}
 
 	isPlayable(date: string): boolean {
-		return isDate(date) && date >= this.game.epoch && date <= this.today();
+		return isDate(date) && date >= EPOCH && date <= this.today();
 	}
 
 	imagePath(date: string, name: string): string {
@@ -62,7 +62,7 @@ export abstract class Puzzle<V extends View = View> {
 			today: now,
 			number: this.number(date),
 			isToday: date === now,
-			prev: date > this.game.epoch ? addDays(date, -1) : null,
+			prev: date > EPOCH ? addDays(date, -1) : null,
 			next: date < now ? addDays(date, 1) : null,
 			initial
 		};

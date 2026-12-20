@@ -1,5 +1,5 @@
 import { NS_API_KEY } from '$app/env/private';
-import { addDays, today } from '#lib/day.ts';
+import { EPOCH, addDays, today } from '#lib/day.ts';
 import { stations } from '#lib/server/datasets.ts';
 import { distanceKm } from '#lib/server/geo.ts';
 import { memoize } from '#lib/server/memoize.ts';
@@ -20,7 +20,7 @@ const pairs = memoize((date: string) => pairsFor(seed('reistijdle'), date, stati
 function warm() {
 	const last = addDays(today(), AHEAD_DAYS);
 	const all: Pair[] = [];
-	for (let date = config.epoch; date <= last; date = addDays(date, 1)) all.push(...pairs(date));
+	for (let date = EPOCH; date <= last; date = addDays(date, 1)) all.push(...pairs(date));
 	trips.warm(all, NS_API_KEY).catch(() => {});
 }
 

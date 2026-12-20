@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { addDays, formatDate, weekday } from '#lib/day.ts';
+	import { EPOCH, addDays, formatDate, weekday } from '#lib/day.ts';
 	import { puzzleLabel, type PuzzleConfig } from '#lib/config.ts';
 	import Card from '#lib/ui/Card.svelte';
 	import { useGame } from '#lib/ui/context.ts';
@@ -25,7 +25,7 @@
 
 	const months = $derived.by(() => {
 		const out: Month[] = [];
-		for (let date = game.epoch; date <= today; date = addDays(date, 1)) {
+		for (let date = EPOCH; date <= today; date = addDays(date, 1)) {
 			const key = date.slice(0, 7);
 			if (out[0]?.key !== key) out.unshift({ key, first: date, offset: weekday(date), days: [] });
 			out[0].days.push(date);

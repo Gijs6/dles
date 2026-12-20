@@ -97,7 +97,7 @@ const nl = {
 	solved: 'Opgelost',
 	unplayed: 'niet gespeeld',
 	legend: { won: 'gewonnen', late: 'later gespeeld', lost: 'verloren' },
-	weekdays: ['ma', 'di', 'wo', 'do', 'vr', 'za', 'zo'],
+	weekdays: ['Ma', 'Di', 'Wo', 'Do', 'Vr', 'Za', 'Zo'],
 	dev: 'Dev tools',
 	devClearToday: 'Wis spel van vandaag',
 	devClearAll: 'Wis alles',

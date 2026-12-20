@@ -57,7 +57,6 @@ export interface GameConfig {
 	domain: string;
 	lang: Lang;
 	description: string;
-	epoch: string;
 	main: string;
 	accent: string;
 	puzzles: PuzzleConfig[];

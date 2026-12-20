@@ -45,7 +45,6 @@ export default defineGame({
 	domain: 'unicodle.gijs6.nl',
 	lang: 'en',
 	description: 'Name the Unicode character',
-	epoch: '2026-12-11',
 	main: '#33434c',
 	accent: '#ffd25e',
 	legacyStorageKeys: [],

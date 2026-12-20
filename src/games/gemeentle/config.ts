@@ -6,7 +6,6 @@ export default defineGame({
 	domain: 'gemeentle.gijs6.nl',
 	lang: 'nl',
 	description: 'Raad de gemeente',
-	epoch: '2026-05-28',
 	main: '#1d5c46',
 	accent: '#ffb238',
 	legacyStorageKeys: ['gemeentle_stats', 'gemeentle_history'],

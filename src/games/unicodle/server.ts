@@ -66,7 +66,7 @@ const day = memoize(
 	(date: string): UnicodleDay => {
 		const answers = new Map<string, Char>();
 		const used = new Set<number>();
-		const number = dayNumber(config.epoch, date);
+		const number = dayNumber(date);
 		for (const key of SCHEDULE_ORDER) {
 			const list = schedule(config.puzzles.find((p) => p.key === key)!);
 			for (let i = 0; i < list.length; i++) {

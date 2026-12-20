@@ -1,4 +1,5 @@
 export const TIMEZONE = 'Europe/Amsterdam';
+export const EPOCH = '2026-12-20';
 
 const DAY_MS = 86_400_000;
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
@@ -24,8 +25,8 @@ export function daysBetween(from: string, to: string): number {
 	return Math.round((utc(to) - utc(from)) / DAY_MS);
 }
 
-export function dayNumber(epoch: string, date: string): number {
-	return daysBetween(epoch, date) + 1;
+export function dayNumber(date: string): number {
+	return daysBetween(EPOCH, date) + 1;
 }
 
 function zonedParts(timezone: string, at: Date) {
@@ -73,7 +74,8 @@ export function formatDate(
 	locale: string,
 	options: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'long', year: 'numeric' }
 ): string {
-	return new Intl.DateTimeFormat(locale, { ...options, timeZone: 'UTC' }).format(utc(date));
+	const text = new Intl.DateTimeFormat(locale, { ...options, timeZone: 'UTC' }).format(utc(date));
+	return options.weekday ? text.charAt(0).toLocaleUpperCase(locale) + text.slice(1) : text;
 }
 
 export function weekday(date: string): number {

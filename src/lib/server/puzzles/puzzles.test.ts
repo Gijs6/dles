@@ -21,7 +21,6 @@ const game = defineGame({
 	domain: 'test.example',
 	lang: 'nl',
 	description: '',
-	epoch: '2026-12-11',
 	main: '#123456',
 	accent: '#654321',
 	legacyStorageKeys: [],

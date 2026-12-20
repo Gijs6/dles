@@ -6,7 +6,6 @@ export default defineGame({
 	domain: 'reistijdle.gijs6.nl',
 	lang: 'nl',
 	description: 'Hoe lang duurt de treinrit?',
-	epoch: '2026-12-11',
 	main: '#a3194f',
 	accent: '#2ec4d6',
 	legacyStorageKeys: [],

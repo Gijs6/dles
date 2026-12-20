@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { addDays, dayNumber, isDate, nextDayStart, today, weekday } from './day.ts';
+import { EPOCH, addDays, dayNumber, isDate, nextDayStart, today, weekday } from './day.ts';
 
 describe('day helpers', () => {
 	it('validates ISO dates', () => {
@@ -11,8 +11,8 @@ describe('day helpers', () => {
 	it('does date arithmetic across months and years', () => {
 		expect(addDays('2026-12-31', 1)).toBe('2027-01-01');
 		expect(addDays('2026-03-01', -1)).toBe('2026-02-28');
-		expect(dayNumber('2026-05-28', '2026-05-28')).toBe(1);
-		expect(dayNumber('2026-05-28', '2026-11-01')).toBe(158);
+		expect(dayNumber(EPOCH)).toBe(1);
+		expect(dayNumber(addDays(EPOCH, 157))).toBe(158);
 	});
 
 	it('uses the game timezone for today', () => {

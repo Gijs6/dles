@@ -16,7 +16,6 @@ export default defineGame({
 	domain: 'binasdle.gijs6.nl',
 	lang: 'nl',
 	description: 'Welke Binas-tabel is dit?',
-	epoch: '2026-12-11',
 	main: '#0e5aa7',
 	accent: '#ff7a4d',
 	legacyStorageKeys: [],

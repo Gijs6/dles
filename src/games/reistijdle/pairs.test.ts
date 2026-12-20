@@ -1,8 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import stations from '#data/stations.json' with { type: 'json' };
 import { distanceKm } from '#lib/server/geo.ts';
-import { addDays } from '#lib/day.ts';
-import config from './config.ts';
+import { EPOCH, addDays } from '#lib/day.ts';
 import { pairsFor, tiers } from './pairs.ts';
 
 describe('pairsFor', () => {
@@ -10,7 +9,7 @@ describe('pairsFor', () => {
 	const byCode = new Map(list.map((s) => [s.code, s]));
 
 	it('picks five pairs from short to long without repeating a station', () => {
-		const pairs = pairsFor('seed', config.epoch, list);
+		const pairs = pairsFor('seed', EPOCH, list);
 		expect(pairs).toHaveLength(5);
 		const codes = pairs.flatMap((p) => [p.from, p.to]);
 		expect(new Set(codes).size).toBe(10);
@@ -22,15 +21,15 @@ describe('pairsFor', () => {
 	});
 
 	it('is stable per day and differs between days', () => {
-		expect(pairsFor('seed', config.epoch, list)).toEqual(pairsFor('seed', config.epoch, list));
-		expect(pairsFor('seed', config.epoch, list)).not.toEqual(
-			pairsFor('seed', addDays(config.epoch, 1), list)
+		expect(pairsFor('seed', EPOCH, list)).toEqual(pairsFor('seed', EPOCH, list));
+		expect(pairsFor('seed', EPOCH, list)).not.toEqual(
+			pairsFor('seed', addDays(EPOCH, 1), list)
 		);
 	});
 
 	it('goes from well-known to obscure stations, one tier per ride', () => {
 		const level = new Map(tiers(list, 5).flatMap((tier, i) => tier.map((s) => [s.code, i])));
-		for (let date = config.epoch; date < addDays(config.epoch, 365); date = addDays(date, 1)) {
+		for (let date = EPOCH; date < addDays(EPOCH, 365); date = addDays(date, 1)) {
 			const pairs = pairsFor('seed', date, list);
 			expect(pairs).toHaveLength(5);
 			pairs.forEach((pair, i) => {

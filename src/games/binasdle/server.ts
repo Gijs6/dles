@@ -59,7 +59,7 @@ const schedule = memoize((...parts: string[]) => cycle(cut(), seed('binasdle', .
 
 const answers = memoize(
 	(date: string) => {
-		const number = dayNumber(config.epoch, date);
+		const number = dayNumber(date);
 		const tegels = nth(schedule(), number);
 		const titels = schedule('titel');
 		const titel = titels.map((_, i) => nth(titels, number + i)).find((t) => t !== tegels)!;

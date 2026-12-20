@@ -6,7 +6,6 @@ export default defineGame({
 	domain: 'inwonerdle.gijs6.nl',
 	lang: 'nl',
 	description: 'Meer of minder inwoners?',
-	epoch: '2026-12-11',
 	main: '#2b3a8f',
 	accent: '#ff7a4d',
 	legacyStorageKeys: [],

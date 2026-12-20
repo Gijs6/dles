@@ -6,7 +6,6 @@ export default defineGame({
 	domain: 'reizigerdle.gijs6.nl',
 	lang: 'nl',
 	description: 'Meer of minder reizigers?',
-	epoch: '2026-12-11',
 	main: '#5a3d2e',
 	accent: '#ffc83d',
 	legacyStorageKeys: [],
