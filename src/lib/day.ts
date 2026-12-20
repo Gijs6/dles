@@ -25,8 +25,8 @@ export function daysBetween(from: string, to: string): number {
 	return Math.round((utc(to) - utc(from)) / DAY_MS);
 }
 
-export function dayNumber(date: string): number {
-	return daysBetween(EPOCH, date) + 1;
+export function dayNumber(date: string, epoch = EPOCH): number {
+	return daysBetween(epoch, date) + 1;
 }
 
 function zonedParts(timezone: string, at: Date) {

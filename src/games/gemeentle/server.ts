@@ -11,7 +11,7 @@ let schedule: Gemeente[] | null = null;
 
 function answer(date: string): Gemeente {
 	schedule ??= cycle(gemeenten, seed());
-	return nth(schedule, dayNumber(date));
+	return nth(schedule, dayNumber(date, config.epoch));
 }
 
 export default [

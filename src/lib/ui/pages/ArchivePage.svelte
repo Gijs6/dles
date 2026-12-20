@@ -25,7 +25,7 @@
 
 	const months = $derived.by(() => {
 		const out: Month[] = [];
-		for (let date = EPOCH; date <= today; date = addDays(date, 1)) {
+		for (let date = game.epoch ?? EPOCH; date <= today; date = addDays(date, 1)) {
 			const key = date.slice(0, 7);
 			if (out[0]?.key !== key) out.unshift({ key, first: date, offset: weekday(date), days: [] });
 			out[0].days.push(date);

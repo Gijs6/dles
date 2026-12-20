@@ -37,16 +37,20 @@ export abstract class Puzzle<V extends View = View> {
 		return this.config.id;
 	}
 
+	get epoch(): string {
+		return this.game.epoch ?? EPOCH;
+	}
+
 	today(): string {
 		return today();
 	}
 
 	number(date: string): number {
-		return dayNumber(date);
+		return dayNumber(date, this.epoch);
 	}
 
 	isPlayable(date: string): boolean {
-		return isDate(date) && date >= EPOCH && date <= this.today();
+		return isDate(date) && date >= this.epoch && date <= this.today();
 	}
 
 	imagePath(date: string, name: string): string {
@@ -62,7 +66,7 @@ export abstract class Puzzle<V extends View = View> {
 			today: now,
 			number: this.number(date),
 			isToday: date === now,
-			prev: date > EPOCH ? addDays(date, -1) : null,
+			prev: date > this.epoch ? addDays(date, -1) : null,
 			next: date < now ? addDays(date, 1) : null,
 			initial
 		};

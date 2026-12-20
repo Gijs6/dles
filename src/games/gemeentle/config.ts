@@ -9,6 +9,7 @@ export default defineGame({
 	main: '#1d5c46',
 	accent: '#ffb238',
 	legacyStorageKeys: ['gemeentle_stats', 'gemeentle_history'],
+	epoch: '2026-05-28',
 	puzzles: [
 		{
 			key: '',

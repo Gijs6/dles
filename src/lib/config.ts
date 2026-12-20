@@ -61,6 +61,7 @@ export interface GameConfig {
 	accent: string;
 	puzzles: PuzzleConfig[];
 	legacyStorageKeys: string[];
+	epoch?: string;
 }
 
 export function defineGame(config: GameConfig): GameConfig {
