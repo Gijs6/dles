@@ -15,7 +15,6 @@
 			<li>
 				<a class="home__game" href={game.href} style:--main={game.main}>
 					<b class="home__name">{game.name}</b>
-					<span class="home__description">{game.description}</span>
 				</a>
 			</li>
 		{/each}
@@ -47,8 +46,6 @@
 
 	.home__game {
 		display: flex;
-		flex-direction: column;
-		gap: 2px;
 		padding: 14px 16px;
 		border-radius: var(--radius);
 		background: var(--main);
@@ -64,10 +61,5 @@
 
 	.home__name {
 		font-size: 17px;
-	}
-
-	.home__description {
-		font-size: 14px;
-		opacity: 0.85;
 	}
 </style>
