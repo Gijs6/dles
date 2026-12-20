@@ -190,11 +190,16 @@ const volgorde = new OrderPuzzle(config, puzzleOf('volgorde'), {
 	image: preview
 });
 
+const rank = memoize(() => new Map(cut().map((table, i) => [table, i])));
+
 const eerder = new ChainPuzzle(config, puzzleOf('eerder'), {
 	seed: () => seed('binasdle', 'eerder'),
 	get entries() {
 		return cut();
 	},
+	distance: (a, b) => Math.abs(rank().get(a)! - rank().get(b)!),
+	goal: (step, random) => Math.max(1, (cut().length / 2) * random.random() ** (1 + step / 6)),
+	sample: Infinity,
 	name: (t) => t.full,
 	value: (t) => t.index + 100,
 	label: (t) => t.id,

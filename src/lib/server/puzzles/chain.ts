@@ -10,6 +10,9 @@ export interface ChainDef<E> {
 	value: (entry: E) => number;
 	label?: (entry: E) => string;
 	image?: (entry: E, dev: boolean) => ImageResponse;
+	distance?: (a: E, b: E) => number;
+	goal?: (step: number, random: PyRandom) => number;
+	sample?: number;
 }
 
 const SAMPLE = 24;
@@ -20,6 +23,12 @@ const STEP_IMAGE = /^s(\d{1,4})$/;
 export function target(step: number, roll: number): number {
 	const base = 0.12 + 1.5 * 0.86 ** step;
 	return base * (0.45 + 1.1 * roll);
+}
+
+const ratio = (a: number, b: number) => Math.abs(Math.log(Math.max(1, a) / Math.max(1, b)));
+
+function defaultGoal(step: number, random: PyRandom): number {
+	return random.random() < 0.15 ? 2 : target(step, random.random());
 }
 
 export class ChainPuzzle<E> extends Puzzle<ChainView> {
@@ -34,19 +43,19 @@ export class ChainPuzzle<E> extends Puzzle<ChainView> {
 	sequence(date: string, length: number): E[] {
 		const known = this.cache.get(date);
 		if (known && known.length >= length) return known;
-		const { value } = this.def;
+		const { value, goal: pick = defaultGoal, sample = SAMPLE } = this.def;
+		const distance = this.def.distance ?? ((a: E, b: E) => ratio(value(a), value(b)));
 		const random = new PyRandom(`${this.def.seed()}:${date}`);
 		const pool = random.shuffle([...this.def.entries]);
 		const chain: E[] = [pool.pop() as E];
 		const want = Math.min(Math.max(length, 32), this.def.entries.length);
 		while (chain.length < want) {
-			const prev = value(chain.at(-1)!);
-			const goal = random.random() < 0.15 ? 2 : target(chain.length - 1, random.random());
+			const prev = chain.at(-1)!;
+			const goal = pick(chain.length - 1, random);
 			let best = pool.length - 1;
 			let bestScore = Infinity;
-			for (let i = pool.length - 1; i >= Math.max(0, pool.length - SAMPLE); i--) {
-				const distance = Math.abs(Math.log(Math.max(1, value(pool[i])) / Math.max(1, prev)));
-				const score = Math.abs(distance - goal);
+			for (let i = pool.length - 1; i >= Math.max(0, pool.length - sample); i--) {
+				const score = Math.abs(distance(pool[i], prev) - goal);
 				if (score < bestScore) {
 					bestScore = score;
 					best = i;
