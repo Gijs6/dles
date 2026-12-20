@@ -1,5 +1,7 @@
 #!/bin/bash
 
+FORMAT_EXTS=css,js,json,html,ts,svelte
+
 setup() {
   i:npm_install
   command -v pdfimages >/dev/null || _shake_err "missing: pdfimages (poppler)"
