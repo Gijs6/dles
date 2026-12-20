@@ -1,4400 +1,4248 @@
 {
-  "pageCount": 318,
-  "blankPages": [2, 3, 4],
-  "supplementals": [
-    { "id": "voorkant", "title": "Voorkant", "page": 1 },
-    { "id": "voorwoord", "title": "Voorwoord", "page": 7 },
-    { "id": "inhoud", "title": "Inhoud", "page": 8 },
-    { "id": "register", "title": "Register", "page": 302 },
-    { "id": "achterkant", "title": "Achterkant", "page": 318 }
-  ],
-  "tables": [
-    { "id": "1", "page": 12, "title": "Grieks alfabet", "subject": "algemeen" },
-    {
-      "id": "2",
-      "page": 12,
-      "offset": 0.307,
-      "title": "Vermenigvuldigingsfactoren",
-      "subject": "algemeen",
-      "terms": ["Numerieke voorvoegsels"]
-    },
-    {
-      "id": "3",
-      "page": 13,
-      "title": "Basisgrootheden en grondeenheden in het SI",
-      "subject": "algemeen"
-    },
-    {
-      "id": "4",
-      "page": 14,
-      "title": "Grootheden en eenheden in het SI",
-      "subject": "algemeen",
-      "terms": ["SI-eenheden"]
-    },
-    {
-      "id": "5",
-      "page": 17,
-      "title": "Omrekeningsfactoren voor eenheden",
-      "subject": "algemeen"
-    },
-    {
-      "id": "6",
-      "page": 18,
-      "title": "Machten van tien",
-      "subject": "algemeen",
-      "terms": ["Machten van 10", "Orde van grootte"]
-    },
-    {
-      "id": "6A",
-      "page": 18,
-      "title": "Massa",
-      "parent": "6",
-      "terms": ["Massaschaal"]
-    },
-    {
-      "id": "6B",
-      "page": 18,
-      "offset": 0.5,
-      "title": "Tijd",
-      "parent": "6",
-      "terms": ["Tijdschaal"]
-    },
-    {
-      "id": "6C",
-      "page": 19,
-      "title": "Temperatuur",
-      "parent": "6",
-      "terms": ["Temperatuurschaal"]
-    },
-    {
-      "id": "6D",
-      "page": 19,
-      "offset": 0.5,
-      "title": "Energie",
-      "parent": "6",
-      "terms": ["Energieschaal"]
-    },
-    {
-      "id": "7",
-      "page": 20,
-      "title": "Waarden van enige constanten",
-      "subject": "natuurkunde",
-      "terms": ["Natuurconstanten"]
-    },
-    {
-      "id": "7A",
-      "page": 20,
-      "title": "Natuurconstanten",
-      "parent": "7",
-      "terms": [
-        "Atoomstraal",
-        "Constante van Avogadro",
-        "Getal van Avogadro",
-        "Constanten in het SI",
-        "Belangrijke constanten",
-        "Gasconstante",
-        "Gravitatieversnelling",
-        "Valversnelling",
-        "Lichtsnelheid",
-        "Molair volume",
-        "Standaarddruk"
-      ]
-    },
-    {
-      "id": "7B",
-      "page": 20,
-      "offset": 0.532,
-      "title": "Massa en energie",
-      "parent": "7",
-      "terms": [
-        "Massa van elementaire deeltjes",
-        "Proton",
-        "Rustmassa",
-        "Neutron",
-        "Elektron"
-      ]
-    },
-    {
-      "id": "7C",
-      "page": 20,
-      "offset": 0.686,
-      "title": "Planck-eenheden",
-      "parent": "7",
-      "terms": ["Planckeenheden"]
-    },
-    {
-      "id": "8",
-      "page": 21,
-      "title": "Gegevens van metalen",
-      "subject": "natuurkunde",
-      "terms": [
-        "Dichtheid van metalen",
-        "Dichtheid van vaste stoffen",
-        "Elasticiteitsmodulus",
-        "Kubieke uitzettingscoëfficiënt van kwik",
-        "Lineaire uitzettingscoëfficiënt",
-        "Smeltpunt van metalen",
-        "Smeltwarmte van metalen",
-        "Soortelijke warmte van metalen",
-        "Specifieke warmte",
-        "Soortelijke weerstand",
-        "Treksterkte",
-        "Warmtegeleiding",
-        "Warmtegeleidingscoëfficiënt van metalen",
-        "Resistiviteit",
-        "Weerstandstemperatuurcoëfficiënt"
-      ]
-    },
-    {
-      "id": "9",
-      "page": 22,
-      "title": "Gegevens van alliages (legeringen)",
-      "subject": "natuurkunde",
-      "terms": [
-        "Dichtheid van alliages",
-        "Dichtheid van legeringen",
-        "Dichtheid van vaste stoffen",
-        "Elasticiteitsmodulus",
-        "Lineaire uitzettingscoëfficiënt",
-        "Samenstelling van alliages",
-        "Samenstelling van legeringen",
-        "Smeltpunt van alliages",
-        "Smeltpunt van legeringen",
-        "Soortelijke warmte van alliages",
-        "Soortelijke warmte van legeringen",
-        "Specifieke warmte",
-        "Soortelijke weerstand",
-        "Structuur van legeringen",
-        "Warmtegeleiding",
-        "Warmtegeleidingscoëfficiënt van alliages",
-        "Warmtegeleidingscoëfficiënt van legeringen",
-        "Resistiviteit",
-        "Weerstandstemperatuurcoëfficiënt"
-      ]
-    },
-    {
-      "id": "10",
-      "page": 23,
-      "title": "Gegevens van vaste stoffen",
-      "subject": "natuurkunde",
-      "terms": ["Dichtheid van vaste stoffen"]
-    },
-    {
-      "id": "10A",
-      "page": 23,
-      "title": "Fysische eigenschappen",
-      "parent": "10",
-      "terms": [
-        "Elasticiteitsmodulus",
-        "Lineaire uitzettingscoëfficiënt",
-        "Smeltpunt van vaste stoffen",
-        "Specifieke warmte",
-        "Soortelijke weerstand",
-        "Soortelijke warmte van vaste stoffen",
-        "Warmtegeleiding",
-        "Warmtegeleidingscoëfficiënt van vaste stoffen",
-        "Resistiviteit",
-        "Smeltwarmte van vaste stoffen"
-      ]
-    },
-    {
-      "id": "10B",
-      "page": 24,
-      "title": "Materiaaleigenschappen (bouw- en constructiematerialen)",
-      "parent": "10",
-      "terms": [
-        "Bouwmaterialen",
-        "Composieten",
-        "Druksterkte",
-        "Elasticiteitsmodulus",
-        "Lineaire uitzettingscoëfficiënt",
-        "Nieuwe materialen",
-        "Rek",
-        "Treksterkte",
-        "Thermoharders",
-        "Thermoplasten",
-        "Warmtegeleiding",
-        "Warmtegeleidingscoëfficiënt van vaste stoffen"
-      ]
-    },
-    {
-      "id": "11",
-      "page": 25,
-      "title": "Gegevens van vloeistoffen",
-      "subject": "natuurkunde",
-      "terms": [
-        "Dichtheid van vloeistoffen",
-        "Kookpunt van vloeistoffen",
-        "Kubieke uitzettingscoëfficiënt van vloeistoffen",
-        "Oppervlaktespanning",
-        "Smeltpunt van vloeistoffen",
-        "Smeltwarmte van vloeistoffen",
-        "Soortelijke warmte van vloeistoffen",
-        "Specifieke warmte",
-        "Viscositeit",
-        "Verdampingswarmte van vloeistoffen",
-        "Warmtegeleiding",
-        "Warmtegeleidingscoëfficiënt van vloeistoffen"
-      ]
-    },
-    {
-      "id": "12",
-      "page": 26,
-      "title": "Gegevens van gassen en dampen",
-      "subject": "natuurkunde",
-      "terms": [
-        "Aardgas",
-        "Dichtheid van gassen en dampen",
-        "Kritieke druk",
-        "Formules voor gassen en dampen",
-        "Molecuulformules",
-        "Kookpunt van gassen en dampen",
-        "Kritieke temperatuur",
-        "Smeltpunt van gassen en dampen",
-        "Soortelijke warmte van gassen en dampen",
-        "Specifieke warmte",
-        "Verdampingswarmte van gassen en dampen",
-        "Warmtegeleiding",
-        "Warmtegeleidingscoëfficiënt van gassen en dampen"
-      ]
-    },
-    {
-      "id": "13",
-      "page": 27,
-      "title": "Verzadigingsdrukken",
-      "subject": "natuurkunde",
-      "terms": [
-        "Dampdruk",
-        "Kritieke druk",
-        "Kookpunt",
-        "Kritieke temperatuur",
-        "Tripelpunt",
-        "Verzadigingsdruk",
-        "Dampspanning"
-      ]
-    },
-    {
-      "id": "13A",
-      "page": 27,
-      "title": "Water",
-      "parent": "13",
-      "terms": ["Verzadigingsdruk van water", "Waterdamp"]
-    },
-    {
-      "id": "13B",
-      "page": 28,
-      "title": "Koolstofdioxide, propaan, butaan, ether, alcohol en water",
-      "parent": "13",
-      "terms": [
-        "Verzadigingsdruk van alcohol",
-        "Verzadigingsdruk van butaan",
-        "Verzadigingsdruk van CO₂",
-        "Verzadigingsdruk van ether",
-        "Verzadigingsdruk van koolstofdioxide",
-        "Verzadigingsdruk van propaan"
-      ]
-    },
-    {
-      "id": "14",
-      "page": 28,
-      "offset": 0.413,
-      "title": "Kook- en sublimatiepunten",
-      "subject": "natuurkunde",
-      "terms": [
-        "Dampdruk",
-        "Kritieke druk",
-        "Kookpunt",
-        "Kritieke temperatuur",
-        "Sublimatiepunt",
-        "Verzadigingsdruk",
-        "Dampspanning"
-      ]
-    },
-    { "id": "15", "page": 29, "title": "Geluid", "subject": "natuurkunde" },
-    {
-      "id": "15A",
-      "page": 29,
-      "title": "Voortplantingssnelheden",
-      "parent": "15",
-      "terms": [
-        "Voortplantingssnelheid van geluid",
-        "Geluidssnelheid",
-        "Snelheid van geluid"
-      ]
-    },
-    {
-      "id": "15B",
-      "page": 29,
-      "offset": 0.47,
-      "title": "Absorptiecoëfficiënten",
-      "parent": "15",
-      "terms": ["Absorptiecoëfficiënt van geluid", "Absorptie van geluid"]
-    },
-    {
-      "id": "15C",
-      "page": 30,
-      "title": "Muziek",
-      "parent": "15",
-      "terms": [
-        "Evenredig zwevende stemming",
-        "Frequentie van toonhoogten bij geluid",
-        "Reine stemming",
-        "Toonladder"
-      ]
-    },
-    {
-      "id": "15D",
-      "page": 31,
-      "title": "Akoestische schaal voor de mens",
-      "parent": "15",
-      "terms": [
-        "Decibel",
-        "Gehoorgrenzen",
-        "Geluidsdrukniveau",
-        "Geluidsintensiteit",
-        "Geluidssterkte",
-        "Geluidsniveau",
-        "Intensiteit van geluid",
-        "Pijngrens",
-        "Sterkte van geluid"
-      ]
-    },
-    {
-      "id": "16",
-      "page": 32,
-      "title": "Elektriciteit en magnetisme",
-      "subject": "natuurkunde"
-    },
-    {
-      "id": "16A",
-      "page": 32,
-      "title": "Relatieve diëlektrische constanten",
-      "parent": "16"
-    },
-    {
-      "id": "16B",
-      "page": 32,
-      "offset": 0.239,
-      "title": "Soorten magnetisme",
-      "parent": "16",
-      "terms": [
-        "Antiferromagnetisme",
-        "Diamagnetisme",
-        "Ferromagnetisme",
-        "Paramagnetisme",
-        "Relatieve magnetische permeabiliteit",
-        "Ferrimagnetisme"
-      ]
-    },
-    {
-      "id": "16C",
-      "page": 32,
-      "offset": 0.47,
-      "title": "Halfgeleiders en supergeleiders",
-      "parent": "16",
-      "terms": [
-        "Bandafstand bij halfgeleiders",
-        "Elektronenbeweeglijkheid",
-        "Gap-energie",
-        "Gatenbeweeglijkheid",
-        "Sprongpunt van supergeleiders",
-        "Vaste-stoffysica"
-      ]
-    },
-    {
-      "id": "16D",
-      "page": 33,
-      "title": "Thermo-elektriciteit",
-      "parent": "16",
-      "terms": ["Seebeckcoëfficiënt", "Thermokoppel"]
-    },
-    {
-      "id": "17",
-      "page": 33,
-      "offset": 0.307,
-      "title": "Elektrotechniek",
-      "subject": "natuurkunde"
-    },
-    {
-      "id": "17A",
-      "page": 33,
-      "offset": 0.307,
-      "title": "Kleurcodes",
-      "parent": "17",
-      "terms": [
-        "Condensator",
-        "Kleurcodes in de elektrotechniek",
-        "Kleurcode voor weerstanden"
-      ]
-    },
-    {
-      "id": "17B",
-      "page": 34,
-      "title": "Elektrotechnische symbolen",
-      "parent": "17",
-      "terms": ["Condensator", "Symbolen in de elektrotechniek"]
-    },
-    {
-      "id": "17C",
-      "page": 35,
-      "title": "Digitale schakelingen",
-      "parent": "17",
-      "terms": [
-        "Fysische informatica",
-        "Digitale poorten",
-        "Logische poorten",
-        "Waarheidstabel"
-      ]
-    },
-    {
-      "id": "18",
-      "page": 36,
-      "title": "Brekingsindices",
-      "subject": "natuurkunde",
-      "terms": [
-        "Doorlatingsgebied van materialen",
-        "Grenshoek",
-        "Brekingsindex in het oog"
-      ]
-    },
-    {
-      "id": "19",
-      "page": 37,
-      "title": "Elektromagnetisch spectrum",
-      "subject": "natuurkunde",
-      "terms": ["Licht"]
-    },
-    {
-      "id": "19A",
-      "page": 37,
-      "title": "Zichtbaar licht",
-      "parent": "19",
-      "terms": [
-        "Elektromagnetisch spectrum",
-        "Frequentie van elektromagnetische straling",
-        "Frequentie van zichtbaar licht",
-        "Golflengte van zichtbaar licht",
-        "Kleur",
-        "Spectrum van zichtbaar licht"
-      ]
-    },
-    {
-      "id": "19B",
-      "page": 38,
-      "title": "Algemeen overzicht",
-      "parent": "19",
-      "terms": [
-        "Elektromagnetisch spectrum",
-        "Frequentie van elektromagnetische straling",
-        "Gammastraling",
-        "Golflengte van elektromagnetische straling",
-        "Infrarood",
-        "IR",
-        "Radioactieve straling",
-        "Radiogolven",
-        "Röntgenstraling",
-        "Ultraviolet",
-        "UV",
-        "Microgolven"
-      ]
-    },
-    {
-      "id": "20",
-      "page": 40,
-      "title": "Spectraalplaat",
-      "subject": "natuurkunde",
-      "terms": [
-        "Fraunhoferlijnen",
-        "Frequentie van zichtbaar licht",
-        "Golflengte van spectraallijnen",
-        "Golflengte van zichtbaar licht",
-        "Optische spectrometrie",
-        "Spectrum van calcium",
-        "Spectrum van kalium",
-        "Spectrum van kwik",
-        "Spectrum van natrium",
-        "Lijnenspectra",
-        "Emissiespectra",
-        "Spectrum van helium",
-        "Spectrum van waterstof",
-        "Spectrum van de zon",
-        "Waterstofspectrum"
-      ]
-    },
-    {
-      "id": "21",
-      "page": 42,
-      "title": "Atoomfysica",
-      "subject": "natuurkunde",
-      "terms": ["Optische spectrometrie"]
-    },
-    {
-      "id": "21A",
-      "page": 42,
-      "title": "Waterstof",
-      "parent": "21",
-      "terms": [
-        "Balmerreeks",
-        "Energieniveaus van het waterstofatoom",
-        "Lymanreeks",
-        "Paschenreeks",
-        "Spectrum van waterstof",
-        "Waterstofspectrum"
-      ]
-    },
-    {
-      "id": "21B",
-      "page": 42,
-      "offset": 0.516,
-      "title": "Helium",
-      "parent": "21",
-      "terms": ["Energieniveaus van het heliumatoom", "Spectrum van helium"]
-    },
-    {
-      "id": "21C",
-      "page": 43,
-      "title": "Ionisatie-energieën",
-      "parent": "21",
-      "terms": ["Ionisatie-energie"]
-    },
-    {
-      "id": "21D",
-      "page": 43,
-      "offset": 0.717,
-      "title": "Plasma's",
-      "parent": "21",
-      "terms": ["Elektronenconcentratie", "Elektronendichtheid"]
-    },
-    {
-      "id": "22",
-      "page": 44,
-      "title": "Planck-krommen",
-      "subject": "natuurkunde",
-      "terms": [
-        "Infrarood",
-        "IR",
-        "Planckkrommen",
-        "Wet van Planck",
-        "Stralingsintensiteit volgens Planck",
-        "Ultraviolet",
-        "UV",
-        "Zwarte straler"
-      ]
-    },
-    {
-      "id": "23",
-      "page": 45,
-      "title": "Quantummechanica",
-      "subject": "natuurkunde",
-      "terms": [
-        "σ- en π-binding",
-        "Elektronenconfiguratie",
-        "Golffunctie",
-        "Orbitalen",
-        "Kwantummechanica",
-        "Schillenmodel",
-        "Waarschijnlijkheidswolk"
-      ]
-    },
-    {
-      "id": "24",
-      "page": 46,
-      "offset": 0.608,
-      "title": "Foto-elektrisch effect",
-      "subject": "natuurkunde",
-      "terms": [
-        "Golflengte bij het foto-elektrisch effect",
-        "Grensfrequentie",
-        "Grensgolflengte",
-        "Uittree-energie"
-      ]
-    },
-    {
-      "id": "25",
-      "page": 47,
-      "title": "Isotopen",
-      "subject": "natuurkunde",
-      "terms": [
-        "Alfastraling",
-        "Atoomnummer",
-        "Bètastraling",
-        "Massagetal",
-        "Neutron",
-        "Nucliden",
-        "Proton",
-        "Radioactieve straling",
-        "Radioactief verval",
-        "Transuranen"
-      ]
-    },
-    {
-      "id": "25A",
-      "page": 47,
-      "title": "Isotopentabel",
-      "parent": "25",
-      "terms": [
-        "Abundantie",
-        "Atoommassa",
-        "Energie bij radioactiviteit",
-        "Energie bij verval van deeltjes",
-        "Gammastraling",
-        "Halfwaardetijd",
-        "Halveringstijd",
-        "Massa van nucliden",
-        "Natuurlijk voorkomen van isotopen",
-        "Samenstelling van natuurlijk isotopenmengsel",
-        "Voorkomen van isotopen in de natuur"
-      ]
-    },
-    {
-      "id": "25B",
-      "page": 54,
-      "title": "Isotopenkaart",
-      "parent": "25",
-      "terms": ["Isotopen", "Schillenmodel"]
-    },
-    {
-      "id": "26",
-      "page": 56,
-      "title": "Bouw en structuur van de materie",
-      "subject": "natuurkunde",
-      "terms": [
-        "Antideeltjes",
-        "Baryonen",
-        "Elektronen",
-        "Lading van elementaire deeltjes",
-        "Levensduur van elementaire deeltjes",
-        "Massa van elementaire deeltjes",
-        "Neutron",
-        "Proton",
-        "Quarks",
-        "Rustmassa",
-        "Subatomaire deeltjes"
-      ]
-    },
-    {
-      "id": "26A",
-      "page": 56,
-      "title": "Elementaire deeltjes",
-      "parent": "26",
-      "terms": [
-        "Generatie van elementaire deeltjes",
-        "Leptonen",
-        "Standaardmodel van elementaire deeltjes",
-        "Quarks"
-      ]
-    },
-    {
-      "id": "26B",
-      "page": 56,
-      "offset": 0.655,
-      "title": "Wisselwerkingsdeeltjes",
-      "parent": "26",
-      "terms": [
-        "Foton",
-        "Gluon",
-        "Graviton",
-        "Kernkrachten",
-        "Vectorbosonen",
-        "Zwaartekracht",
-        "W-boson",
-        "Z-boson",
-        "Higgsboson"
-      ]
-    },
-    {
-      "id": "26C",
-      "page": 57,
-      "title": "Hadronen",
-      "parent": "26",
-      "terms": [
-        "Halfwaardetijd",
-        "Halveringstijd",
-        "Mesonen",
-        "Verval van elementaire deeltjes",
-        "Baryonen"
-      ]
-    },
-    { "id": "27", "page": 58, "title": "Biofysica", "subject": "natuurkunde" },
-    {
-      "id": "27A",
-      "page": 58,
-      "title": "Zicht",
-      "parent": "27",
-      "terms": [
-        "Gevoeligheid van het menselijk oog",
-        "Kegeltjes en staafjes",
-        "Kleur",
-        "Kleurgevoeligheid",
-        "Zicht van de mens",
-        "Netvlies",
-        "Oog",
-        "Zintuigen"
-      ]
-    },
-    {
-      "id": "27A1",
-      "page": 58,
-      "offset": 0.085,
-      "title": "Accommodatiebereik als functie van de leeftijd",
-      "parent": "27A",
-      "terms": ["Accommoderen"]
-    },
-    {
-      "id": "27A2",
-      "page": 58,
-      "offset": 0.3,
-      "title": "Relatieve gevoeligheid van de drie soorten kegeltjes",
-      "parent": "27A"
-    },
-    {
-      "id": "27A3",
-      "page": 58,
-      "offset": 0.53,
-      "title": "Relatieve gevoeligheid kegeltjes t.o.v. staafjes",
-      "parent": "27A"
-    },
-    {
-      "id": "27A4",
-      "page": 58,
-      "offset": 0.732,
-      "title": "Verdeling van staafjes en kegeltjes in het netvlies",
-      "parent": "27A"
-    },
-    {
-      "id": "27A5",
-      "page": 59,
-      "offset": 0.085,
-      "title": "Kleurendriehoek",
-      "parent": "27A"
-    },
-    {
-      "id": "27B",
-      "page": 59,
-      "offset": 0.639,
-      "title": "Huid en ultraviolet, verblijftijd in de zon",
-      "parent": "27",
-      "terms": [
-        "Schaal van het KNMI",
-        "Huid van de mens",
-        "Sterkte van zonnestraling",
-        "UV-index van zonnestraling",
-        "UV-index voor zonnestraling"
-      ]
-    },
-    {
-      "id": "27C",
-      "page": 60,
-      "title": "Gehoor",
-      "parent": "27",
-      "terms": [
-        "Foon",
-        "Gehoorgevoeligheid",
-        "Gehoorgrenzen",
-        "Oor",
-        "Gevoeligheid van het menselijk oor",
-        "Isofonendiagram van de mens",
-        "Gehoor van de mens",
-        "Pijngrens",
-        "Zintuigen"
-      ]
-    },
-    {
-      "id": "27C1",
-      "page": 60,
-      "offset": 0.085,
-      "title": "Gehoorgevoeligheid",
-      "parent": "27C"
-    },
-    {
-      "id": "27C2",
-      "page": 60,
-      "offset": 0.585,
-      "title": "Gehoorgevoeligheid en leeftijd",
-      "parent": "27C",
-      "terms": ["Gehoorverlies"]
-    },
-    {
-      "id": "27D",
-      "page": 61,
-      "title": "Radioactiviteit",
-      "parent": "27",
-      "terms": [
-        "Alfastraling",
-        "Bètastraling",
-        "Dosislimieten voor radioactiviteit",
-        "Drempelwaarde voor radioactiviteit",
-        "Gammastraling",
-        "Gezondheidseffecten van radioactiviteit",
-        "Stralingsbescherming bij radioactiviteit",
-        "Radioactieve straling"
-      ]
-    },
-    {
-      "id": "27D1",
-      "page": 61,
-      "offset": 0.085,
-      "title": "Gezondheidseffecten",
-      "parent": "27D",
-      "terms": ["Gezondheidseffecten van radioactiviteit", "LD50"]
-    },
-    {
-      "id": "27D2",
-      "page": 61,
-      "offset": 0.461,
-      "title": "Stralingsbeschermingsnormen",
-      "parent": "27D",
-      "terms": ["Normen voor stralingsbescherming bij radioactiviteit"]
-    },
-    {
-      "id": "27D3",
-      "page": 61,
-      "offset": 0.77,
-      "title": "Weegfactoren",
-      "parent": "27D",
-      "terms": ["Weegfactoren bij radioactiviteit"]
-    },
-    {
-      "id": "28",
-      "page": 62,
-      "title": "Fysica en milieu",
-      "subject": "natuurkunde"
-    },
-    {
-      "id": "28A",
-      "page": 62,
-      "title": "Luchtweerstandscoëfficiënten",
-      "parent": "28",
-      "terms": ["Cw-waarde", "Luchtweerstandscoëfficiënt"]
-    },
-    {
-      "id": "28B",
-      "page": 62,
-      "offset": 0.33,
-      "title": "Stookwaarden",
-      "parent": "28",
-      "terms": [
-        "Aardgas",
-        "Brandbare stoffen",
-        "Verbrandingswarmte van brandstoffen"
-      ]
-    },
-    {
-      "id": "28C",
-      "page": 62,
-      "offset": 0.701,
-      "title": "Lichtabsorptie in water",
-      "parent": "28",
-      "terms": [
-        "Absorptie van licht in zeewater",
-        "Absorptie van licht in water"
-      ]
-    },
-    {
-      "id": "28D",
-      "page": 63,
-      "title": "Gebruikelijke U-waarden van bouwelementen (constructies)",
-      "parent": "28",
-      "terms": [
-        "Warmte-isolatiematerialen",
-        "U-waarde van bouwelementen",
-        "Warmtedoorgangscoëfficiënt",
-        "Warmte-isolatie"
-      ]
-    },
-    {
-      "id": "28E",
-      "page": 63,
-      "offset": 0.47,
-      "title": "Warmtegeleidingscoëfficiënten van bouw- en isolatiematerialen",
-      "parent": "28",
-      "terms": [
-        "Bouwmaterialen",
-        "Warmte-isolatiematerialen",
-        "Warmtegeleiding",
-        "Warmtegeleidingscoëfficiënt van bouw- en isolatiematerialen",
-        "Warmte-isolatie"
-      ]
-    },
-    {
-      "id": "28F",
-      "page": 63,
-      "offset": 0.671,
-      "title": "Halveringsdikten",
-      "parent": "28",
-      "terms": [
-        "Gammastraling",
-        "Halveringsdikte",
-        "Radioactieve straling",
-        "Röntgenstraling"
-      ]
-    },
-    {
-      "id": "29",
-      "page": 64,
-      "title": "Medische beeldvorming",
-      "subject": "natuurkunde",
-      "terms": ["Gammastraling", "Röntgenstraling"]
-    },
-    {
-      "id": "30",
-      "page": 65,
-      "title": "De aarde",
-      "subject": "natuurkunde",
-      "terms": ["Gegevens over de aarde"]
-    },
-    {
-      "id": "30A",
-      "page": 65,
-      "title": "Schaal van aardbevingen",
-      "parent": "30",
-      "terms": ["Sterkte van aardbevingen", "Schaal van Richter"]
-    },
-    {
-      "id": "30B",
-      "page": 65,
-      "offset": 0.547,
-      "title": "Gravitatieversnelling",
-      "parent": "30",
-      "terms": ["Valversnelling", "Zwaartekracht"]
-    },
-    {
-      "id": "30C",
-      "page": 66,
-      "title": "Schaal van windsnelheden",
-      "parent": "30",
-      "terms": [
-        "Schaal van Beaufort",
-        "Windkracht",
-        "Schaal van het KNMI",
-        "Schaal van Petersen",
-        "Windsnelheid",
-        "Windsterkte",
-        "Zeeoppervlak"
-      ]
-    },
-    {
-      "id": "30D",
-      "page": 67,
-      "title": "Symbolen weerkunde",
-      "parent": "30",
-      "terms": [
-        "Bedekkingsgraad van de lucht",
-        "Fronten",
-        "Weerfronten",
-        "Isobaren",
-        "Symbolen in de weerkunde",
-        "Weerkaartsymbolen"
-      ]
-    },
-    {
-      "id": "30E",
-      "page": 67,
-      "offset": 0.733,
-      "title": "Absorptie van elektromagnetische straling in de atmosfeer",
-      "parent": "30",
-      "terms": [
-        "Atmosfeer van de aarde",
-        "Stralingsabsorptie in de atmosfeer",
-        "Doorlatingsgebied van de atmosfeer",
-        "Golflengte van elektromagnetische straling",
-        "Infrarood",
-        "Radiovenster",
-        "Ultraviolet",
-        "UV"
-      ]
-    },
-    {
-      "id": "30F",
-      "page": 68,
-      "title": "De atmosfeer van de aarde",
-      "parent": "30",
-      "terms": [
-        "Dichtheid van de atmosfeer",
-        "Doorlatingsgebied van de atmosfeer",
-        "Atmosferische druk",
-        "Luchtdruk",
-        "Elektronenconcentratie",
-        "Elektronendichtheid",
-        "Exosfeer",
-        "Ionosfeer",
-        "Ozonlaag",
-        "Röntgenstraling",
-        "Stratosfeer",
-        "Temperatuur van de atmosfeer",
-        "Troposfeer",
-        "Ultraviolet",
-        "UV",
-        "Mesosfeer",
-        "Thermosfeer",
-        "Magnetosfeer"
-      ]
-    },
-    {
-      "id": "31",
-      "page": 69,
-      "title": "Zonnestelsel",
-      "subject": "natuurkunde",
-      "terms": [
-        "Gegevens over de aarde",
-        "Afstand van manen tot planeet",
-        "Afstand van planeten tot de zon",
-        "Atmosfeer van planeten",
-        "Dichtheid van planeten",
-        "Dwergplaneten",
-        "Helling ten opzichte van de ecliptica",
-        "Gravitatieversnelling",
-        "Valversnelling",
-        "Helling van de planeetbaan",
-        "Massa van planeten",
-        "Omlooptijd van planeten",
-        "Ontdekking van de planeten",
-        "Ontsnappingssnelheid",
-        "Oppervlaktetemperatuur van planeten",
-        "Gegevens over planeten",
-        "Rotatieperiode van planeten",
-        "Satellieten",
-        "Straal van planeten",
-        "Temperatuur van planeten"
-      ]
-    },
-    {
-      "id": "32",
-      "page": 70,
-      "title": "Gegevens van sterren",
-      "subject": "natuurkunde",
-      "terms": ["Massa van sterren"]
-    },
-    {
-      "id": "32A",
-      "page": 70,
-      "title": "Sterrenkaart",
-      "parent": "32",
-      "terms": [
-        "Helderheid van sterren",
-        "Melkweg",
-        "Gegevens van sterren",
-        "Sterrenbeeld"
-      ]
-    },
-    {
-      "id": "32B",
-      "page": 71,
-      "title": "Sterren",
-      "parent": "32",
-      "terms": [
-        "Afstand van sterren",
-        "Effectieve temperatuur van sterren",
-        "Helderheid van sterren",
-        "Radiële snelheid van sterren",
-        "Rode reuzen",
-        "Schijnbare visuele helderheid",
-        "Spectraaltype van sterren",
-        "Spectrum van sterren",
-        "Gegevens van sterren",
-        "Sterrenbeeld",
-        "Straal van sterren",
-        "Visuele lichtsterkte van sterren",
-        "Witte dwergen"
-      ]
-    },
-    {
-      "id": "32C",
-      "page": 72,
-      "title": "De zon",
-      "parent": "32",
-      "terms": [
-        "Dichtheid van de zon",
-        "Gravitatieversnelling",
-        "Valversnelling",
-        "Ontsnappingssnelheid",
-        "Rotatieperiode van de zon",
-        "Zonneconstante"
-      ]
-    },
-    {
-      "id": "32D",
-      "page": 72,
-      "offset": 0.269,
-      "title": "De Melkweg",
-      "parent": "32"
-    },
-    {
-      "id": "32E",
-      "page": 72,
-      "offset": 0.485,
-      "title": "De lokale groep",
-      "parent": "32",
-      "terms": ["Lokale groep van sterrenstelsels"]
-    },
-    {
-      "id": "32F",
-      "page": 73,
-      "title": "Andere clusters van sterrenstelsels",
-      "parent": "32",
-      "terms": ["Voorkomen van elementen in het heelal", "Hubbleconstante"]
-    },
-    {
-      "id": "32G",
-      "page": 73,
-      "offset": 0.607,
-      "title": "Exoplaneten",
-      "parent": "32",
-      "terms": ["Afstand van exoplaneten"]
-    },
-    {
-      "id": "32H",
-      "page": 74,
-      "title": "De oerknal en evolutie van het heelal",
-      "parent": "32",
-      "terms": ["Big bang", "Quarks", "Superstrings"]
-    },
-    {
-      "id": "33",
-      "page": 75,
-      "title": "Hertzsprung-Russell-diagram",
-      "subject": "natuurkunde",
-      "terms": [
-        "Effectieve temperatuur van sterren",
-        "Helderheid van sterren",
-        "Hoofdreekssterren",
-        "HR-diagram",
-        "Lichtsterkte van sterren",
-        "Rode reuzen",
-        "Spectraaltype van sterren",
-        "Spectrum van sterren",
-        "Gegevens van sterren",
-        "Witte dwergen",
-        "Superreuzen",
-        "Subreuzen"
-      ]
-    },
-    {
-      "id": "34",
-      "page": 76,
-      "title": "Samenstelling",
-      "subject": "natuurkunde",
-      "terms": [
-        "Atmosfeer van de aarde",
-        "Samenstelling van de aardkorst",
-        "Abundantie",
-        "Elementen in de aardkorst",
-        "Elementen in de atmosfeer",
-        "Elementen in de zon",
-        "Elementen in de mens",
-        "Natuurlijk voorkomen van elementen",
-        "Exosfeer",
-        "Voorkomen van elementen in het heelal",
-        "Ionosfeer",
-        "Elementsamenstelling van de mens",
-        "Samenstelling van de atmosfeer",
-        "Samenstelling van het heelal",
-        "Samenstelling van de lithosfeer",
-        "Samenstelling van het menselijk lichaam",
-        "Samenstelling van de zon",
-        "Stratosfeer",
-        "Troposfeer",
-        "Voorkomen van elementen in de natuur"
-      ]
-    },
-    {
-      "id": "35",
-      "page": 77,
-      "title": "Natuurkundeformules",
-      "subject": "natuurkunde",
-      "terms": ["Symbolen voor eenheden"]
-    },
-    { "id": "35A", "page": 77, "title": "Mechanica", "parent": "35" },
-    {
-      "id": "35B",
-      "page": 79,
-      "offset": 0.393,
-      "title": "Trillingen, golven en optica",
-      "parent": "35"
-    },
-    {
-      "id": "35C",
-      "page": 81,
-      "title": "Vloeistoffen, gassen en warmteleer",
-      "parent": "35",
-      "terms": ["Formule voor dichtheid", "Rendement", "Thermodynamica"]
-    },
-    {
-      "id": "35D",
-      "page": 82,
-      "offset": 0.395,
-      "title": "Elektriciteit en magnetisme",
-      "parent": "35"
-    },
-    {
-      "id": "35E",
-      "page": 84,
-      "offset": 0.515,
-      "title": "Overige onderwerpen",
-      "parent": "35"
-    },
-    {
-      "id": "36",
-      "page": 87,
-      "title": "Wiskundeformules",
-      "subject": "wiskunde"
-    },
-    {
-      "id": "36A",
-      "page": 87,
-      "title": "Verbanden",
-      "parent": "36",
-      "terms": ["Grafische verbanden", "Wiskundige verbanden"]
-    },
-    {
-      "id": "36B",
-      "page": 87,
-      "offset": 0.27,
-      "title": "Lengte, oppervlakte en volume",
-      "parent": "36",
-      "terms": ["Cirkel", "Inhoud", "Omtrek", "Pi"]
-    },
-    {
-      "id": "36C",
-      "page": 87,
-      "offset": 0.656,
-      "title": "Vierkantsvergelijking",
-      "parent": "36",
-      "terms": ["Abc-formule", "Kwadratische vergelijking", "Wortelformule"]
-    },
-    {
-      "id": "36D",
-      "page": 87,
-      "offset": 0.763,
-      "title": "Machten en logaritmen",
-      "parent": "36",
-      "terms": ["Exponent", "Logaritme", "Macht", "Wortel"]
-    },
-    {
-      "id": "36E",
-      "page": 88,
-      "title": "Cirkel, ellips, hyperbool, parabool",
-      "parent": "36",
-      "terms": ["Raaklijn"]
-    },
-    {
-      "id": "36F",
-      "page": 88,
-      "offset": 0.285,
-      "title": "Differentiëren en integreren",
-      "parent": "36",
-      "terms": ["Afgeleide van een functie", "Primitieve functie"]
-    },
-    {
-      "id": "36G",
-      "page": 89,
-      "title": "Goniometrie",
-      "parent": "36",
-      "terms": ["Sinus", "Cosinus", "Tangens"]
-    },
-    {
-      "id": "36H",
-      "page": 89,
-      "offset": 0.348,
-      "title": "Rijen en reeksen",
-      "parent": "36",
-      "terms": ["Formule voor de faculteit", "Reeks", "Rij", "Somformule"]
-    },
-    {
-      "id": "36I",
-      "page": 89,
-      "offset": 0.684,
-      "title": "Wiskundige notaties",
-      "parent": "36",
-      "terms": [
-        "Binomiaalcoëfficiënt",
-        "Formule voor de faculteit",
-        "Groeifuncties",
-        "J-kromme",
-        "S-kromme"
-      ]
-    },
-    {
-      "id": "37",
-      "page": 90,
-      "title": "Scheikundeformules",
-      "subject": "scheikunde",
-      "terms": ["Evenwichtsconstante"]
-    },
-    {
-      "id": "37A",
-      "page": 90,
-      "title": "Reactiesnelheid",
-      "parent": "37",
-      "terms": [
-        "Activeringsenergie",
-        "Enzymatische reactie",
-        "Michaelis-Menten-kinetiek",
-        "Orde van de reactie",
-        "Reactieorde",
-        "Reactieconstante",
-        "Chemische reactiesnelheid",
-        "Substraatconcentratie"
-      ]
-    },
-    {
-      "id": "37B",
-      "page": 90,
-      "offset": 0.702,
-      "title": "Chemisch evenwicht",
-      "parent": "37",
-      "terms": ["Concentratiebreuk", "Evenwichtsvoorwaarde"]
-    },
-    {
-      "id": "37C",
-      "page": 91,
-      "title": "Thermodynamica",
-      "parent": "37",
-      "terms": ["Gibbsenergie"]
-    },
-    {
-      "id": "37D",
-      "page": 91,
-      "offset": 0.222,
-      "title": "Elektrochemie",
-      "parent": "37",
-      "terms": ["Vergelijking van Nernst"]
-    },
-    {
-      "id": "37E",
-      "page": 91,
-      "offset": 0.422,
-      "title": "Spectrometrie",
-      "parent": "37",
-      "terms": [
-        "Extinctie",
-        "Absorbantie",
-        "Wet van Lambert-Beer",
-        "Formules voor spectrometrie",
-        "Transmissie"
-      ]
-    },
-    {
-      "id": "37F",
-      "page": 91,
-      "offset": 0.639,
-      "title": "Chromatografie",
-      "parent": "37",
-      "terms": ["Rf-waarde"]
-    },
-    {
-      "id": "37G",
-      "page": 92,
-      "title": "Een aantal basisrelaties",
-      "parent": "37",
-      "terms": [
-        "Concentratie",
-        "Formule voor dichtheid",
-        "Gehalteaanduidingen",
-        "Molair volume"
-      ]
-    },
-    {
-      "id": "37H",
-      "page": 92,
-      "offset": 0.3,
-      "title": "Groene chemie",
-      "parent": "37",
-      "terms": ["Atoomeconomie", "E-factor", "Rendement"]
-    },
-    {
-      "id": "37I",
-      "page": 92,
-      "offset": 0.501,
-      "title": "Zuurtegraad",
-      "parent": "37",
-      "terms": ["pH", "Zuurgraad"]
-    },
-    {
-      "id": "38",
-      "page": 93,
-      "title": "Scheikundige symbolen",
-      "subject": "scheikunde"
-    },
-    {
-      "id": "38A",
-      "page": 93,
-      "title": "Symbolen en eenheden",
-      "parent": "38",
-      "terms": [
-        "Baseconstante",
-        "Concentratie",
-        "Constante van Avogadro",
-        "Getal van Avogadro",
-        "Evenwichtsconstante",
-        "Extinctie",
-        "Absorbantie",
-        "Gasconstante",
-        "Hoeveelheid stof",
-        "Mol",
-        "Zuurconstante",
-        "Ionisatiegraad",
-        "Molaire massa",
-        "Molair volume",
-        "Molariteit",
-        "Oplosbaarheidsproduct",
-        "pH",
-        "Zuurgraad",
-        "Relatieve dichtheid",
-        "Scheikundige symbolen",
-        "Standaarddruk",
-        "Symbolen voor eenheden",
-        "Vormingswarmte",
-        "Vormingsenthalpie",
-        "Waterconstante",
-        "Kw",
-        "Waterstofexponent",
-        "Zuur- en baseconstanten",
-        "Zuurtegraad"
-      ]
-    },
-    {
-      "id": "38B",
-      "page": 95,
-      "title": "Industriële chemie",
-      "parent": "38",
-      "terms": ["Biomassa", "Symbolen in de reactorchemie"]
-    },
-    {
-      "id": "38B1",
-      "page": 95,
-      "offset": 0.085,
-      "title": "Grafische symbolen",
-      "parent": "38B",
-      "terms": [
-        "Grafische symbolen in de industriële chemie",
-        "Schema van de industriële chemie"
-      ]
-    },
-    {
-      "id": "38B2",
-      "page": 96,
-      "offset": 0.085,
-      "title": "Stroomschema rioolwaterzuivering",
-      "parent": "38B",
-      "terms": ["Waterzuivering"]
-    },
-    {
-      "id": "38B3",
-      "page": 97,
-      "offset": 0.085,
-      "title": "Stroomschema kolenvergasser",
-      "parent": "38B",
-      "terms": ["STEG-eenheid"]
-    },
-    {
-      "id": "39",
-      "page": 98,
-      "title": "Spectrometrie",
-      "subject": "scheikunde"
-    },
-    {
-      "id": "39A",
-      "page": 98,
-      "title": "UV-VIS-spectrometrie",
-      "parent": "39",
-      "terms": [
-        "Absorptietop",
-        "Extinctie",
-        "Absorbantie",
-        "Molaire extinctiecoëfficiënt"
-      ]
-    },
-    {
-      "id": "39A1",
-      "page": 98,
-      "offset": 0.085,
-      "title": "Absorptietoppen en extinctiecoëfficiënten",
-      "parent": "39A"
-    },
-    {
-      "id": "39A2",
-      "page": 98,
-      "offset": 0.492,
-      "title": "Absorptiespectra",
-      "parent": "39A"
-    },
-    {
-      "id": "39A3",
-      "page": 98,
-      "offset": 0.754,
-      "title": "Soorten verschuivingen",
-      "parent": "39A"
-    },
-    {
-      "id": "39B",
-      "page": 99,
-      "title": "NMR-spectrometrie",
-      "parent": "39",
-      "terms": ["δ-waarden bij NMR", "Chemische verschuiving bij NMR"]
-    },
-    {
-      "id": "39B1",
-      "page": 99,
-      "offset": 0.085,
-      "title": "¹H-NMR",
-      "parent": "39B"
-    },
-    {
-      "id": "39B2",
-      "page": 99,
-      "offset": 0.647,
-      "title": "¹³C-NMR",
-      "parent": "39B"
-    },
-    {
-      "id": "39C",
-      "page": 100,
-      "title": "IR-spectrometrie",
-      "parent": "39",
-      "terms": [
-        "IR-absorptiegebied",
-        "Chemische binding",
-        "Golflengte van absorptietoppen",
-        "Groepsfrequentie in infrarood",
-        "Infraroodspectrometrie"
-      ]
-    },
-    {
-      "id": "39C1",
-      "page": 100,
-      "offset": 0.085,
-      "title": "Groepsfrequenties (overzicht)",
-      "parent": "39C"
-    },
-    {
-      "id": "39C2",
-      "page": 100,
-      "offset": 0.508,
-      "title": "Groepsfrequenties",
-      "parent": "39C"
-    },
-    {
-      "id": "39D",
-      "page": 102,
-      "title": "Massaspectrometrie",
-      "parent": "39",
-      "terms": ["Molecuulion"]
-    },
-    {
-      "id": "40",
-      "page": 103,
-      "title": "Elementen",
-      "subject": "scheikunde",
-      "terms": ["Transuranen"]
-    },
-    {
-      "id": "40A",
-      "page": 103,
-      "title": "Gegevens",
-      "parent": "40",
-      "terms": [
-        "Relatieve atoommassa",
-        "Atoomnummer",
-        "Atoomstraal",
-        "Dichtheid van elementen",
-        "Eigenschappen van elementen",
-        "Elektronegativiteit",
-        "Gegevens van elementen",
-        "Naamgeving van elementen",
-        "Symbool van elementen",
-        "Molecuulformules",
-        "Ionlading",
-        "Ionstraal",
-        "Kookpunt van elementen",
-        "Massagetal",
-        "Smeltpunt van elementen",
-        "Vanderwaalsstraal",
-        "Symbolen van elementen",
-        "Systematische namen van chemische stoffen",
-        "Tripelpunt"
-      ]
-    },
-    {
-      "id": "40B",
-      "page": 107,
-      "title": "Ontdekking, herkomst naam en natuurlijk voorkomen",
-      "parent": "40",
-      "terms": [
-        "Samenstelling van de aardkorst",
-        "Abundantie",
-        "Atoommassa",
-        "Herkomst van elementen",
-        "Naamgeving van elementen",
-        "Natuurlijk voorkomen van elementen",
-        "Ontdekking van elementen",
-        "Ertsen",
-        "Ontdekking van de elementen",
-        "Samenstelling van de lithosfeer",
-        "Voorkomen van elementen in de natuur"
-      ]
-    },
-    {
-      "id": "41",
-      "page": 111,
-      "title": "Molaire iongeleidbaarheden",
-      "subject": "scheikunde",
-      "terms": [
-        "Molaire ionengeleidbaarheid",
-        "Molaire iongeleidbaarheid",
-        "Ionlading"
-      ]
-    },
-    {
-      "id": "42",
-      "page": 112,
-      "title": "Smelt- en kookpunten",
-      "subject": "scheikunde",
-      "terms": [
-        "Kookpunt van verbindingen",
-        "Smeltpunt van verbindingen",
-        "Sublimatiepunt"
-      ]
-    },
-    {
-      "id": "42A",
-      "page": 112,
-      "title": "Anorganische verbindingen",
-      "parent": "42",
-      "terms": [
-        "Kookpunt van anorganische verbindingen",
-        "Smeltpunt van anorganische verbindingen"
-      ]
-    },
-    {
-      "id": "42B",
-      "page": 114,
-      "title": "Organische verbindingen",
-      "parent": "42",
-      "terms": [
-        "Kookpunt van organische verbindingen",
-        "Smeltpunt van organische verbindingen"
-      ]
-    },
-    {
-      "id": "43",
-      "page": 116,
-      "title": "Dichtheden en molariteiten",
-      "subject": "scheikunde",
-      "terms": ["Dichtheid van oplossingen", "Massaprocent", "Molariteit"]
-    },
-    {
-      "id": "43A",
-      "page": 116,
-      "title": "Veel gebruikte oplossingen",
-      "parent": "43"
-    },
-    {
-      "id": "43B",
-      "page": 116,
-      "offset": 0.561,
-      "title": "Handelsoplossingen",
-      "parent": "43"
-    },
-    {
-      "id": "44",
-      "page": 117,
-      "title": "Oplosbaarheid van gassen",
-      "subject": "scheikunde",
-      "terms": ["Wet van Henry", "Oplosbaarheid van gassen in water"]
-    },
-    {
-      "id": "44A",
-      "page": 117,
-      "title": "Gassen in water",
-      "parent": "44",
-      "terms": ["Oplosbaarheid van gassen in water"]
-    },
-    {
-      "id": "44B",
-      "page": 117,
-      "offset": 0.485,
-      "title": "Zuurstof in chloridehoudend water",
-      "parent": "44"
-    },
-    {
-      "id": "45",
-      "page": 118,
-      "title": "Oplosbaarheid van vaste stoffen en vloeistoffen",
-      "subject": "scheikunde",
-      "terms": ["Oplosbaarheid van vaste stoffen in water"]
-    },
-    {
-      "id": "45A",
-      "page": 118,
-      "title": "Zouten in water: schematisch overzicht",
-      "parent": "45",
-      "terms": ["Oplosbaarheid van zouten in water", "Oplosbaarheidstabel"]
-    },
-    {
-      "id": "45B",
-      "page": 118,
-      "offset": 0.623,
-      "title": "Zouten in water: kwantitatieve gegevens",
-      "parent": "45",
-      "terms": ["Oplosbaarheid van zouten in water"]
-    },
-    {
-      "id": "45C",
-      "page": 119,
-      "offset": 0.407,
-      "title": "In verschillende oplosmiddelen",
-      "parent": "45",
-      "terms": [
-        "Oplosbaarheid in verschillende oplosmiddelen",
-        "Oplosbaarheid van vloeistoffen in water"
-      ]
-    },
-    {
-      "id": "46",
-      "page": 120,
-      "title": "Oplosbaarheidsproducten",
-      "subject": "scheikunde",
-      "terms": ["Oplosbaarheid", "Oplosbaarheidsproduct", "Ks"]
-    },
-    {
-      "id": "47",
-      "page": 121,
-      "title": "Dissociatieconstanten van complexe ionen",
-      "subject": "scheikunde",
-      "terms": [
-        "Dissociatieconstante van complexe ionen",
-        "EDTA-complexen",
-        "Evenwichtsreactie"
-      ]
-    },
-    {
-      "id": "48",
-      "page": 122,
-      "title": "Standaardelektrodepotentialen",
-      "subject": "scheikunde",
-      "terms": [
-        "Standaardelektrodepotentiaal",
-        "Redoxpotentiaal",
-        "Evenwichtsreactie",
-        "Halfreacties",
-        "Redoxreacties",
-        "Normaalpotentiaal",
-        "Oxidatoren",
-        "Reductoren"
-      ]
-    },
-    {
-      "id": "49",
-      "page": 124,
-      "title": "Zuur- en baseconstanten",
-      "subject": "scheikunde",
-      "terms": [
-        "Baseconstante",
-        "Kb",
-        "Basen",
-        "Evenwichtsconstante",
-        "Zuurconstante",
-        "Kz",
-        "pKz",
-        "pKb"
-      ]
-    },
-    {
-      "id": "50",
-      "page": 126,
-      "title": "Ionisatieconstanten van zuivere vloeistoffen",
-      "subject": "scheikunde",
-      "terms": [
-        "Autoprotolyseconstante",
-        "Evenwichtsconstante",
-        "Ionisatieconstante",
-        "Kw"
-      ]
-    },
-    {
-      "id": "50A",
-      "page": 126,
-      "title": "Water bij verschillende temperaturen",
-      "parent": "50"
-    },
-    {
-      "id": "50B",
-      "page": 126,
-      "offset": 0.375,
-      "title": "Andere vloeistoffen",
-      "parent": "50"
-    },
-    {
-      "id": "51",
-      "page": 127,
-      "title": "Evenwichtsconstanten van gasreacties",
-      "subject": "scheikunde",
-      "terms": ["Evenwichtsconstante van gasreacties"]
-    },
-    {
-      "id": "52",
-      "page": 128,
-      "title": "Indicatoren",
-      "subject": "scheikunde",
-      "terms": [
-        "Zuur-base-indicatoren",
-        "Kleuren van indicatoren",
-        "Omslagtraject van indicatoren"
-      ]
-    },
-    {
-      "id": "52A",
-      "page": 128,
-      "title": "Zuur-base-indicatoren",
-      "parent": "52",
-      "terms": ["pH", "Zuurgraad"]
-    },
-    {
-      "id": "52B",
-      "page": 128,
-      "offset": 0.592,
-      "title": "Redoxindicatoren",
-      "parent": "52",
-      "terms": ["Overgangspotentiaal"]
-    },
-    {
-      "id": "53",
-      "page": 129,
-      "title": "Gegevens van bindingen",
-      "subject": "scheikunde",
-      "terms": ["Chemische binding"]
-    },
-    {
-      "id": "53A",
-      "page": 129,
-      "title": "Bindingslengten",
-      "parent": "53",
-      "terms": ["Atoomafstand"]
-    },
-    {
-      "id": "53B",
-      "page": 129,
-      "offset": 0.454,
-      "title": "Bindingshoeken",
-      "parent": "53",
-      "terms": ["Valentiehoek"]
-    },
-    {
-      "id": "54",
-      "page": 130,
-      "title": "Reactiemechanismen",
-      "subject": "scheikunde"
-    },
-    {
-      "id": "54A",
-      "page": 130,
-      "title": "Nucleofiele substitutie volgens SN2",
-      "parent": "54"
-    },
-    {
-      "id": "54B",
-      "page": 130,
-      "offset": 0.238,
-      "title": "Nucleofiele substitutie volgens SN1",
-      "parent": "54"
-    },
-    {
-      "id": "54C",
-      "page": 130,
-      "offset": 0.577,
-      "title": "Elektrofiele aromatische substitutie SEAr",
-      "parent": "54"
-    },
-    {
-      "id": "54D",
-      "page": 130,
-      "offset": 0.778,
-      "title": "Eliminatiereactie volgens E2",
-      "parent": "54"
-    },
-    {
-      "id": "54E",
-      "page": 131,
-      "title": "Eliminatiereactie volgens E1",
-      "parent": "54"
-    },
-    {
-      "id": "54F",
-      "page": 131,
-      "offset": 0.408,
-      "title": "Elektrofiele additie",
-      "parent": "54"
-    },
-    {
-      "id": "55",
-      "page": 132,
-      "title": "Dipoolmomenten",
-      "subject": "scheikunde",
-      "terms": ["Dipoolmoment"]
-    },
-    {
-      "id": "55A",
-      "page": 132,
-      "title": "Anorganische stoffen",
-      "parent": "55",
-      "terms": ["Dipoolmoment van anorganische verbindingen"]
-    },
-    {
-      "id": "55B",
-      "page": 132,
-      "offset": 0.3,
-      "title": "Organische stoffen",
-      "parent": "55",
-      "terms": ["Dipoolmoment van organische verbindingen"]
-    },
-    {
-      "id": "56",
-      "page": 133,
-      "title": "Verbrandingswarmten",
-      "subject": "scheikunde",
-      "terms": ["Verbrandingswarmte", "Verbrandingsenthalpie"]
-    },
-    {
-      "id": "57",
-      "page": 134,
-      "title": "Vormingswarmten",
-      "subject": "scheikunde",
-      "terms": ["Vormingswarmte", "Vormingsenthalpie"]
-    },
-    {
-      "id": "57A",
-      "page": 134,
-      "title": "Anorganische stoffen",
-      "parent": "57",
-      "terms": ["Vormingswarmte van anorganische verbindingen"]
-    },
-    {
-      "id": "57B",
-      "page": 135,
-      "title": "Organische stoffen",
-      "parent": "57",
-      "terms": ["Vormingswarmte van organische verbindingen"]
-    },
-    {
-      "id": "58",
-      "page": 135,
-      "offset": 0.507,
-      "title": "Bindingsenergieën",
-      "subject": "scheikunde",
-      "terms": ["Chemische binding", "Bindingsenergie"]
-    },
-    {
-      "id": "59",
-      "page": 136,
-      "title": "Sublimatie- en verdampingswarmten",
-      "subject": "scheikunde",
-      "terms": [
-        "Sublimatiewarmte",
-        "Verdampingswarmte",
-        "Verdampingsenthalpie",
-        "Sublimatie-enthalpie"
-      ]
-    },
-    { "id": "59A", "page": 136, "title": "Vaste stoffen", "parent": "59" },
-    {
-      "id": "59B",
-      "page": 136,
-      "offset": 0.375,
-      "title": "Vloeistoffen",
-      "parent": "59",
-      "terms": ["Verdampingswarmte van vloeistoffen"]
-    },
-    {
-      "id": "60",
-      "page": 136,
-      "offset": 0.631,
-      "title": "Roosterenergieën",
-      "subject": "scheikunde",
-      "terms": ["Roosterenergie"]
-    },
-    {
-      "id": "61",
-      "page": 137,
-      "title": "Hydratatie-energieën",
-      "subject": "scheikunde",
-      "terms": ["Hydratatie-energie"]
-    },
-    {
-      "id": "62",
-      "page": 137,
-      "offset": 0.322,
-      "title": "Ionisatie-energieën en elektronenaffiniteiten",
-      "subject": "scheikunde"
-    },
-    {
-      "id": "62A",
-      "page": 137,
-      "offset": 0.322,
-      "title": "Ionisatie-energieën",
-      "parent": "62",
-      "terms": ["Ionisatie-energie"]
-    },
-    {
-      "id": "62B",
-      "page": 137,
-      "offset": 0.64,
-      "title": "Elektronenaffiniteiten",
-      "parent": "62",
-      "terms": ["Elektronenaffiniteit"]
-    },
-    {
-      "id": "63",
-      "page": 138,
-      "title": "Absolute entropieën",
-      "subject": "scheikunde",
-      "terms": ["Absolute entropie"]
-    },
-    {
-      "id": "63A",
-      "page": 138,
-      "title": "Elementen",
-      "parent": "63",
-      "terms": ["Absolute entropie van elementen"]
-    },
-    {
-      "id": "63B",
-      "page": 138,
-      "offset": 0.346,
-      "title": "Anorganische stoffen",
-      "parent": "63",
-      "terms": ["Absolute entropie van anorganische verbindingen"]
-    },
-    {
-      "id": "63C",
-      "page": 138,
-      "offset": 0.701,
-      "title": "Organische stoffen",
-      "parent": "63",
-      "terms": ["Absolute entropie van organische verbindingen"]
-    },
-    {
-      "id": "64",
-      "page": 139,
-      "title": "Chemie en milieu",
-      "subject": "scheikunde"
-    },
-    {
-      "id": "64A",
-      "page": 139,
-      "title": "Gemiddelde samenstelling van onvervuild zeewater",
-      "parent": "64",
-      "terms": ["Droge massa", "Samenstelling van zeewater"]
-    },
-    {
-      "id": "64B",
-      "page": 139,
-      "offset": 0.33,
-      "title": "Verbranding in lucht",
-      "parent": "64",
-      "terms": ["Onvolledige verbranding"]
-    },
-    {
-      "id": "65",
-      "page": 139,
-      "offset": 0.739,
-      "title": "Eigenschappen van chemicaliën",
-      "subject": "scheikunde",
-      "terms": ["Kleuren van chemische stoffen"]
-    },
-    {
-      "id": "65A",
-      "page": 139,
-      "offset": 0.739,
-      "title": "Vlamkleuringen",
-      "parent": "65",
-      "terms": ["Vlamkleur"]
-    },
-    {
-      "id": "65B",
-      "page": 140,
-      "title": "Kleuren van chemicaliën",
-      "parent": "65",
-      "terms": ["Eigenschappen van chemicaliën"]
-    },
-    {
-      "id": "66",
-      "page": 142,
-      "title": "Naamgeving chemische stoffen",
-      "subject": "scheikunde",
-      "terms": [
-        "Naamgeving van chemische stoffen",
-        "Chemische nomenclatuur",
-        "Rationele naam in de chemie"
-      ]
-    },
-    {
-      "id": "66A",
-      "page": 142,
-      "title": "Triviale namen",
-      "parent": "66",
-      "terms": ["Freonen", "Triviale naam"]
-    },
-    {
-      "id": "66B",
-      "page": 145,
-      "title": "Enkele formules en hun namen",
-      "parent": "66",
-      "terms": ["Ionformules", "Molecuulformules"]
-    },
-    {
-      "id": "66C",
-      "page": 146,
-      "title": "Numerieke voorvoegsels",
-      "parent": "66"
-    },
-    {
-      "id": "66D",
-      "page": 146,
-      "offset": 0.484,
-      "title": "Systematische naamgeving van organische verbindingen",
-      "parent": "66",
-      "terms": [
-        "Achtervoegsel van karakteristieke groep",
-        "Regels voor systematische namen",
-        "Stamnaam",
-        "Systematische namen van chemische stoffen",
-        "Voorvoegsels van karakteristieke groepen"
-      ]
-    },
-    {
-      "id": "66E",
-      "page": 150,
-      "title": "Macromoleculaire materialen en ISO-code",
-      "parent": "66",
-      "terms": [
-        "Codering van materialen",
-        "ISO-lettercodering van chemische stoffen",
-        "Lettercodering van macromoleculaire materialen",
-        "Kunststoffen",
-        "Polymeren",
-        "Materialen en codering van chemische stoffen",
-        "Thermoharders",
-        "Thermoplasten"
-      ]
-    },
-    {
-      "id": "66F",
-      "page": 151,
-      "title": "Nomenclatuur bij copolymeren",
-      "parent": "66"
-    },
-    {
-      "id": "66G",
-      "page": 152,
-      "title": "IUPAC-naamgeving van anorganische entiteiten",
-      "parent": "66",
-      "terms": ["IUPAC-naamgeving van anorganische verbindingen"]
-    },
-    {
-      "id": "67",
-      "page": 155,
-      "title": "Structuurformules en structuren",
-      "subject": "scheikunde",
-      "terms": ["Biochemie", "Structuur van biochemische stoffen"]
-    },
-    {
-      "id": "67A",
-      "page": 155,
-      "title": "Macromoleculaire materialen",
-      "parent": "67",
-      "terms": ["Kunststoffen", "Polymeren"]
-    },
-    {
-      "id": "67A1",
-      "page": 155,
-      "offset": 0.085,
-      "title": "Tijdbalk",
-      "parent": "67A",
-      "terms": ["Tijdbalk van macromoleculaire materialen"]
-    },
-    {
-      "id": "67A2",
-      "page": 156,
-      "offset": 0.085,
-      "title": "Indeling",
-      "parent": "67A",
-      "terms": [
-        "Copolymeren",
-        "Elastomeer",
-        "Homopolymeer",
-        "Indeling van macromoleculaire materialen",
-        "Terpolymeer",
-        "Thermoharders",
-        "Thermoplasten"
-      ]
-    },
-    {
-      "id": "67A3",
-      "page": 158,
-      "offset": 0.085,
-      "title": "Additieven",
-      "parent": "67A",
-      "terms": ["Additieven in macromoleculaire materialen"]
-    },
-    {
-      "id": "67A4",
-      "page": 158,
-      "offset": 0.346,
-      "title": "Weekmakers",
-      "parent": "67A"
-    },
-    { "id": "67B", "page": 160, "title": "Nieuwe materialen", "parent": "67" },
-    {
-      "id": "67C",
-      "page": 160,
-      "offset": 0.632,
-      "title": "Hardheidsschaal van Mohs",
-      "parent": "67",
-      "terms": ["Schaal van Mohs"]
-    },
-    {
-      "id": "67D",
-      "page": 161,
-      "title": "Kristalstructuren",
-      "parent": "67",
-      "terms": ["Kristalroosters", "Kristalstructuur"]
-    },
-    {
-      "id": "67D1",
-      "page": 161,
-      "offset": 0.085,
-      "title": "Kristalroosters, technisch keramiek",
-      "parent": "67D"
-    },
-    {
-      "id": "67D2",
-      "page": 162,
-      "offset": 0.085,
-      "title": "Bravaisroosters",
-      "parent": "67D",
-      "terms": ["Kristalroosters"]
-    },
-    {
-      "id": "67E",
-      "page": 164,
-      "title": "Allotropie bij koolstof",
-      "parent": "67"
-    },
-    {
-      "id": "67F",
-      "page": 165,
-      "title": "Sachariden, koolhydraten",
-      "parent": "67",
-      "subject": "biologie",
-      "terms": ["Suikers"]
-    },
-    {
-      "id": "67F1",
-      "page": 165,
-      "offset": 0.085,
-      "title": "Monosachariden",
-      "parent": "67F",
-      "terms": ["Glucose"]
-    },
-    {
-      "id": "67F2",
-      "page": 165,
-      "offset": 0.492,
-      "title": "Disachariden",
-      "parent": "67F"
-    },
-    {
-      "id": "67F3",
-      "page": 166,
-      "offset": 0.085,
-      "title": "Polysachariden",
-      "parent": "67F"
-    },
-    {
-      "id": "67G",
-      "page": 166,
-      "offset": 0.749,
-      "title": "Vetten, vetzuren en fosfolipiden",
-      "parent": "67",
-      "subject": "biologie",
-      "terms": ["Lipiden"]
-    },
-    {
-      "id": "67G1",
-      "page": 166,
-      "offset": 0.779,
-      "title": "Vetten",
-      "parent": "67G"
-    },
-    {
-      "id": "67G2",
-      "page": 167,
-      "offset": 0.085,
-      "title": "Vetzuren",
-      "parent": "67G"
-    },
-    {
-      "id": "67G3",
-      "page": 167,
-      "offset": 0.585,
-      "title": "Fosfolipiden",
-      "parent": "67G"
-    },
-    {
-      "id": "67H",
-      "page": 168,
-      "title": "Aminozuren en eiwitten",
-      "parent": "67",
-      "subject": "biologie",
-      "terms": ["Hemoglobine"]
-    },
-    {
-      "id": "67H1",
-      "page": 168,
-      "offset": 0.085,
-      "title": "Aminozuren van eiwitten",
-      "parent": "67H"
-    },
-    {
-      "id": "67H2",
-      "page": 169,
-      "offset": 0.085,
-      "title": "Molecuulstructuren van eiwitten",
-      "parent": "67H",
-      "terms": [
-        "α-helix",
-        "β-plaatstructuur",
-        "Peptidebinding",
-        "Peptidegroep",
-        "Primaire structuur",
-        "Secundaire structuur",
-        "Tertiaire structuur",
-        "Quaternaire structuur",
-        "Eiwitstructuur"
-      ]
-    },
-    {
-      "id": "67I",
-      "page": 170,
-      "title": "Heem, fotopigmenten",
-      "parent": "67",
-      "subject": "biologie"
-    },
-    {
-      "id": "67J",
-      "page": 170,
-      "offset": 0.786,
-      "title": "Ureum",
-      "parent": "67",
-      "subject": "biologie"
-    },
-    {
-      "id": "67K",
-      "page": 171,
-      "title": "Hormonen van de mens",
-      "parent": "67",
-      "subject": "biologie",
-      "terms": ["Insuline"]
-    },
-    {
-      "id": "67K1",
-      "page": 171,
-      "offset": 0.085,
-      "title": "Derivaten van tyrosine",
-      "parent": "67K"
-    },
-    {
-      "id": "67K2",
-      "page": 171,
-      "offset": 0.275,
-      "title": "Steroïden",
-      "parent": "67K"
-    },
-    {
-      "id": "67K3",
-      "page": 171,
-      "offset": 0.677,
-      "title": "Peptidehormonen",
-      "parent": "67K"
-    },
-    {
-      "id": "67K4",
-      "page": 172,
-      "offset": 0.085,
-      "title": "Insuline",
-      "parent": "67K"
-    },
-    {
-      "id": "67L",
-      "page": 173,
-      "title": "Transmitters en dragers",
-      "parent": "67",
-      "subject": "biologie",
-      "terms": [
-        "ATP",
-        "Dragermoleculen",
-        "Energiedragers",
-        "NADH",
-        "Signaaldrager"
-      ]
-    },
-    {
-      "id": "68",
-      "page": 174,
-      "title": "Dissimilatie",
-      "subject": "biologie",
-      "terms": ["ATP", "Verbranding in de cel", "NADH"]
-    },
-    {
-      "id": "68A",
-      "page": 174,
-      "title": "Overzicht dissimilatie van glucose",
-      "parent": "68",
-      "terms": ["Alcoholische gisting", "Glycolyse"]
-    },
-    {
-      "id": "68B",
-      "page": 175,
-      "title": "Glycolyse en gisting",
-      "parent": "68",
-      "terms": ["Alcoholische gisting", "Glucose", "Melkzuurgisting"]
-    },
-    {
-      "id": "68C",
-      "page": 176,
-      "title": "Citroenzuurcyclus",
-      "parent": "68",
-      "terms": ["Krebscyclus"]
-    },
-    {
-      "id": "68D",
-      "page": 176,
-      "offset": 0.554,
-      "title": "Oxidatieve fosforylering, ademhalingsketen",
-      "parent": "68"
-    },
-    {
-      "id": "68E",
-      "page": 177,
-      "title": "Dissimilatie van eiwitten, koolhydraten en vetten",
-      "parent": "68",
-      "terms": ["Lipiden", "Vetzuren"]
-    },
-    {
-      "id": "69",
-      "page": 177,
-      "offset": 0.592,
-      "title": "Fotosynthese",
-      "subject": "biologie",
-      "terms": ["ATP", "Fotosystemen", "NADH"]
-    },
-    {
-      "id": "69A",
-      "page": 177,
-      "offset": 0.592,
-      "title": "Overzicht fotosynthese, koolstofassimilatie",
-      "parent": "69",
-      "terms": ["Calvincyclus"]
-    },
-    {
-      "id": "69B",
-      "page": 178,
-      "title": "Lichtreactie",
-      "parent": "69",
-      "terms": [
-        "Lichtreactie van de fotosynthese",
-        "Membraanreactie",
-        "Redoxpotentiaal bij fotosynthese"
-      ]
-    },
-    {
-      "id": "69B1",
-      "page": 178,
-      "offset": 0.085,
-      "title": "Niet-cyclische fotofosforylering: energieverloop",
-      "parent": "69B"
-    },
-    {
-      "id": "69B2",
-      "page": 178,
-      "offset": 0.431,
-      "title": "Niet-cyclische fotofosforylering: membraanreacties",
-      "parent": "69B"
-    },
-    {
-      "id": "69B3",
-      "page": 178,
-      "offset": 0.724,
-      "title": "Cyclische fotofosforylering: membraanreacties",
-      "parent": "69B"
-    },
-    {
-      "id": "69C",
-      "page": 179,
-      "title": "Donkerreactie, calvincyclus",
-      "parent": "69",
-      "terms": ["Donkerreactie van de fotosynthese"]
-    },
-    {
-      "id": "69C1",
-      "page": 179,
-      "offset": 0.085,
-      "title": "Calvincyclus, schema",
-      "parent": "69C",
-      "terms": ["Glucose"]
-    },
-    {
-      "id": "69C2",
-      "page": 179,
-      "offset": 0.546,
-      "title": "Reactieschema regeneratie",
-      "parent": "69C"
-    },
-    {
-      "id": "69D",
-      "page": 179,
-      "offset": 0.786,
-      "title": "Chemosynthese",
-      "parent": "69"
-    },
-    {
-      "id": "70",
-      "page": 180,
-      "title": "Chromosomen van de mens",
-      "subject": "biologie",
-      "terms": ["DNA"]
-    },
-    {
-      "id": "70A",
-      "page": 180,
-      "title": "Structuur van een chromosoom",
-      "parent": "70",
-      "terms": ["Dubbele helix", "Histon", "Methylering", "Nucleosoom"]
-    },
-    {
-      "id": "70B",
-      "page": 180,
-      "offset": 0.576,
-      "title": "Karyogram",
-      "parent": "70"
-    },
-    { "id": "70C", "page": 181, "title": "Bandenpatroon", "parent": "70" },
-    {
-      "id": "70D",
-      "page": 182,
-      "title": "Genlocaties",
-      "parent": "70",
-      "terms": ["Genlocaties bij de mens", "Genlocaties van de mens"]
-    },
-    {
-      "id": "71",
-      "page": 183,
-      "title": "DNA/RNA",
-      "subject": "biologie",
-      "terms": ["DNA-streng", "Splicing"]
-    },
-    {
-      "id": "71A",
-      "page": 183,
-      "title": "Nucleïnebasen, structuurformules",
-      "parent": "71",
-      "terms": ["Methylering", "Structuurformules van nucleïnebasen"]
-    },
-    {
-      "id": "71B",
-      "page": 183,
-      "offset": 0.501,
-      "title": "Basenkoppels",
-      "parent": "71",
-      "terms": ["Basenparen"]
-    },
-    {
-      "id": "71C",
-      "page": 184,
-      "title": "Bouw van DNA en RNA",
-      "parent": "71",
-      "terms": ["DNA-molecuul"]
-    },
-    {
-      "id": "71D",
-      "page": 184,
-      "offset": 0.685,
-      "title": "Schema replicatie",
-      "parent": "71",
-      "terms": [
-        "Leidende streng",
-        "Polymerase",
-        "Replicatie van DNA en RNA",
-        "Volgende streng"
-      ]
-    },
-    {
-      "id": "71E",
-      "page": 185,
-      "title": "Transcriptie en translatie",
-      "parent": "71",
-      "terms": [
-        "Anticodon",
-        "Antisense",
-        "Coderende streng",
-        "Codon",
-        "Codons van DNA",
-        "Matrijsstreng",
-        "Niet-coderende streng",
-        "Sense",
-        "Template-streng",
-        "Translatie van RNA"
-      ]
-    },
-    {
-      "id": "71F",
-      "page": 185,
-      "offset": 0.54,
-      "title": "Schema regeling transcriptie",
-      "parent": "71",
-      "terms": ["Polymerase", "Promotor", "Transcriptiefactor"]
-    },
-    {
-      "id": "71G",
-      "page": 186,
-      "title": "Genetische code",
-      "parent": "71",
-      "terms": ["Aminozuren", "Capping", "Leucine", "Genetische code van RNA"]
-    },
-    {
-      "id": "71H",
-      "page": 187,
-      "title": "Introns en exons",
-      "parent": "71",
-      "terms": ["Eiwitsynthese", "Exon", "Intron"]
-    },
-    {
-      "id": "71I",
-      "page": 187,
-      "offset": 0.555,
-      "title": "DNA-reparatie",
-      "parent": "71",
-      "terms": ["Reparatie van DNA"]
-    },
-    {
-      "id": "71J",
-      "page": 188,
-      "title": "Schema translatie, eiwitsynthese",
-      "parent": "71",
-      "terms": ["Genetische code", "Peptidebinding", "Translatie van RNA"]
-    },
-    {
-      "id": "71K",
-      "page": 189,
-      "title": "RNA",
-      "parent": "71",
-      "terms": ["Codons van DNA", "Soorten RNA", "Structuur van t-RNA"]
-    },
-    {
-      "id": "71K1",
-      "page": 189,
-      "offset": 0.085,
-      "title": "Soorten RNA",
-      "parent": "71K"
-    },
-    {
-      "id": "71K2",
-      "page": 189,
-      "offset": 0.292,
-      "title": "Structuren van tRNA",
-      "parent": "71K",
-      "terms": ["Anticodon"]
-    },
-    { "id": "71L", "page": 190, "title": "Apoptose", "parent": "71" },
-    {
-      "id": "71M",
-      "page": 191,
-      "title": "DNA-techniek",
-      "parent": "71",
-      "terms": ["Cas", "Gentechnologie", "PCR-methode", "Plasmiden", "Primer"]
-    },
-    {
-      "id": "71M1",
-      "page": 191,
-      "offset": 0.085,
-      "title": "Gebruik van plasmiden",
-      "parent": "71M"
-    },
-    {
-      "id": "71M2",
-      "page": 191,
-      "offset": 0.577,
-      "title": "Natuurlijke CRISPR-werking in een bacterie",
-      "parent": "71M",
-      "terms": ["CRISPR-Cas"]
-    },
-    {
-      "id": "71M3",
-      "page": 192,
-      "offset": 0.085,
-      "title": "Polymerase-kettingreactie (PCR-methode)",
-      "parent": "71M"
-    },
-    {
-      "id": "72",
-      "page": 192,
-      "offset": 0.523,
-      "title": "Absorptiespectra van enkele fotopigmenten",
-      "subject": "biologie",
-      "terms": [
-        "Absorptiespectra van fotopigmenten",
-        "Chlorofyl",
-        "Bladgroen",
-        "Golflengte van absorptietoppen",
-        "Infrarood",
-        "IR",
-        "Ultraviolet",
-        "UV"
-      ]
-    },
-    {
-      "id": "73",
-      "page": 193,
-      "title": "Papierchromatografie met bladpigmenten",
-      "subject": "biologie",
-      "terms": ["Chromatografie", "Rf-waarde"]
-    },
-    {
-      "id": "74",
-      "page": 193,
-      "offset": 0.214,
-      "title": "pH-traject van enkele lichaamsvloeistoffen",
-      "subject": "biologie",
-      "terms": [
-        "pH van lichaamsvloeistoffen",
-        "pH-traject van lichaamsvloeistoffen"
-      ]
-    },
-    {
-      "id": "75",
-      "page": 193,
-      "offset": 0.384,
-      "title": "Osmotische waarden",
-      "subject": "biologie",
-      "terms": ["Glucose", "Osmotische waarde", "Ureum"]
-    },
-    {
-      "id": "76",
-      "page": 194,
-      "title": "Celdeling",
-      "subject": "biologie",
-      "terms": ["Chromosomen"]
-    },
-    {
-      "id": "76A",
-      "page": 194,
-      "title": "Celcyclus",
-      "parent": "76",
-      "terms": ["Interfase"]
-    },
-    {
-      "id": "76B",
-      "page": 194,
-      "offset": 0.539,
-      "title": "Mitose en meiose",
-      "parent": "76",
-      "terms": ["Centriole"]
-    },
-    {
-      "id": "76B1",
-      "page": 194,
-      "offset": 0.569,
-      "title": "Mitose",
-      "parent": "76B",
-      "terms": ["Profase", "Metafase", "Anafase", "Telofase"]
-    },
-    {
-      "id": "76B2",
-      "page": 195,
-      "offset": 0.085,
-      "title": "Meiose I; met crossing-over",
-      "parent": "76B"
-    },
-    {
-      "id": "76B3",
-      "page": 195,
-      "offset": 0.401,
-      "title": "Meiose II",
-      "parent": "76B"
-    },
-    {
-      "id": "76B4",
-      "page": 195,
-      "offset": 0.8,
-      "title": "Telomeer van de mens",
-      "parent": "76B"
-    },
-    {
-      "id": "77",
-      "page": 196,
-      "title": "Virussen",
-      "subject": "biologie",
-      "terms": ["Virus"]
-    },
-    {
-      "id": "77A",
-      "page": 196,
-      "title": "Enkele virusvormen",
-      "parent": "77",
-      "terms": ["Vorm van virussen", "Vormen van virussen"]
-    },
-    {
-      "id": "77B",
-      "page": 196,
-      "offset": 0.539,
-      "title": "Indeling van virussen bij dieren naar type nucleïnezuur",
-      "parent": "77",
-      "terms": ["DNA-virus", "Indeling van dierlijke virussen"]
-    },
-    {
-      "id": "77C",
-      "page": 197,
-      "title": "Cyclus HIV-virus",
-      "parent": "77",
-      "terms": ["HIV-cyclus"]
-    },
-    {
-      "id": "77D",
-      "page": 198,
-      "title": "Cyclus DNA-virus",
-      "parent": "77",
-      "terms": ["DNA-cyclus van virussen"]
-    },
-    {
-      "id": "78",
-      "page": 198,
-      "offset": 0.523,
-      "title": "De vier rijken",
-      "subject": "biologie",
-      "terms": ["Bacterie", "Dierenrijk", "Plantenrijk", "Schimmels"]
-    },
-    {
-      "id": "79",
-      "page": 199,
-      "title": "Cellen",
-      "subject": "biologie",
-      "terms": ["Cel"]
-    },
-    {
-      "id": "79A",
-      "page": 199,
-      "title": "Bacteriecel",
-      "parent": "79",
-      "terms": ["Bouw van een bacterie", "Flagel", "Zweepdraad", "Plasmiden"]
-    },
-    {
-      "id": "79B",
-      "page": 200,
-      "title": "Plantaardige cel",
-      "parent": "79",
-      "terms": ["Centriole", "Plantencel"]
-    },
-    {
-      "id": "79C",
-      "page": 200,
-      "offset": 0.539,
-      "title": "Dierlijke cel",
-      "parent": "79",
-      "terms": ["Dierencel"]
-    },
-    {
-      "id": "79D",
-      "page": 201,
-      "title": "Enkele organellen van de cel",
-      "parent": "79",
-      "terms": ["Celorganellen", "Celmembraan", "Cytoskelet", "Exocytose"]
-    },
-    {
-      "id": "80",
-      "page": 202,
-      "title": "Dierlijke weefsels",
-      "subject": "biologie",
-      "terms": ["Weefsels van dierlijke cellen"]
-    },
-    {
-      "id": "80A",
-      "page": 202,
-      "title": "Stamcellen",
-      "parent": "80",
-      "terms": ["Stamcel"]
-    },
-    {
-      "id": "80B",
-      "page": 202,
-      "offset": 0.276,
-      "title": "Dekweefsel (epitheel)",
-      "parent": "80"
-    },
-    {
-      "id": "80C",
-      "page": 202,
-      "offset": 0.524,
-      "title": "Steunweefsel",
-      "parent": "80",
-      "terms": ["Beenweefsel", "Bindweefsel", "Osteon"]
-    },
-    { "id": "80D", "page": 203, "title": "Bindweefsel", "parent": "80" },
-    {
-      "id": "80E",
-      "page": 203,
-      "offset": 0.323,
-      "title": "Spierweefsel",
-      "parent": "80",
-      "terms": ["Hart", "Hartspierweefsel"]
-    },
-    {
-      "id": "81",
-      "page": 204,
-      "title": "Plantaardige weefsels",
-      "subject": "biologie"
-    },
-    { "id": "81A", "page": 204, "title": "Dekweefsel", "parent": "81" },
-    {
-      "id": "81B",
-      "page": 204,
-      "offset": 0.215,
-      "title": "Deelweefsel",
-      "parent": "81",
-      "terms": ["Cambium"]
-    },
-    {
-      "id": "81C",
-      "page": 204,
-      "offset": 0.462,
-      "title": "Parenchym",
-      "parent": "81"
-    },
-    {
-      "id": "81D",
-      "page": 204,
-      "offset": 0.693,
-      "title": "Steunweefsel",
-      "parent": "81"
-    },
-    {
-      "id": "81E",
-      "page": 205,
-      "title": "Transportweefsel",
-      "parent": "81",
-      "terms": ["Xyleem", "Houtvaten", "Floëem", "Zeefvaten"]
-    },
-    {
-      "id": "82",
-      "page": 206,
-      "title": "Voeding en vertering",
-      "subject": "biologie",
-      "terms": ["Spijsvertering"]
-    },
-    {
-      "id": "82A",
-      "page": 206,
-      "title": "Vitaminen",
-      "parent": "82",
-      "terms": ["ADH-waarden", "ADI-waarden", "Vitamines"]
-    },
-    { "id": "82B", "page": 208, "title": "E-nummers", "parent": "82" },
-    {
-      "id": "82C",
-      "page": 210,
-      "title": "Verteringsorganen",
-      "parent": "82",
-      "terms": [
-        "Alvleesklier",
-        "Pancreas",
-        "Darm",
-        "Darmvlok",
-        "Maagdarmkanaal",
-        "Spijsverteringskanaal",
-        "Vertering bij de mens",
-        "Spijsverteringsorganen"
-      ]
-    },
-    {
-      "id": "82D",
-      "page": 211,
-      "title": "Leverlobje",
-      "parent": "82",
-      "terms": ["Gal", "Poortader"]
-    },
-    {
-      "id": "82E",
-      "page": 211,
-      "offset": 0.369,
-      "title": "Verteringsenzymen",
-      "parent": "82",
-      "terms": [
-        "Alvleesklier",
-        "Pancreas",
-        "Enzymen van de spijsvertering",
-        "Koolhydraten",
-        "Lipase",
-        "Verteringsenzymen van de mens",
-        "Pepsine",
-        "Sachariden",
-        "Suikers",
-        "Substraatconcentratie",
-        "Amylase",
-        "Trypsine",
-        "Maltase",
-        "Lactase",
-        "Sacharase"
-      ]
-    },
-    {
-      "id": "82F",
-      "page": 212,
-      "title": "Samenstelling verteringssappen",
-      "parent": "82",
-      "terms": [
-        "Lipase",
-        "Pepsine",
-        "Amylase",
-        "Trypsine",
-        "Maltase",
-        "Lactase",
-        "Sacharase"
-      ]
-    },
-    {
-      "id": "82G",
-      "page": 213,
-      "title": "Vertering",
-      "parent": "82",
-      "terms": ["Lipase", "Micel", "Pepsine"]
-    },
-    {
-      "id": "83",
-      "page": 214,
-      "title": "Ademhaling",
-      "subject": "biologie",
-      "terms": ["Long", "Longen", "Ademhaling van de mens"]
-    },
-    {
-      "id": "83A",
-      "page": 214,
-      "title": "Longen",
-      "parent": "83",
-      "terms": [
-        "Bouw van de longen",
-        "Wet van Fick",
-        "Longblaasjes",
-        "Alveoli",
-        "Longtrechtertje",
-        "Microscopisch beeld van een longblaasje",
-        "Stembanden",
-        "Strottenhoofd",
-        "Surfactant"
-      ]
-    },
-    {
-      "id": "83B",
-      "page": 215,
-      "title": "Respirogram",
-      "parent": "83",
-      "terms": ["Adembewegingen", "Longvolume"]
-    },
-    {
-      "id": "83C",
-      "page": 215,
-      "offset": 0.693,
-      "title": "Samenstelling gassen in lucht en bloed",
-      "parent": "83",
-      "terms": [
-        "Samenstelling van ademlucht",
-        "Gassen in het bloed",
-        "CO₂-uitwisseling",
-        "Koolstofdioxide in de longen",
-        "Longblaasjes",
-        "Alveoli",
-        "Samenstelling van adem",
-        "Samenstelling van gassen in lucht en bloed",
-        "Zuurstof in de longen"
-      ]
-    },
-    {
-      "id": "83D",
-      "page": 216,
-      "title": "Zuurstofverzadigingsdiagrammen",
-      "parent": "83",
-      "terms": ["Hemoglobine", "Zuurstof in het bloed", "Zuurstofverzadiging"]
-    },
-    {
-      "id": "83E",
-      "page": 217,
-      "title": "Transport van gassen in het bloed",
-      "parent": "83",
-      "terms": [
-        "CO₂-uitwisseling",
-        "Hemoglobine",
-        "Longblaasjes",
-        "Alveoli",
-        "Uitwisseling van CO₂"
-      ]
-    },
-    {
-      "id": "84",
-      "page": 218,
-      "title": "Bloed en bloedsomloop",
-      "subject": "biologie",
-      "terms": ["Hart"]
-    },
-    {
-      "id": "84A",
-      "page": 218,
-      "title": "Bloedsomloop volwassene",
-      "parent": "84",
-      "terms": ["Aorta", "Poortader"]
-    },
-    {
-      "id": "84B",
-      "page": 219,
-      "title": "Bloedsomloop foetus",
-      "parent": "84",
-      "terms": ["Aorta", "Foetale bloedsomloop", "Navelstreng", "Poortader"]
-    },
-    {
-      "id": "84C",
-      "page": 220,
-      "title": "Hart en bloedvaten",
-      "parent": "84",
-      "terms": ["Aorta", "Endotheel", "Kransslagader"]
-    },
-    {
-      "id": "84C1",
-      "page": 220,
-      "offset": 0.085,
-      "title": "Hart",
-      "parent": "84C",
-      "terms": [
-        "Boezem",
-        "Hartkamer",
-        "Hartklep",
-        "Longslagader",
-        "Longader",
-        "Holle ader",
-        "Kransader"
-      ]
-    },
-    {
-      "id": "84C2",
-      "page": 220,
-      "offset": 0.631,
-      "title": "Bloedvaten",
-      "parent": "84C",
-      "terms": ["Slagader", "Ader", "Haarvat"]
-    },
-    {
-      "id": "84D",
-      "page": 221,
-      "title": "Werking van het hart",
-      "parent": "84",
-      "terms": [
-        "Aorta",
-        "Bloeddruk",
-        "Cardiogram",
-        "ECG",
-        "Elektrocardiogram",
-        "Fysiologie van het hart",
-        "Sinusknoop",
-        "Systole"
-      ]
-    },
-    {
-      "id": "84D1",
-      "page": 221,
-      "offset": 0.085,
-      "title": "Hartcyclus",
-      "parent": "84D"
-    },
-    {
-      "id": "84D2",
-      "page": 221,
-      "offset": 0.431,
-      "title": "Prikkelgeleiding van het hart",
-      "parent": "84D"
-    },
-    {
-      "id": "84D3",
-      "page": 222,
-      "offset": 0.085,
-      "title": "Relatie tussen bloeddruk, stroomsterkte, ECG en harttonen",
-      "parent": "84D"
-    },
-    {
-      "id": "84E",
-      "page": 223,
-      "title": "Bloeddruk",
-      "parent": "84",
-      "terms": ["Systole"]
-    },
-    {
-      "id": "84E1",
-      "page": 223,
-      "offset": 0.085,
-      "title": "Bloeddruk in het bloedvatenstelsel",
-      "parent": "84E"
-    },
-    {
-      "id": "84E2",
-      "page": 223,
-      "offset": 0.55,
-      "title": "Bloeddruk als functie van de leeftijd",
-      "parent": "84E"
-    },
-    {
-      "id": "84F",
-      "page": 223,
-      "offset": 0.848,
-      "title": "Bloedverdeling over de organen",
-      "parent": "84",
-      "terms": ["Bloedverdeling in organen"]
-    },
-    {
-      "id": "84G",
-      "page": 224,
-      "title": "Vorming weefselvloeistof",
-      "parent": "84",
-      "terms": [
-        "Resorptie",
-        "Starling-mechanisme",
-        "Vorming van weefselvloeistof"
-      ]
-    },
-    {
-      "id": "84H",
-      "page": 225,
-      "title": "Samenstelling van bloed",
-      "parent": "84"
-    },
-    {
-      "id": "84I",
-      "page": 226,
-      "title": "Bloedcellen: ontwikkeling",
-      "parent": "84",
-      "terms": [
-        "Ontwikkeling van bloedcellen",
-        "Macrofaag",
-        "Plasmacel",
-        "Stamcel",
-        "T-helpercel",
-        "Thymus",
-        "B-cel",
-        "T-cytotoxische cel",
-        "NK-cel",
-        "Geheugencel",
-        "Granulocyt",
-        "Rode bloedcel",
-        "Bloedplaatjes",
-        "Dendritische cel"
-      ]
-    },
-    {
-      "id": "84J",
-      "page": 226,
-      "offset": 0.647,
-      "title": "Afweer",
-      "parent": "84",
-      "terms": [
-        "Fagocyt",
-        "Lysis",
-        "Lysozym",
-        "Opsonisatie",
-        "Suppressor",
-        "Chemotaxis",
-        "Fagocytose"
-      ]
-    },
-    {
-      "id": "84J1",
-      "page": 226,
-      "offset": 0.678,
-      "title": "Complementsysteem",
-      "parent": "84J"
-    },
-    {
-      "id": "84J2",
-      "page": 227,
-      "offset": 0.085,
-      "title": "Niet-specifieke barrières tegen binnendringen van micro-organismen",
-      "parent": "84J"
-    },
-    {
-      "id": "84J3",
-      "page": 227,
-      "offset": 0.415,
-      "title": "Niet-specifieke en specifieke afweer",
-      "parent": "84J"
-    },
-    {
-      "id": "84J4",
-      "page": 227,
-      "offset": 0.677,
-      "title": "Ontstekingsreactie",
-      "parent": "84J"
-    },
-    {
-      "id": "84K",
-      "page": 228,
-      "title": "Antistoffen",
-      "parent": "84",
-      "terms": [
-        "Afweer",
-        "Antilichamen",
-        "Immunoglobulinen",
-        "Immuniteit",
-        "Macrofaag",
-        "Placenta",
-        "Moederkoek"
-      ]
-    },
-    {
-      "id": "84L",
-      "page": 229,
-      "title": "Immuniteit",
-      "parent": "84",
-      "terms": [
-        "Cellulaire immuniteit",
-        "Humorale immuniteit",
-        "Lysis",
-        "Macrofaag",
-        "T-helpercel"
-      ]
-    },
-    {
-      "id": "84L1",
-      "page": 229,
-      "offset": 0.085,
-      "title": "Antigeenpresentatie",
-      "parent": "84L",
-      "terms": ["Dendritische cel"]
-    },
-    {
-      "id": "84L2",
-      "page": 230,
-      "offset": 0.085,
-      "title": "Humorale en cellulaire immuniteit",
-      "parent": "84L",
-      "terms": ["Dendritische cel", "Plasmacel"]
-    },
-    {
-      "id": "84M",
-      "page": 232,
-      "title": "Allergische reacties",
-      "parent": "84",
-      "terms": ["Mestcel", "Plasmacel", "Suppressor"]
-    },
-    {
-      "id": "84N",
-      "page": 232,
-      "offset": 0.493,
-      "title": "Lymfevaten en lymfoïde organen",
-      "parent": "84",
-      "terms": [
-        "Macrofaag",
-        "Lymfevaten en lymfoïde organen van de mens",
-        "Thymus"
-      ]
-    },
-    {
-      "id": "84O",
-      "page": 234,
-      "title": "Bloedstolling",
-      "parent": "84",
-      "terms": ["Fibrinogeen", "Fibrine", "Stolling van bloed", "Trombine"]
-    },
-    {
-      "id": "85",
-      "page": 235,
-      "title": "Uitscheiding",
-      "subject": "biologie",
-      "terms": ["Uitscheiding bij de mens"]
-    },
-    {
-      "id": "85A",
-      "page": 235,
-      "title": "Nieren",
-      "parent": "85",
-      "terms": [
-        "Aorta",
-        "Glomerulus",
-        "Kapsel van Bowman",
-        "Lis van Henle",
-        "Nieren van de mens",
-        "Verzamelbuisje",
-        "Nierbuisje",
-        "Urineleider",
-        "Nierbekken"
-      ]
-    },
-    {
-      "id": "85B",
-      "page": 236,
-      "title": "Samenstelling bloedplasma en urine",
-      "parent": "85",
-      "terms": [
-        "Samenstelling van bloed",
-        "Samenstelling van bloedplasma en urine",
-        "Voorurine"
-      ]
-    },
-    {
-      "id": "85C",
-      "page": 236,
-      "offset": 0.369,
-      "title": "Concentratieveranderingen in een niereenheid, nefron",
-      "parent": "85",
-      "terms": ["Kapsel van Bowman", "Lis van Henle", "Nieren"]
-    },
-    {
-      "id": "85D",
-      "page": 237,
-      "title": "Osmoregulatie",
-      "parent": "85",
-      "terms": ["ADH", "Antidiuretisch hormoon", "Aldosteron", "Bloeddruk"]
-    },
-    {
-      "id": "86",
-      "page": 238,
-      "title": "Voortplanting",
-      "subject": "biologie",
-      "terms": ["Geslachtsorganen", "Voortplanting van de mens"]
-    },
-    {
-      "id": "86A",
-      "page": 238,
-      "title": "Geslachtsorganen man",
-      "parent": "86",
-      "terms": [
-        "Flagel",
-        "Zweepdraad",
-        "Geslachtsorganen van de man",
-        "Prostaat",
-        "Testis",
-        "Zaadbal"
-      ]
-    },
-    {
-      "id": "86A1",
-      "page": 238,
-      "offset": 0.085,
-      "title": "Ligging in het lichaam",
-      "parent": "86A"
-    },
-    {
-      "id": "86A2",
-      "page": 238,
-      "offset": 0.492,
-      "title": "Zaadbuisje, spermacel",
-      "parent": "86A"
-    },
-    {
-      "id": "86B",
-      "page": 239,
-      "title": "Geslachtsorganen vrouw",
-      "parent": "86",
-      "terms": [
-        "Follikel",
-        "Geslachtsorganen van de vrouw",
-        "Ovarium",
-        "Eierstok"
-      ]
-    },
-    {
-      "id": "86B1",
-      "page": 239,
-      "offset": 0.085,
-      "title": "Ligging in het lichaam",
-      "parent": "86B"
-    },
-    {
-      "id": "86B2",
-      "page": 239,
-      "offset": 0.492,
-      "title": "Clitoriscomplex onderaanzicht",
-      "parent": "86B"
-    },
-    {
-      "id": "86C",
-      "page": 240,
-      "title": "Menstruatiecyclus",
-      "parent": "86",
-      "terms": [
-        "Follikel",
-        "Geel lichaam",
-        "Corpus luteum",
-        "Oestrogeen",
-        "Ovulatie",
-        "Eisprong",
-        "Progesteron",
-        "FSH",
-        "LH",
-        "Menstruatie"
-      ]
-    },
-    {
-      "id": "86D",
-      "page": 241,
-      "title": "Oögenese en spermatogenese",
-      "parent": "86",
-      "terms": [
-        "Geel lichaam",
-        "Corpus luteum",
-        "Oöcyt",
-        "Eicel",
-        "Ovarium",
-        "Eierstok",
-        "Spermatocyt",
-        "Zaadcel"
-      ]
-    },
-    {
-      "id": "86E",
-      "page": 242,
-      "title": "Bevruchting en ontwikkeling",
-      "parent": "86",
-      "terms": [
-        "Navelstreng",
-        "Oestrogeen",
-        "Ontwikkeling van het embryo",
-        "Placenta",
-        "Moederkoek",
-        "Progesteron",
-        "Trofoblast",
-        "Zwangerschap"
-      ]
-    },
-    { "id": "87", "page": 244, "title": "Zintuigen", "subject": "biologie" },
-    {
-      "id": "87A",
-      "page": 244,
-      "title": "Huid",
-      "parent": "87",
-      "terms": [
-        "Epidermis",
-        "Haar",
-        "Langerhanscel",
-        "Lederhuid",
-        "Melanocyt",
-        "Huid van de mens",
-        "Opperhuid",
-        "Pigmentcel",
-        "Thermoreceptor",
-        "Warmtezintuig",
-        "Onderhuid",
-        "Koudezintuig",
-        "Tastzintuig",
-        "Drukzintuig"
-      ]
-    },
-    {
-      "id": "87B",
-      "page": 245,
-      "title": "Warmteregulatie",
-      "parent": "87",
-      "terms": ["Temperatuurregeling"]
-    },
-    {
-      "id": "87C",
-      "page": 246,
-      "title": "Oog",
-      "parent": "87",
-      "terms": [
-        "Chiasma opticum",
-        "Hoornvlies",
-        "Oog van de mens",
-        "Zicht van de mens",
-        "Netvlies",
-        "Staafje",
-        "Kegeltje"
-      ]
-    },
-    {
-      "id": "87C1",
-      "page": 246,
-      "offset": 0.085,
-      "title": "Oog met oogspieren",
-      "parent": "87C"
-    },
-    {
-      "id": "87C2",
-      "page": 246,
-      "offset": 0.413,
-      "title": "Horizontale doorsnede linker oog en structuur netvlies",
-      "parent": "87C"
-    },
-    {
-      "id": "87C3",
-      "page": 247,
-      "offset": 0.085,
-      "title": "Netvlies detail",
-      "parent": "87C"
-    },
-    {
-      "id": "87C4",
-      "page": 247,
-      "offset": 0.353,
-      "title": "Beeldverwerking in de hersenen",
-      "parent": "87C"
-    },
-    {
-      "id": "87D",
-      "page": 248,
-      "title": "Oor en evenwicht",
-      "parent": "87",
-      "terms": ["Evenwichtsorgaan", "Gehoor", "Gehoororgaan", "Slakkenhuis"]
-    },
-    {
-      "id": "88",
-      "page": 249,
-      "title": "Zenuwstelsel",
-      "subject": "biologie",
-      "terms": ["Zenuwstelsel van de mens"]
-    },
-    {
-      "id": "88A",
-      "page": 249,
-      "title": "Zenuwcellen",
-      "parent": "88",
-      "terms": [
-        "Axon",
-        "Dendriet",
-        "Cellichaam",
-        "Sensorische zenuwcel",
-        "Motorische zenuwcel",
-        "Schakelneuron"
-      ]
-    },
-    {
-      "id": "88B",
-      "page": 250,
-      "title": "Indelingen zenuwstelsel",
-      "parent": "88",
-      "terms": [
-        "Indeling van het zenuwstelsel",
-        "Orthosympathisch zenuwstelsel",
-        "Parasympathisch zenuwstelsel",
-        "Centraal zenuwstelsel",
-        "Perifeer zenuwstelsel",
-        "Animaal zenuwstelsel",
-        "Autonoom zenuwstelsel"
-      ]
-    },
-    {
-      "id": "88C",
-      "page": 250,
-      "offset": 0.4,
-      "title": "Anatomie van de hersenen",
-      "parent": "88",
-      "terms": [
-        "Hypofyse",
-        "Hypothalamus",
-        "Neuron",
-        "Zenuwcel",
-        "Schorsvelden"
-      ]
-    },
-    {
-      "id": "88C1",
-      "page": 250,
-      "offset": 0.431,
-      "title": "Mediane doorsnede",
-      "parent": "88C",
-      "terms": [
-        "Mediane doorsnede van de hersenen",
-        "Grote hersenen",
-        "Kleine hersenen",
-        "Hersenstam",
-        "Thalamus",
-        "Hersenbalk",
-        "Verlengde merg"
-      ]
-    },
-    {
-      "id": "88C2",
-      "page": 251,
-      "offset": 0.085,
-      "title": "Schorsvelden",
-      "parent": "88C",
-      "terms": ["Centrale groeve"]
-    },
-    {
-      "id": "88C3",
-      "page": 251,
-      "offset": 0.338,
-      "title": "Projectie van lichaamsfuncties langs de centrale groeve",
-      "parent": "88C"
-    },
-    {
-      "id": "88C4",
-      "page": 251,
-      "offset": 0.693,
-      "title": "Limbisch systeem en invloed zintuiggebieden",
-      "parent": "88C"
-    },
-    {
-      "id": "88D",
-      "page": 252,
-      "title": "Ionenverdeling bij rustpotentiaal",
-      "parent": "88"
-    },
-    {
-      "id": "88E",
-      "page": 252,
-      "offset": 0.462,
-      "title": "Werking kalium-natriumpomp",
-      "parent": "88",
-      "terms": [
-        "Natrium-kaliumpomp",
-        "Kalium- en natriumuitwisseling",
-        "Natriumionen",
-        "K-Na-pomp"
-      ]
-    },
-    {
-      "id": "88F",
-      "page": 253,
-      "title": "Uitwisseling K⁺ en Na⁺ door celmembraan bij actiepotentiaal",
-      "parent": "88",
-      "terms": [
-        "Depolarisatie",
-        "Drempelpotentiaal",
-        "Geleiding van K⁺ en Na⁺ door het membraan",
-        "Natrium-kaliumpomp",
-        "Kalium- en natriumuitwisseling",
-        "Natriumionen",
-        "Uitwisseling van K⁺ en Na⁺",
-        "Repolarisatie",
-        "Hyperpolarisatie"
-      ]
-    },
-    {
-      "id": "88G",
-      "page": 254,
-      "title": "Bouw en werking synaps",
-      "parent": "88",
-      "terms": [
-        "Actiepotentiaal",
-        "Axon",
-        "Excitatie",
-        "Kalium- en natriumuitwisseling",
-        "Motoreiwit",
-        "Natriumionen",
-        "Uitwisseling van K⁺ en Na⁺"
-      ]
-    },
-    {
-      "id": "88H",
-      "page": 254,
-      "offset": 0.508,
-      "title": "Aanmaak en afbraak van acetylcholine",
-      "parent": "88",
-      "terms": ["Synaps"]
-    },
-    {
-      "id": "88I",
-      "page": 255,
-      "title": "Neurotransmitters",
-      "parent": "88",
-      "terms": [
-        "Aanmaak en afbraak van acetylcholine",
-        "Adrenaline",
-        "Excitatie",
-        "Orthosympathisch zenuwstelsel",
-        "Parasympathisch zenuwstelsel",
-        "Transmitters en dragers"
-      ]
-    },
-    {
-      "id": "88J",
-      "page": 256,
-      "title": "Schema van het ruggenmerg",
-      "parent": "88",
-      "terms": ["Axon", "Innervatie"]
-    },
-    {
-      "id": "88K",
-      "page": 256,
-      "offset": 0.662,
-      "title": "Kniepeesreflex",
-      "parent": "88",
-      "terms": ["Houdingsreflex van het been"]
-    },
-    {
-      "id": "88L",
-      "page": 257,
-      "title": "Autonoom zenuwstelsel",
-      "parent": "88",
-      "terms": [
-        "Alvleesklier",
-        "Pancreas",
-        "Innervatie",
-        "Orthosympathisch zenuwstelsel",
-        "Parasympathisch zenuwstelsel"
-      ]
-    },
-    {
-      "id": "89",
-      "page": 258,
-      "title": "Hormoonstelsel",
-      "subject": "biologie",
-      "terms": ["Hormonen van de mens"]
-    },
-    {
-      "id": "89A",
-      "page": 258,
-      "title": "Hormonen van de mens",
-      "parent": "89",
-      "terms": [
-        "ADH",
-        "Antidiuretisch hormoon",
-        "Adrenaline",
-        "Aldosteron",
-        "Alvleesklier",
-        "Pancreas",
-        "Eilandjes van Langerhans",
-        "Hypofyse",
-        "Hypothalamus",
-        "Oestrogeen",
-        "Ovarium",
-        "Eierstok",
-        "Ovulatie",
-        "Eisprong",
-        "Placenta",
-        "Moederkoek",
-        "Progesteron",
-        "Testosteron",
-        "Oxytocine",
-        "Vasopressine",
-        "Groeihormoon",
-        "FSH",
-        "LH",
-        "TSH",
-        "ACTH",
-        "Prolactine",
-        "Thyroxine",
-        "Calcitonine",
-        "Parathormoon",
-        "Insuline",
-        "Glucagon",
-        "Oestradiol",
-        "HCG",
-        "EPO",
-        "Renine",
-        "Gastrine",
-        "Secretine",
-        "Cortisol",
-        "Noradrenaline",
-        "Schildklier",
-        "Bijschildklier",
-        "Bijnier",
-        "Testis"
-      ]
-    },
-    {
-      "id": "89B",
-      "page": 259,
-      "offset": 0.662,
-      "title": "Werkingsmechanismen van hormonen in cellen",
-      "parent": "89",
-      "terms": ["Hormonen in de cel"]
-    },
-    {
-      "id": "89C",
-      "page": 260,
-      "title": "Hormonen en hun terugkoppeling",
-      "parent": "89",
-      "terms": ["ADH", "Antidiuretisch hormoon", "Terugkoppeling van hormonen"]
-    },
-    {
-      "id": "90",
-      "page": 261,
-      "title": "Beweging en coördinatie",
-      "subject": "biologie",
-      "terms": ["Spier", "Spieren"]
-    },
-    {
-      "id": "90A",
-      "page": 261,
-      "title": "Energiebronnen van een spier bij lichte training",
-      "parent": "90",
-      "terms": ["ATP", "Creatinefosfaat", "Spieren van de mens", "Spierstelsel"]
-    },
-    {
-      "id": "90B",
-      "page": 261,
-      "offset": 0.478,
-      "title": "Langzame en snelle spiervezels",
-      "parent": "90",
-      "terms": ["Spieren van de mens"]
-    },
-    {
-      "id": "90C",
-      "page": 262,
-      "title": "Motorische eenheden van een dwarsgestreepte spier",
-      "parent": "90",
-      "terms": ["Actine", "Spieren van de mens", "Myosine"]
-    },
-    {
-      "id": "90D",
-      "page": 263,
-      "title": "Skelet",
-      "parent": "90",
-      "terms": ["Botten", "Gewricht"]
-    },
-    {
-      "id": "91",
-      "page": 264,
-      "title": "De anatomie van de plant en haar voeding",
-      "subject": "biologie",
-      "terms": [
-        "Planten",
-        "Plantaardige weefsels",
-        "Xyleem",
-        "Houtvaten",
-        "Floëem",
-        "Zeefvaten"
-      ]
-    },
-    {
-      "id": "91A",
-      "page": 264,
-      "title": "Blad",
-      "parent": "91",
-      "terms": ["Cuticula", "Epidermis", "Opperhuid"]
-    },
-    {
-      "id": "91B",
-      "page": 264,
-      "offset": 0.524,
-      "title": "Wortel",
-      "parent": "91"
-    },
-    {
-      "id": "91C",
-      "page": 265,
-      "title": "Stengel",
-      "parent": "91",
-      "terms": ["Cambium", "Epidermis", "Opperhuid", "Verhoute stam"]
-    },
-    {
-      "id": "91C1",
-      "page": 265,
-      "offset": 0.085,
-      "title": "Ruimtelijk schema van een stengel met vaatbundel",
-      "parent": "91C"
-    },
-    {
-      "id": "91C2",
-      "page": 265,
-      "offset": 0.416,
-      "title": "Dwarsdoorsnede driejarige lindetak",
-      "parent": "91C",
-      "terms": ["Linde", "Parenchym", "Vaatbundel"]
-    },
-    {
-      "id": "91D",
-      "page": 266,
-      "title": "Plantenvoedingsstoffen, nutriënten",
-      "parent": "91"
-    },
-    {
-      "id": "91D1",
-      "page": 266,
-      "offset": 0.085,
-      "title": "Macronutriënten",
-      "parent": "91D"
-    },
-    {
-      "id": "91D2",
-      "page": 266,
-      "offset": 0.431,
-      "title": "Micronutriënten",
-      "parent": "91D"
-    },
-    {
-      "id": "92",
-      "page": 267,
-      "title": "Systematiek",
-      "subject": "biologie",
-      "terms": [
-        "Diersoorten",
-        "Diversiteit van planten en dieren",
-        "Indeling van het planten- en dierenrijk",
-        "Plantenrijk",
-        "Biologische systematiek"
-      ]
-    },
-    {
-      "id": "92A",
-      "page": 267,
-      "title": "Afstamming",
-      "parent": "92",
-      "terms": ["Bacterie", "Schimmels"]
-    },
-    {
-      "id": "92B",
-      "page": 267,
-      "offset": 0.563,
-      "title": "Diversiteit",
-      "parent": "92"
-    },
-    { "id": "93", "page": 268, "title": "Ecologie", "subject": "biologie" },
-    {
-      "id": "93A",
-      "page": 268,
-      "title": "Energiestroom",
-      "parent": "93",
-      "terms": [
-        "Energie in het ecosysteem",
-        "Energiestroom in het ecosysteem",
-        "Producent",
-        "Reducent"
-      ]
-    },
-    {
-      "id": "93A1",
-      "page": 268,
-      "offset": 0.085,
-      "title": "Energiestroom door een ecosysteem in %",
-      "parent": "93A"
-    },
-    {
-      "id": "93A2",
-      "page": 268,
-      "offset": 0.524,
-      "title": "Energiestroom op trofisch niveau n",
-      "parent": "93A",
-      "terms": ["Voedselpiramide"]
-    },
-    {
-      "id": "93B",
-      "page": 269,
-      "title": "Ecosysteem",
-      "parent": "93",
-      "terms": ["Consument", "Producent"]
-    },
-    {
-      "id": "93C",
-      "page": 269,
-      "offset": 0.615,
-      "title": "Eilandtheorie van McArthur en Wilson",
-      "parent": "93",
-      "terms": ["Eilandtheorie van MacArthur en Wilson"]
-    },
-    {
-      "id": "93D",
-      "page": 270,
-      "title": "Populaties",
-      "parent": "93",
-      "terms": ["Genotype", "Predator-prooirelatie", "S-kromme"]
-    },
-    {
-      "id": "93D1",
-      "page": 270,
-      "offset": 0.085,
-      "title": "Groeifuncties",
-      "parent": "93D",
-      "terms": ["J-kromme"]
-    },
-    {
-      "id": "93D2",
-      "page": 270,
-      "offset": 0.352,
-      "title": "Predator-prooirelaties, empirisch onderzoek",
-      "parent": "93D"
-    },
-    {
-      "id": "93D3",
-      "page": 270,
-      "offset": 0.675,
-      "title": "Verdeling van allelen van een gen in een populatie",
-      "parent": "93D",
-      "terms": [
-        "Verdeling van allelen in een populatie",
-        "Wet van Hardy-Weinberg"
-      ]
-    },
-    {
-      "id": "93E",
-      "page": 271,
-      "title": "Stabiliteit en verandering",
-      "parent": "93",
-      "terms": ["Detritus", "Voedselweb", "Voedselketen"]
-    },
-    {
-      "id": "93E1",
-      "page": 271,
-      "offset": 0.085,
-      "title": "Voedselweb (Tjeukemeer)",
-      "parent": "93E"
-    },
-    {
-      "id": "93E2",
-      "page": 271,
-      "offset": 0.484,
-      "title": "Piramide van productiviteit",
-      "parent": "93E",
-      "terms": ["Biomassa"]
-    },
-    {
-      "id": "93E3",
-      "page": 271,
-      "offset": 0.693,
-      "title": "Verzamelingen van soorten van hetzelfde trofische niveau",
-      "parent": "93E",
-      "terms": ["Trofisch niveau", "Voedselpiramide"]
-    },
-    {
-      "id": "93E4",
-      "page": 272,
-      "offset": 0.085,
-      "title": "Bodemecologie",
-      "parent": "93E",
-      "terms": ["Bodemorganismen", "Nematode"]
-    },
-    {
-      "id": "93E5",
-      "page": 273,
-      "offset": 0.085,
-      "title": "Bodemecologie (soorten)",
-      "parent": "93E",
-      "terms": ["Bodemorganismen"]
-    },
-    {
-      "id": "93F",
-      "page": 274,
-      "title": "Koolstofkringloop",
-      "parent": "93",
-      "terms": ["Kringlopen"]
-    },
-    {
-      "id": "93G",
-      "page": 275,
-      "title": "Stikstofkringloop",
-      "parent": "93",
-      "terms": [
-        "Consument",
-        "Kringlopen",
-        "Producent",
-        "Reducent",
-        "Stikstofassimilatie"
-      ]
-    },
-    { "id": "94", "page": 276, "title": "Evolutie", "subject": "biologie" },
-    {
-      "id": "94A",
-      "page": 276,
-      "title": "Geologische tijdrekening",
-      "parent": "94"
-    },
-    {
-      "id": "94B",
-      "page": 277,
-      "title": "Mens en mensachtigen",
-      "parent": "94",
-      "terms": ["Fossiele vondsten", "Hersenvolume", "Neanderthaler"]
-    },
-    {
-      "id": "94C",
-      "page": 278,
-      "title": "Endosymbiosetheorie van Margulis",
-      "parent": "94"
-    },
-    {
-      "id": "94D",
-      "page": 279,
-      "title": "Antibiotica",
-      "parent": "94",
-      "terms": ["Antibioticum"]
-    },
-    {
-      "id": "94E",
-      "page": 279,
-      "offset": 0.634,
-      "title": "Prionen",
-      "parent": "94",
-      "terms": ["Prion", "Suppressor"]
-    },
-    {
-      "id": "95",
-      "page": 280,
-      "title": "ADI-waarden",
-      "subject": "biologie",
-      "terms": ["Aanvaardbare dagelijkse inname", "Biologie en milieu", "LD50"]
-    },
-    { "id": "95A", "page": 280, "title": "Contaminanten", "parent": "95" },
-    {
-      "id": "95B",
-      "page": 280,
-      "offset": 0.592,
-      "title": "Additieven",
-      "parent": "95",
-      "terms": ["ADI-waarde van contaminanten", "Voeding"]
-    },
-    {
-      "id": "96",
-      "page": 282,
-      "title": "Veiligheid en milieu",
-      "subject": "algemeen",
-      "terms": [
-        "Brandbare stoffen",
-        "Eerste hulp",
-        "EHBO",
-        "Explosieve stoffen",
-        "Giftige stoffen",
-        "Ongelukken met chemicaliën",
-        "Bijtende stoffen",
-        "Gevaarlijke stoffen",
-        "Symbolen voor veiligheid en milieu",
-        "Vergiftiging",
-        "Vervuilingscoëfficiënt"
-      ]
-    },
-    {
-      "id": "96A",
-      "page": 282,
-      "title": "Gevaarlijke chemicaliën",
-      "parent": "96",
-      "terms": ["Grenswaarde"]
-    },
-    {
-      "id": "96B",
-      "page": 286,
-      "title": "Gevarenklassen in GHS",
-      "parent": "96",
-      "terms": [
-        "Gevaarlijke chemicaliën",
-        "Gevaarsymbolen van chemicaliën",
-        "Globally Harmonized System"
-      ]
-    },
-    {
-      "id": "96C",
-      "page": 288,
-      "title": "Waarschuwingsborden",
-      "parent": "96"
-    },
-    {
-      "id": "96D",
-      "page": 288,
-      "offset": 0.539,
-      "title": "Recycleersymbolen",
-      "parent": "96"
-    },
-    {
-      "id": "96E",
-      "page": 289,
-      "title": "Gevarenaanduidingen en voorzorgsmaatregelen (H- en P-zinnen)",
-      "parent": "96",
-      "terms": ["Gevaaraanduidingen", "GHS", "Globally Harmonized System"]
-    },
-    {
-      "id": "97",
-      "page": 293,
-      "title": "Groene chemie",
-      "subject": "algemeen"
-    },
-    {
-      "id": "97A",
-      "page": 293,
-      "title": "Uitgangspunten en begrippen",
-      "parent": "97",
-      "terms": ["Atoomeconomie", "E-factor", "Rendement"]
-    },
-    {
-      "id": "97B",
-      "page": 294,
-      "title": "Schaarste van elementen",
-      "parent": "97"
-    },
-    {
-      "id": "97C",
-      "page": 295,
-      "title": "Recyclepercentages van een aantal metalen",
-      "parent": "97",
-      "terms": ["Recyclepercentages van metalen", "Recycling van metalen"]
-    },
-    {
-      "id": "97D",
-      "page": 296,
-      "title": "Impact productie metalen op klimaatverandering",
-      "parent": "97"
-    },
-    {
-      "id": "97E",
-      "page": 297,
-      "title": "Impact productie metalen op terrestrische verzuring",
-      "parent": "97"
-    },
-    {
-      "id": "97F",
-      "page": 298,
-      "title": "Impact productie metalen op zoetwatereutrofiëring",
-      "parent": "97",
-      "terms": ["Eutrofiëring"]
-    },
-    {
-      "id": "97G",
-      "page": 299,
-      "title": "Impact productie metalen op menselijke gezondheid",
-      "parent": "97",
-      "terms": ["Gezondheidseffecten van de productie van metalen"]
-    },
-    {
-      "id": "97H",
-      "page": 300,
-      "title": "Impact productie bouwmaterialen",
-      "parent": "97",
-      "terms": ["Klimaatverandering"]
-    },
-    {
-      "id": "98",
-      "page": 313,
-      "title": "Molaire massa's van veel gebruikte stoffen",
-      "subject": "algemeen",
-      "terms": ["Molaire massa van stoffen"]
-    },
-    {
-      "id": "99",
-      "page": 314,
-      "title": "Periodiek systeem der elementen",
-      "subject": "algemeen",
-      "terms": [
-        "Relatieve atoommassa",
-        "Atoomnummer",
-        "Elektronenconfiguratie",
-        "Gegevens van elementen",
-        "Symbool van elementen",
-        "Massagetal",
-        "Orbitalen",
-        "Oxidatiegetal",
-        "Periodiek systeem van de elementen",
-        "Symbolen van elementen",
-        "Transuranen"
-      ]
-    },
-    {
-      "id": "100",
-      "page": 316,
-      "title": "Afstandschaal in de natuurwetenschappen",
-      "subject": "algemeen",
-      "terms": [
-        "Afstand",
-        "Big bang",
-        "Oerknal",
-        "Biologische afmetingen",
-        "Lengte",
-        "Machten van 10",
-        "Orde van grootte",
-        "Lengteschaal",
-        "Machten van tien"
-      ]
-    }
-  ]
+	"pageCount": 318,
+	"blankPages": [2, 3, 4],
+	"supplementals": [
+		{ "id": "voorkant", "title": "Voorkant", "page": 1 },
+		{ "id": "voorwoord", "title": "Voorwoord", "page": 7 },
+		{ "id": "inhoud", "title": "Inhoud", "page": 8 },
+		{ "id": "register", "title": "Register", "page": 302 },
+		{ "id": "achterkant", "title": "Achterkant", "page": 318 }
+	],
+	"tables": [
+		{ "id": "1", "page": 12, "title": "Grieks alfabet", "subject": "algemeen" },
+		{
+			"id": "2",
+			"page": 12,
+			"offset": 0.307,
+			"title": "Vermenigvuldigingsfactoren",
+			"subject": "algemeen",
+			"terms": ["Numerieke voorvoegsels"]
+		},
+		{
+			"id": "3",
+			"page": 13,
+			"title": "Basisgrootheden en grondeenheden in het SI",
+			"subject": "algemeen"
+		},
+		{
+			"id": "4",
+			"page": 14,
+			"title": "Grootheden en eenheden in het SI",
+			"subject": "algemeen",
+			"terms": ["SI-eenheden"]
+		},
+		{
+			"id": "5",
+			"page": 17,
+			"title": "Omrekeningsfactoren voor eenheden",
+			"subject": "algemeen"
+		},
+		{
+			"id": "6",
+			"page": 18,
+			"title": "Machten van tien",
+			"subject": "algemeen",
+			"terms": ["Machten van 10", "Orde van grootte"]
+		},
+		{
+			"id": "6A",
+			"page": 18,
+			"title": "Massa",
+			"parent": "6",
+			"terms": ["Massaschaal"]
+		},
+		{
+			"id": "6B",
+			"page": 18,
+			"offset": 0.5,
+			"title": "Tijd",
+			"parent": "6",
+			"terms": ["Tijdschaal"]
+		},
+		{
+			"id": "6C",
+			"page": 19,
+			"title": "Temperatuur",
+			"parent": "6",
+			"terms": ["Temperatuurschaal"]
+		},
+		{
+			"id": "6D",
+			"page": 19,
+			"offset": 0.5,
+			"title": "Energie",
+			"parent": "6",
+			"terms": ["Energieschaal"]
+		},
+		{
+			"id": "7",
+			"page": 20,
+			"title": "Waarden van enige constanten",
+			"subject": "natuurkunde",
+			"terms": ["Natuurconstanten"]
+		},
+		{
+			"id": "7A",
+			"page": 20,
+			"title": "Natuurconstanten",
+			"parent": "7",
+			"terms": [
+				"Atoomstraal",
+				"Constante van Avogadro",
+				"Getal van Avogadro",
+				"Constanten in het SI",
+				"Belangrijke constanten",
+				"Gasconstante",
+				"Gravitatieversnelling",
+				"Valversnelling",
+				"Lichtsnelheid",
+				"Molair volume",
+				"Standaarddruk"
+			]
+		},
+		{
+			"id": "7B",
+			"page": 20,
+			"offset": 0.532,
+			"title": "Massa en energie",
+			"parent": "7",
+			"terms": ["Massa van elementaire deeltjes", "Proton", "Rustmassa", "Neutron", "Elektron"]
+		},
+		{
+			"id": "7C",
+			"page": 20,
+			"offset": 0.686,
+			"title": "Planck-eenheden",
+			"parent": "7",
+			"terms": ["Planckeenheden"]
+		},
+		{
+			"id": "8",
+			"page": 21,
+			"title": "Gegevens van metalen",
+			"subject": "natuurkunde",
+			"terms": [
+				"Dichtheid van metalen",
+				"Dichtheid van vaste stoffen",
+				"Elasticiteitsmodulus",
+				"Kubieke uitzettingscoëfficiënt van kwik",
+				"Lineaire uitzettingscoëfficiënt",
+				"Smeltpunt van metalen",
+				"Smeltwarmte van metalen",
+				"Soortelijke warmte van metalen",
+				"Specifieke warmte",
+				"Soortelijke weerstand",
+				"Treksterkte",
+				"Warmtegeleiding",
+				"Warmtegeleidingscoëfficiënt van metalen",
+				"Resistiviteit",
+				"Weerstandstemperatuurcoëfficiënt"
+			]
+		},
+		{
+			"id": "9",
+			"page": 22,
+			"title": "Gegevens van alliages (legeringen)",
+			"subject": "natuurkunde",
+			"terms": [
+				"Dichtheid van alliages",
+				"Dichtheid van legeringen",
+				"Dichtheid van vaste stoffen",
+				"Elasticiteitsmodulus",
+				"Lineaire uitzettingscoëfficiënt",
+				"Samenstelling van alliages",
+				"Samenstelling van legeringen",
+				"Smeltpunt van alliages",
+				"Smeltpunt van legeringen",
+				"Soortelijke warmte van alliages",
+				"Soortelijke warmte van legeringen",
+				"Specifieke warmte",
+				"Soortelijke weerstand",
+				"Structuur van legeringen",
+				"Warmtegeleiding",
+				"Warmtegeleidingscoëfficiënt van alliages",
+				"Warmtegeleidingscoëfficiënt van legeringen",
+				"Resistiviteit",
+				"Weerstandstemperatuurcoëfficiënt"
+			]
+		},
+		{
+			"id": "10",
+			"page": 23,
+			"title": "Gegevens van vaste stoffen",
+			"subject": "natuurkunde",
+			"terms": ["Dichtheid van vaste stoffen"]
+		},
+		{
+			"id": "10A",
+			"page": 23,
+			"title": "Fysische eigenschappen",
+			"parent": "10",
+			"terms": [
+				"Elasticiteitsmodulus",
+				"Lineaire uitzettingscoëfficiënt",
+				"Smeltpunt van vaste stoffen",
+				"Specifieke warmte",
+				"Soortelijke weerstand",
+				"Soortelijke warmte van vaste stoffen",
+				"Warmtegeleiding",
+				"Warmtegeleidingscoëfficiënt van vaste stoffen",
+				"Resistiviteit",
+				"Smeltwarmte van vaste stoffen"
+			]
+		},
+		{
+			"id": "10B",
+			"page": 24,
+			"title": "Materiaaleigenschappen (bouw- en constructiematerialen)",
+			"parent": "10",
+			"terms": [
+				"Bouwmaterialen",
+				"Composieten",
+				"Druksterkte",
+				"Elasticiteitsmodulus",
+				"Lineaire uitzettingscoëfficiënt",
+				"Nieuwe materialen",
+				"Rek",
+				"Treksterkte",
+				"Thermoharders",
+				"Thermoplasten",
+				"Warmtegeleiding",
+				"Warmtegeleidingscoëfficiënt van vaste stoffen"
+			]
+		},
+		{
+			"id": "11",
+			"page": 25,
+			"title": "Gegevens van vloeistoffen",
+			"subject": "natuurkunde",
+			"terms": [
+				"Dichtheid van vloeistoffen",
+				"Kookpunt van vloeistoffen",
+				"Kubieke uitzettingscoëfficiënt van vloeistoffen",
+				"Oppervlaktespanning",
+				"Smeltpunt van vloeistoffen",
+				"Smeltwarmte van vloeistoffen",
+				"Soortelijke warmte van vloeistoffen",
+				"Specifieke warmte",
+				"Viscositeit",
+				"Verdampingswarmte van vloeistoffen",
+				"Warmtegeleiding",
+				"Warmtegeleidingscoëfficiënt van vloeistoffen"
+			]
+		},
+		{
+			"id": "12",
+			"page": 26,
+			"title": "Gegevens van gassen en dampen",
+			"subject": "natuurkunde",
+			"terms": [
+				"Aardgas",
+				"Dichtheid van gassen en dampen",
+				"Kritieke druk",
+				"Formules voor gassen en dampen",
+				"Molecuulformules",
+				"Kookpunt van gassen en dampen",
+				"Kritieke temperatuur",
+				"Smeltpunt van gassen en dampen",
+				"Soortelijke warmte van gassen en dampen",
+				"Specifieke warmte",
+				"Verdampingswarmte van gassen en dampen",
+				"Warmtegeleiding",
+				"Warmtegeleidingscoëfficiënt van gassen en dampen"
+			]
+		},
+		{
+			"id": "13",
+			"page": 27,
+			"title": "Verzadigingsdrukken",
+			"subject": "natuurkunde",
+			"terms": [
+				"Dampdruk",
+				"Kritieke druk",
+				"Kookpunt",
+				"Kritieke temperatuur",
+				"Tripelpunt",
+				"Verzadigingsdruk",
+				"Dampspanning"
+			]
+		},
+		{
+			"id": "13A",
+			"page": 27,
+			"title": "Water",
+			"parent": "13",
+			"terms": ["Verzadigingsdruk van water", "Waterdamp"]
+		},
+		{
+			"id": "13B",
+			"page": 28,
+			"title": "Koolstofdioxide, propaan, butaan, ether, alcohol en water",
+			"parent": "13",
+			"terms": [
+				"Verzadigingsdruk van alcohol",
+				"Verzadigingsdruk van butaan",
+				"Verzadigingsdruk van CO₂",
+				"Verzadigingsdruk van ether",
+				"Verzadigingsdruk van koolstofdioxide",
+				"Verzadigingsdruk van propaan"
+			]
+		},
+		{
+			"id": "14",
+			"page": 28,
+			"offset": 0.413,
+			"title": "Kook- en sublimatiepunten",
+			"subject": "natuurkunde",
+			"terms": [
+				"Dampdruk",
+				"Kritieke druk",
+				"Kookpunt",
+				"Kritieke temperatuur",
+				"Sublimatiepunt",
+				"Verzadigingsdruk",
+				"Dampspanning"
+			]
+		},
+		{ "id": "15", "page": 29, "title": "Geluid", "subject": "natuurkunde" },
+		{
+			"id": "15A",
+			"page": 29,
+			"title": "Voortplantingssnelheden",
+			"parent": "15",
+			"terms": ["Voortplantingssnelheid van geluid", "Geluidssnelheid", "Snelheid van geluid"]
+		},
+		{
+			"id": "15B",
+			"page": 29,
+			"offset": 0.47,
+			"title": "Absorptiecoëfficiënten",
+			"parent": "15",
+			"terms": ["Absorptiecoëfficiënt van geluid", "Absorptie van geluid"]
+		},
+		{
+			"id": "15C",
+			"page": 30,
+			"title": "Muziek",
+			"parent": "15",
+			"terms": [
+				"Evenredig zwevende stemming",
+				"Frequentie van toonhoogten bij geluid",
+				"Reine stemming",
+				"Toonladder"
+			]
+		},
+		{
+			"id": "15D",
+			"page": 31,
+			"title": "Akoestische schaal voor de mens",
+			"parent": "15",
+			"terms": [
+				"Decibel",
+				"Gehoorgrenzen",
+				"Geluidsdrukniveau",
+				"Geluidsintensiteit",
+				"Geluidssterkte",
+				"Geluidsniveau",
+				"Intensiteit van geluid",
+				"Pijngrens",
+				"Sterkte van geluid"
+			]
+		},
+		{
+			"id": "16",
+			"page": 32,
+			"title": "Elektriciteit en magnetisme",
+			"subject": "natuurkunde"
+		},
+		{
+			"id": "16A",
+			"page": 32,
+			"title": "Relatieve diëlektrische constanten",
+			"parent": "16"
+		},
+		{
+			"id": "16B",
+			"page": 32,
+			"offset": 0.239,
+			"title": "Soorten magnetisme",
+			"parent": "16",
+			"terms": [
+				"Antiferromagnetisme",
+				"Diamagnetisme",
+				"Ferromagnetisme",
+				"Paramagnetisme",
+				"Relatieve magnetische permeabiliteit",
+				"Ferrimagnetisme"
+			]
+		},
+		{
+			"id": "16C",
+			"page": 32,
+			"offset": 0.47,
+			"title": "Halfgeleiders en supergeleiders",
+			"parent": "16",
+			"terms": [
+				"Bandafstand bij halfgeleiders",
+				"Elektronenbeweeglijkheid",
+				"Gap-energie",
+				"Gatenbeweeglijkheid",
+				"Sprongpunt van supergeleiders",
+				"Vaste-stoffysica"
+			]
+		},
+		{
+			"id": "16D",
+			"page": 33,
+			"title": "Thermo-elektriciteit",
+			"parent": "16",
+			"terms": ["Seebeckcoëfficiënt", "Thermokoppel"]
+		},
+		{
+			"id": "17",
+			"page": 33,
+			"offset": 0.307,
+			"title": "Elektrotechniek",
+			"subject": "natuurkunde"
+		},
+		{
+			"id": "17A",
+			"page": 33,
+			"offset": 0.307,
+			"title": "Kleurcodes",
+			"parent": "17",
+			"terms": ["Condensator", "Kleurcodes in de elektrotechniek", "Kleurcode voor weerstanden"]
+		},
+		{
+			"id": "17B",
+			"page": 34,
+			"title": "Elektrotechnische symbolen",
+			"parent": "17",
+			"terms": ["Condensator", "Symbolen in de elektrotechniek"]
+		},
+		{
+			"id": "17C",
+			"page": 35,
+			"title": "Digitale schakelingen",
+			"parent": "17",
+			"terms": ["Fysische informatica", "Digitale poorten", "Logische poorten", "Waarheidstabel"]
+		},
+		{
+			"id": "18",
+			"page": 36,
+			"title": "Brekingsindices",
+			"subject": "natuurkunde",
+			"terms": ["Doorlatingsgebied van materialen", "Grenshoek", "Brekingsindex in het oog"]
+		},
+		{
+			"id": "19",
+			"page": 37,
+			"title": "Elektromagnetisch spectrum",
+			"subject": "natuurkunde",
+			"terms": ["Licht"]
+		},
+		{
+			"id": "19A",
+			"page": 37,
+			"title": "Zichtbaar licht",
+			"parent": "19",
+			"terms": [
+				"Elektromagnetisch spectrum",
+				"Frequentie van elektromagnetische straling",
+				"Frequentie van zichtbaar licht",
+				"Golflengte van zichtbaar licht",
+				"Kleur",
+				"Spectrum van zichtbaar licht"
+			]
+		},
+		{
+			"id": "19B",
+			"page": 38,
+			"title": "Algemeen overzicht",
+			"parent": "19",
+			"terms": [
+				"Elektromagnetisch spectrum",
+				"Frequentie van elektromagnetische straling",
+				"Gammastraling",
+				"Golflengte van elektromagnetische straling",
+				"Infrarood",
+				"IR",
+				"Radioactieve straling",
+				"Radiogolven",
+				"Röntgenstraling",
+				"Ultraviolet",
+				"UV",
+				"Microgolven"
+			]
+		},
+		{
+			"id": "20",
+			"page": 40,
+			"title": "Spectraalplaat",
+			"subject": "natuurkunde",
+			"terms": [
+				"Fraunhoferlijnen",
+				"Frequentie van zichtbaar licht",
+				"Golflengte van spectraallijnen",
+				"Golflengte van zichtbaar licht",
+				"Optische spectrometrie",
+				"Spectrum van calcium",
+				"Spectrum van kalium",
+				"Spectrum van kwik",
+				"Spectrum van natrium",
+				"Lijnenspectra",
+				"Emissiespectra",
+				"Spectrum van helium",
+				"Spectrum van waterstof",
+				"Spectrum van de zon",
+				"Waterstofspectrum"
+			]
+		},
+		{
+			"id": "21",
+			"page": 42,
+			"title": "Atoomfysica",
+			"subject": "natuurkunde",
+			"terms": ["Optische spectrometrie"]
+		},
+		{
+			"id": "21A",
+			"page": 42,
+			"title": "Waterstof",
+			"parent": "21",
+			"terms": [
+				"Balmerreeks",
+				"Energieniveaus van het waterstofatoom",
+				"Lymanreeks",
+				"Paschenreeks",
+				"Spectrum van waterstof",
+				"Waterstofspectrum"
+			]
+		},
+		{
+			"id": "21B",
+			"page": 42,
+			"offset": 0.516,
+			"title": "Helium",
+			"parent": "21",
+			"terms": ["Energieniveaus van het heliumatoom", "Spectrum van helium"]
+		},
+		{
+			"id": "21C",
+			"page": 43,
+			"title": "Ionisatie-energieën",
+			"parent": "21",
+			"terms": ["Ionisatie-energie"]
+		},
+		{
+			"id": "21D",
+			"page": 43,
+			"offset": 0.717,
+			"title": "Plasma's",
+			"parent": "21",
+			"terms": ["Elektronenconcentratie", "Elektronendichtheid"]
+		},
+		{
+			"id": "22",
+			"page": 44,
+			"title": "Planck-krommen",
+			"subject": "natuurkunde",
+			"terms": [
+				"Infrarood",
+				"IR",
+				"Planckkrommen",
+				"Wet van Planck",
+				"Stralingsintensiteit volgens Planck",
+				"Ultraviolet",
+				"UV",
+				"Zwarte straler"
+			]
+		},
+		{
+			"id": "23",
+			"page": 45,
+			"title": "Quantummechanica",
+			"subject": "natuurkunde",
+			"terms": [
+				"σ- en π-binding",
+				"Elektronenconfiguratie",
+				"Golffunctie",
+				"Orbitalen",
+				"Kwantummechanica",
+				"Schillenmodel",
+				"Waarschijnlijkheidswolk"
+			]
+		},
+		{
+			"id": "24",
+			"page": 46,
+			"offset": 0.608,
+			"title": "Foto-elektrisch effect",
+			"subject": "natuurkunde",
+			"terms": [
+				"Golflengte bij het foto-elektrisch effect",
+				"Grensfrequentie",
+				"Grensgolflengte",
+				"Uittree-energie"
+			]
+		},
+		{
+			"id": "25",
+			"page": 47,
+			"title": "Isotopen",
+			"subject": "natuurkunde",
+			"terms": [
+				"Alfastraling",
+				"Atoomnummer",
+				"Bètastraling",
+				"Massagetal",
+				"Neutron",
+				"Nucliden",
+				"Proton",
+				"Radioactieve straling",
+				"Radioactief verval",
+				"Transuranen"
+			]
+		},
+		{
+			"id": "25A",
+			"page": 47,
+			"title": "Isotopentabel",
+			"parent": "25",
+			"terms": [
+				"Abundantie",
+				"Atoommassa",
+				"Energie bij radioactiviteit",
+				"Energie bij verval van deeltjes",
+				"Gammastraling",
+				"Halfwaardetijd",
+				"Halveringstijd",
+				"Massa van nucliden",
+				"Natuurlijk voorkomen van isotopen",
+				"Samenstelling van natuurlijk isotopenmengsel",
+				"Voorkomen van isotopen in de natuur"
+			]
+		},
+		{
+			"id": "25B",
+			"page": 54,
+			"title": "Isotopenkaart",
+			"parent": "25",
+			"terms": ["Isotopen", "Schillenmodel"]
+		},
+		{
+			"id": "26",
+			"page": 56,
+			"title": "Bouw en structuur van de materie",
+			"subject": "natuurkunde",
+			"terms": [
+				"Antideeltjes",
+				"Baryonen",
+				"Elektronen",
+				"Lading van elementaire deeltjes",
+				"Levensduur van elementaire deeltjes",
+				"Massa van elementaire deeltjes",
+				"Neutron",
+				"Proton",
+				"Quarks",
+				"Rustmassa",
+				"Subatomaire deeltjes"
+			]
+		},
+		{
+			"id": "26A",
+			"page": 56,
+			"title": "Elementaire deeltjes",
+			"parent": "26",
+			"terms": [
+				"Generatie van elementaire deeltjes",
+				"Leptonen",
+				"Standaardmodel van elementaire deeltjes",
+				"Quarks"
+			]
+		},
+		{
+			"id": "26B",
+			"page": 56,
+			"offset": 0.655,
+			"title": "Wisselwerkingsdeeltjes",
+			"parent": "26",
+			"terms": [
+				"Foton",
+				"Gluon",
+				"Graviton",
+				"Kernkrachten",
+				"Vectorbosonen",
+				"Zwaartekracht",
+				"W-boson",
+				"Z-boson",
+				"Higgsboson"
+			]
+		},
+		{
+			"id": "26C",
+			"page": 57,
+			"title": "Hadronen",
+			"parent": "26",
+			"terms": [
+				"Halfwaardetijd",
+				"Halveringstijd",
+				"Mesonen",
+				"Verval van elementaire deeltjes",
+				"Baryonen"
+			]
+		},
+		{ "id": "27", "page": 58, "title": "Biofysica", "subject": "natuurkunde" },
+		{
+			"id": "27A",
+			"page": 58,
+			"title": "Zicht",
+			"parent": "27",
+			"terms": [
+				"Gevoeligheid van het menselijk oog",
+				"Kegeltjes en staafjes",
+				"Kleur",
+				"Kleurgevoeligheid",
+				"Zicht van de mens",
+				"Netvlies",
+				"Oog",
+				"Zintuigen"
+			]
+		},
+		{
+			"id": "27A1",
+			"page": 58,
+			"offset": 0.085,
+			"title": "Accommodatiebereik als functie van de leeftijd",
+			"parent": "27A",
+			"terms": ["Accommoderen"]
+		},
+		{
+			"id": "27A2",
+			"page": 58,
+			"offset": 0.3,
+			"title": "Relatieve gevoeligheid van de drie soorten kegeltjes",
+			"parent": "27A"
+		},
+		{
+			"id": "27A3",
+			"page": 58,
+			"offset": 0.53,
+			"title": "Relatieve gevoeligheid kegeltjes t.o.v. staafjes",
+			"parent": "27A"
+		},
+		{
+			"id": "27A4",
+			"page": 58,
+			"offset": 0.732,
+			"title": "Verdeling van staafjes en kegeltjes in het netvlies",
+			"parent": "27A"
+		},
+		{
+			"id": "27A5",
+			"page": 59,
+			"offset": 0.085,
+			"title": "Kleurendriehoek",
+			"parent": "27A"
+		},
+		{
+			"id": "27B",
+			"page": 59,
+			"offset": 0.639,
+			"title": "Huid en ultraviolet, verblijftijd in de zon",
+			"parent": "27",
+			"terms": [
+				"Schaal van het KNMI",
+				"Huid van de mens",
+				"Sterkte van zonnestraling",
+				"UV-index van zonnestraling",
+				"UV-index voor zonnestraling"
+			]
+		},
+		{
+			"id": "27C",
+			"page": 60,
+			"title": "Gehoor",
+			"parent": "27",
+			"terms": [
+				"Foon",
+				"Gehoorgevoeligheid",
+				"Gehoorgrenzen",
+				"Oor",
+				"Gevoeligheid van het menselijk oor",
+				"Isofonendiagram van de mens",
+				"Gehoor van de mens",
+				"Pijngrens",
+				"Zintuigen"
+			]
+		},
+		{
+			"id": "27C1",
+			"page": 60,
+			"offset": 0.085,
+			"title": "Gehoorgevoeligheid",
+			"parent": "27C"
+		},
+		{
+			"id": "27C2",
+			"page": 60,
+			"offset": 0.585,
+			"title": "Gehoorgevoeligheid en leeftijd",
+			"parent": "27C",
+			"terms": ["Gehoorverlies"]
+		},
+		{
+			"id": "27D",
+			"page": 61,
+			"title": "Radioactiviteit",
+			"parent": "27",
+			"terms": [
+				"Alfastraling",
+				"Bètastraling",
+				"Dosislimieten voor radioactiviteit",
+				"Drempelwaarde voor radioactiviteit",
+				"Gammastraling",
+				"Gezondheidseffecten van radioactiviteit",
+				"Stralingsbescherming bij radioactiviteit",
+				"Radioactieve straling"
+			]
+		},
+		{
+			"id": "27D1",
+			"page": 61,
+			"offset": 0.085,
+			"title": "Gezondheidseffecten",
+			"parent": "27D",
+			"terms": ["Gezondheidseffecten van radioactiviteit", "LD50"]
+		},
+		{
+			"id": "27D2",
+			"page": 61,
+			"offset": 0.461,
+			"title": "Stralingsbeschermingsnormen",
+			"parent": "27D",
+			"terms": ["Normen voor stralingsbescherming bij radioactiviteit"]
+		},
+		{
+			"id": "27D3",
+			"page": 61,
+			"offset": 0.77,
+			"title": "Weegfactoren",
+			"parent": "27D",
+			"terms": ["Weegfactoren bij radioactiviteit"]
+		},
+		{
+			"id": "28",
+			"page": 62,
+			"title": "Fysica en milieu",
+			"subject": "natuurkunde"
+		},
+		{
+			"id": "28A",
+			"page": 62,
+			"title": "Luchtweerstandscoëfficiënten",
+			"parent": "28",
+			"terms": ["Cw-waarde", "Luchtweerstandscoëfficiënt"]
+		},
+		{
+			"id": "28B",
+			"page": 62,
+			"offset": 0.33,
+			"title": "Stookwaarden",
+			"parent": "28",
+			"terms": ["Aardgas", "Brandbare stoffen", "Verbrandingswarmte van brandstoffen"]
+		},
+		{
+			"id": "28C",
+			"page": 62,
+			"offset": 0.701,
+			"title": "Lichtabsorptie in water",
+			"parent": "28",
+			"terms": ["Absorptie van licht in zeewater", "Absorptie van licht in water"]
+		},
+		{
+			"id": "28D",
+			"page": 63,
+			"title": "Gebruikelijke U-waarden van bouwelementen (constructies)",
+			"parent": "28",
+			"terms": [
+				"Warmte-isolatiematerialen",
+				"U-waarde van bouwelementen",
+				"Warmtedoorgangscoëfficiënt",
+				"Warmte-isolatie"
+			]
+		},
+		{
+			"id": "28E",
+			"page": 63,
+			"offset": 0.47,
+			"title": "Warmtegeleidingscoëfficiënten van bouw- en isolatiematerialen",
+			"parent": "28",
+			"terms": [
+				"Bouwmaterialen",
+				"Warmte-isolatiematerialen",
+				"Warmtegeleiding",
+				"Warmtegeleidingscoëfficiënt van bouw- en isolatiematerialen",
+				"Warmte-isolatie"
+			]
+		},
+		{
+			"id": "28F",
+			"page": 63,
+			"offset": 0.671,
+			"title": "Halveringsdikten",
+			"parent": "28",
+			"terms": ["Gammastraling", "Halveringsdikte", "Radioactieve straling", "Röntgenstraling"]
+		},
+		{
+			"id": "29",
+			"page": 64,
+			"title": "Medische beeldvorming",
+			"subject": "natuurkunde",
+			"terms": ["Gammastraling", "Röntgenstraling"]
+		},
+		{
+			"id": "30",
+			"page": 65,
+			"title": "De aarde",
+			"subject": "natuurkunde",
+			"terms": ["Gegevens over de aarde"]
+		},
+		{
+			"id": "30A",
+			"page": 65,
+			"title": "Schaal van aardbevingen",
+			"parent": "30",
+			"terms": ["Sterkte van aardbevingen", "Schaal van Richter"]
+		},
+		{
+			"id": "30B",
+			"page": 65,
+			"offset": 0.547,
+			"title": "Gravitatieversnelling",
+			"parent": "30",
+			"terms": ["Valversnelling", "Zwaartekracht"]
+		},
+		{
+			"id": "30C",
+			"page": 66,
+			"title": "Schaal van windsnelheden",
+			"parent": "30",
+			"terms": [
+				"Schaal van Beaufort",
+				"Windkracht",
+				"Schaal van het KNMI",
+				"Schaal van Petersen",
+				"Windsnelheid",
+				"Windsterkte",
+				"Zeeoppervlak"
+			]
+		},
+		{
+			"id": "30D",
+			"page": 67,
+			"title": "Symbolen weerkunde",
+			"parent": "30",
+			"terms": [
+				"Bedekkingsgraad van de lucht",
+				"Fronten",
+				"Weerfronten",
+				"Isobaren",
+				"Symbolen in de weerkunde",
+				"Weerkaartsymbolen"
+			]
+		},
+		{
+			"id": "30E",
+			"page": 67,
+			"offset": 0.733,
+			"title": "Absorptie van elektromagnetische straling in de atmosfeer",
+			"parent": "30",
+			"terms": [
+				"Atmosfeer van de aarde",
+				"Stralingsabsorptie in de atmosfeer",
+				"Doorlatingsgebied van de atmosfeer",
+				"Golflengte van elektromagnetische straling",
+				"Infrarood",
+				"Radiovenster",
+				"Ultraviolet",
+				"UV"
+			]
+		},
+		{
+			"id": "30F",
+			"page": 68,
+			"title": "De atmosfeer van de aarde",
+			"parent": "30",
+			"terms": [
+				"Dichtheid van de atmosfeer",
+				"Doorlatingsgebied van de atmosfeer",
+				"Atmosferische druk",
+				"Luchtdruk",
+				"Elektronenconcentratie",
+				"Elektronendichtheid",
+				"Exosfeer",
+				"Ionosfeer",
+				"Ozonlaag",
+				"Röntgenstraling",
+				"Stratosfeer",
+				"Temperatuur van de atmosfeer",
+				"Troposfeer",
+				"Ultraviolet",
+				"UV",
+				"Mesosfeer",
+				"Thermosfeer",
+				"Magnetosfeer"
+			]
+		},
+		{
+			"id": "31",
+			"page": 69,
+			"title": "Zonnestelsel",
+			"subject": "natuurkunde",
+			"terms": [
+				"Gegevens over de aarde",
+				"Afstand van manen tot planeet",
+				"Afstand van planeten tot de zon",
+				"Atmosfeer van planeten",
+				"Dichtheid van planeten",
+				"Dwergplaneten",
+				"Helling ten opzichte van de ecliptica",
+				"Gravitatieversnelling",
+				"Valversnelling",
+				"Helling van de planeetbaan",
+				"Massa van planeten",
+				"Omlooptijd van planeten",
+				"Ontdekking van de planeten",
+				"Ontsnappingssnelheid",
+				"Oppervlaktetemperatuur van planeten",
+				"Gegevens over planeten",
+				"Rotatieperiode van planeten",
+				"Satellieten",
+				"Straal van planeten",
+				"Temperatuur van planeten"
+			]
+		},
+		{
+			"id": "32",
+			"page": 70,
+			"title": "Gegevens van sterren",
+			"subject": "natuurkunde",
+			"terms": ["Massa van sterren"]
+		},
+		{
+			"id": "32A",
+			"page": 70,
+			"title": "Sterrenkaart",
+			"parent": "32",
+			"terms": ["Helderheid van sterren", "Melkweg", "Gegevens van sterren", "Sterrenbeeld"]
+		},
+		{
+			"id": "32B",
+			"page": 71,
+			"title": "Sterren",
+			"parent": "32",
+			"terms": [
+				"Afstand van sterren",
+				"Effectieve temperatuur van sterren",
+				"Helderheid van sterren",
+				"Radiële snelheid van sterren",
+				"Rode reuzen",
+				"Schijnbare visuele helderheid",
+				"Spectraaltype van sterren",
+				"Spectrum van sterren",
+				"Gegevens van sterren",
+				"Sterrenbeeld",
+				"Straal van sterren",
+				"Visuele lichtsterkte van sterren",
+				"Witte dwergen"
+			]
+		},
+		{
+			"id": "32C",
+			"page": 72,
+			"title": "De zon",
+			"parent": "32",
+			"terms": [
+				"Dichtheid van de zon",
+				"Gravitatieversnelling",
+				"Valversnelling",
+				"Ontsnappingssnelheid",
+				"Rotatieperiode van de zon",
+				"Zonneconstante"
+			]
+		},
+		{
+			"id": "32D",
+			"page": 72,
+			"offset": 0.269,
+			"title": "De Melkweg",
+			"parent": "32"
+		},
+		{
+			"id": "32E",
+			"page": 72,
+			"offset": 0.485,
+			"title": "De lokale groep",
+			"parent": "32",
+			"terms": ["Lokale groep van sterrenstelsels"]
+		},
+		{
+			"id": "32F",
+			"page": 73,
+			"title": "Andere clusters van sterrenstelsels",
+			"parent": "32",
+			"terms": ["Voorkomen van elementen in het heelal", "Hubbleconstante"]
+		},
+		{
+			"id": "32G",
+			"page": 73,
+			"offset": 0.607,
+			"title": "Exoplaneten",
+			"parent": "32",
+			"terms": ["Afstand van exoplaneten"]
+		},
+		{
+			"id": "32H",
+			"page": 74,
+			"title": "De oerknal en evolutie van het heelal",
+			"parent": "32",
+			"terms": ["Big bang", "Quarks", "Superstrings"]
+		},
+		{
+			"id": "33",
+			"page": 75,
+			"title": "Hertzsprung-Russell-diagram",
+			"subject": "natuurkunde",
+			"terms": [
+				"Effectieve temperatuur van sterren",
+				"Helderheid van sterren",
+				"Hoofdreekssterren",
+				"HR-diagram",
+				"Lichtsterkte van sterren",
+				"Rode reuzen",
+				"Spectraaltype van sterren",
+				"Spectrum van sterren",
+				"Gegevens van sterren",
+				"Witte dwergen",
+				"Superreuzen",
+				"Subreuzen"
+			]
+		},
+		{
+			"id": "34",
+			"page": 76,
+			"title": "Samenstelling",
+			"subject": "natuurkunde",
+			"terms": [
+				"Atmosfeer van de aarde",
+				"Samenstelling van de aardkorst",
+				"Abundantie",
+				"Elementen in de aardkorst",
+				"Elementen in de atmosfeer",
+				"Elementen in de zon",
+				"Elementen in de mens",
+				"Natuurlijk voorkomen van elementen",
+				"Exosfeer",
+				"Voorkomen van elementen in het heelal",
+				"Ionosfeer",
+				"Elementsamenstelling van de mens",
+				"Samenstelling van de atmosfeer",
+				"Samenstelling van het heelal",
+				"Samenstelling van de lithosfeer",
+				"Samenstelling van het menselijk lichaam",
+				"Samenstelling van de zon",
+				"Stratosfeer",
+				"Troposfeer",
+				"Voorkomen van elementen in de natuur"
+			]
+		},
+		{
+			"id": "35",
+			"page": 77,
+			"title": "Natuurkundeformules",
+			"subject": "natuurkunde",
+			"terms": ["Symbolen voor eenheden"]
+		},
+		{ "id": "35A", "page": 77, "title": "Mechanica", "parent": "35" },
+		{
+			"id": "35B",
+			"page": 79,
+			"offset": 0.393,
+			"title": "Trillingen, golven en optica",
+			"parent": "35"
+		},
+		{
+			"id": "35C",
+			"page": 81,
+			"title": "Vloeistoffen, gassen en warmteleer",
+			"parent": "35",
+			"terms": ["Formule voor dichtheid", "Rendement", "Thermodynamica"]
+		},
+		{
+			"id": "35D",
+			"page": 82,
+			"offset": 0.395,
+			"title": "Elektriciteit en magnetisme",
+			"parent": "35"
+		},
+		{
+			"id": "35E",
+			"page": 84,
+			"offset": 0.515,
+			"title": "Overige onderwerpen",
+			"parent": "35"
+		},
+		{
+			"id": "36",
+			"page": 87,
+			"title": "Wiskundeformules",
+			"subject": "wiskunde"
+		},
+		{
+			"id": "36A",
+			"page": 87,
+			"title": "Verbanden",
+			"parent": "36",
+			"terms": ["Grafische verbanden", "Wiskundige verbanden"]
+		},
+		{
+			"id": "36B",
+			"page": 87,
+			"offset": 0.27,
+			"title": "Lengte, oppervlakte en volume",
+			"parent": "36",
+			"terms": ["Cirkel", "Inhoud", "Omtrek", "Pi"]
+		},
+		{
+			"id": "36C",
+			"page": 87,
+			"offset": 0.656,
+			"title": "Vierkantsvergelijking",
+			"parent": "36",
+			"terms": ["Abc-formule", "Kwadratische vergelijking", "Wortelformule"]
+		},
+		{
+			"id": "36D",
+			"page": 87,
+			"offset": 0.763,
+			"title": "Machten en logaritmen",
+			"parent": "36",
+			"terms": ["Exponent", "Logaritme", "Macht", "Wortel"]
+		},
+		{
+			"id": "36E",
+			"page": 88,
+			"title": "Cirkel, ellips, hyperbool, parabool",
+			"parent": "36",
+			"terms": ["Raaklijn"]
+		},
+		{
+			"id": "36F",
+			"page": 88,
+			"offset": 0.285,
+			"title": "Differentiëren en integreren",
+			"parent": "36",
+			"terms": ["Afgeleide van een functie", "Primitieve functie"]
+		},
+		{
+			"id": "36G",
+			"page": 89,
+			"title": "Goniometrie",
+			"parent": "36",
+			"terms": ["Sinus", "Cosinus", "Tangens"]
+		},
+		{
+			"id": "36H",
+			"page": 89,
+			"offset": 0.348,
+			"title": "Rijen en reeksen",
+			"parent": "36",
+			"terms": ["Formule voor de faculteit", "Reeks", "Rij", "Somformule"]
+		},
+		{
+			"id": "36I",
+			"page": 89,
+			"offset": 0.684,
+			"title": "Wiskundige notaties",
+			"parent": "36",
+			"terms": [
+				"Binomiaalcoëfficiënt",
+				"Formule voor de faculteit",
+				"Groeifuncties",
+				"J-kromme",
+				"S-kromme"
+			]
+		},
+		{
+			"id": "37",
+			"page": 90,
+			"title": "Scheikundeformules",
+			"subject": "scheikunde",
+			"terms": ["Evenwichtsconstante"]
+		},
+		{
+			"id": "37A",
+			"page": 90,
+			"title": "Reactiesnelheid",
+			"parent": "37",
+			"terms": [
+				"Activeringsenergie",
+				"Enzymatische reactie",
+				"Michaelis-Menten-kinetiek",
+				"Orde van de reactie",
+				"Reactieorde",
+				"Reactieconstante",
+				"Chemische reactiesnelheid",
+				"Substraatconcentratie"
+			]
+		},
+		{
+			"id": "37B",
+			"page": 90,
+			"offset": 0.702,
+			"title": "Chemisch evenwicht",
+			"parent": "37",
+			"terms": ["Concentratiebreuk", "Evenwichtsvoorwaarde"]
+		},
+		{
+			"id": "37C",
+			"page": 91,
+			"title": "Thermodynamica",
+			"parent": "37",
+			"terms": ["Gibbsenergie"]
+		},
+		{
+			"id": "37D",
+			"page": 91,
+			"offset": 0.222,
+			"title": "Elektrochemie",
+			"parent": "37",
+			"terms": ["Vergelijking van Nernst"]
+		},
+		{
+			"id": "37E",
+			"page": 91,
+			"offset": 0.422,
+			"title": "Spectrometrie",
+			"parent": "37",
+			"terms": [
+				"Extinctie",
+				"Absorbantie",
+				"Wet van Lambert-Beer",
+				"Formules voor spectrometrie",
+				"Transmissie"
+			]
+		},
+		{
+			"id": "37F",
+			"page": 91,
+			"offset": 0.639,
+			"title": "Chromatografie",
+			"parent": "37",
+			"terms": ["Rf-waarde"]
+		},
+		{
+			"id": "37G",
+			"page": 92,
+			"title": "Een aantal basisrelaties",
+			"parent": "37",
+			"terms": ["Concentratie", "Formule voor dichtheid", "Gehalteaanduidingen", "Molair volume"]
+		},
+		{
+			"id": "37H",
+			"page": 92,
+			"offset": 0.3,
+			"title": "Groene chemie",
+			"parent": "37",
+			"terms": ["Atoomeconomie", "E-factor", "Rendement"]
+		},
+		{
+			"id": "37I",
+			"page": 92,
+			"offset": 0.501,
+			"title": "Zuurtegraad",
+			"parent": "37",
+			"terms": ["pH", "Zuurgraad"]
+		},
+		{
+			"id": "38",
+			"page": 93,
+			"title": "Scheikundige symbolen",
+			"subject": "scheikunde"
+		},
+		{
+			"id": "38A",
+			"page": 93,
+			"title": "Symbolen en eenheden",
+			"parent": "38",
+			"terms": [
+				"Baseconstante",
+				"Concentratie",
+				"Constante van Avogadro",
+				"Getal van Avogadro",
+				"Evenwichtsconstante",
+				"Extinctie",
+				"Absorbantie",
+				"Gasconstante",
+				"Hoeveelheid stof",
+				"Mol",
+				"Zuurconstante",
+				"Ionisatiegraad",
+				"Molaire massa",
+				"Molair volume",
+				"Molariteit",
+				"Oplosbaarheidsproduct",
+				"pH",
+				"Zuurgraad",
+				"Relatieve dichtheid",
+				"Scheikundige symbolen",
+				"Standaarddruk",
+				"Symbolen voor eenheden",
+				"Vormingswarmte",
+				"Vormingsenthalpie",
+				"Waterconstante",
+				"Kw",
+				"Waterstofexponent",
+				"Zuur- en baseconstanten",
+				"Zuurtegraad"
+			]
+		},
+		{
+			"id": "38B",
+			"page": 95,
+			"title": "Industriële chemie",
+			"parent": "38",
+			"terms": ["Biomassa", "Symbolen in de reactorchemie"]
+		},
+		{
+			"id": "38B1",
+			"page": 95,
+			"offset": 0.085,
+			"title": "Grafische symbolen",
+			"parent": "38B",
+			"terms": ["Grafische symbolen in de industriële chemie", "Schema van de industriële chemie"]
+		},
+		{
+			"id": "38B2",
+			"page": 96,
+			"offset": 0.085,
+			"title": "Stroomschema rioolwaterzuivering",
+			"parent": "38B",
+			"terms": ["Waterzuivering"]
+		},
+		{
+			"id": "38B3",
+			"page": 97,
+			"offset": 0.085,
+			"title": "Stroomschema kolenvergasser",
+			"parent": "38B",
+			"terms": ["STEG-eenheid"]
+		},
+		{
+			"id": "39",
+			"page": 98,
+			"title": "Spectrometrie",
+			"subject": "scheikunde"
+		},
+		{
+			"id": "39A",
+			"page": 98,
+			"title": "UV-VIS-spectrometrie",
+			"parent": "39",
+			"terms": ["Absorptietop", "Extinctie", "Absorbantie", "Molaire extinctiecoëfficiënt"]
+		},
+		{
+			"id": "39A1",
+			"page": 98,
+			"offset": 0.085,
+			"title": "Absorptietoppen en extinctiecoëfficiënten",
+			"parent": "39A"
+		},
+		{
+			"id": "39A2",
+			"page": 98,
+			"offset": 0.492,
+			"title": "Absorptiespectra",
+			"parent": "39A"
+		},
+		{
+			"id": "39A3",
+			"page": 98,
+			"offset": 0.754,
+			"title": "Soorten verschuivingen",
+			"parent": "39A"
+		},
+		{
+			"id": "39B",
+			"page": 99,
+			"title": "NMR-spectrometrie",
+			"parent": "39",
+			"terms": ["δ-waarden bij NMR", "Chemische verschuiving bij NMR"]
+		},
+		{
+			"id": "39B1",
+			"page": 99,
+			"offset": 0.085,
+			"title": "¹H-NMR",
+			"parent": "39B"
+		},
+		{
+			"id": "39B2",
+			"page": 99,
+			"offset": 0.647,
+			"title": "¹³C-NMR",
+			"parent": "39B"
+		},
+		{
+			"id": "39C",
+			"page": 100,
+			"title": "IR-spectrometrie",
+			"parent": "39",
+			"terms": [
+				"IR-absorptiegebied",
+				"Chemische binding",
+				"Golflengte van absorptietoppen",
+				"Groepsfrequentie in infrarood",
+				"Infraroodspectrometrie"
+			]
+		},
+		{
+			"id": "39C1",
+			"page": 100,
+			"offset": 0.085,
+			"title": "Groepsfrequenties (overzicht)",
+			"parent": "39C"
+		},
+		{
+			"id": "39C2",
+			"page": 100,
+			"offset": 0.508,
+			"title": "Groepsfrequenties",
+			"parent": "39C"
+		},
+		{
+			"id": "39D",
+			"page": 102,
+			"title": "Massaspectrometrie",
+			"parent": "39",
+			"terms": ["Molecuulion"]
+		},
+		{
+			"id": "40",
+			"page": 103,
+			"title": "Elementen",
+			"subject": "scheikunde",
+			"terms": ["Transuranen"]
+		},
+		{
+			"id": "40A",
+			"page": 103,
+			"title": "Gegevens",
+			"parent": "40",
+			"terms": [
+				"Relatieve atoommassa",
+				"Atoomnummer",
+				"Atoomstraal",
+				"Dichtheid van elementen",
+				"Eigenschappen van elementen",
+				"Elektronegativiteit",
+				"Gegevens van elementen",
+				"Naamgeving van elementen",
+				"Symbool van elementen",
+				"Molecuulformules",
+				"Ionlading",
+				"Ionstraal",
+				"Kookpunt van elementen",
+				"Massagetal",
+				"Smeltpunt van elementen",
+				"Vanderwaalsstraal",
+				"Symbolen van elementen",
+				"Systematische namen van chemische stoffen",
+				"Tripelpunt"
+			]
+		},
+		{
+			"id": "40B",
+			"page": 107,
+			"title": "Ontdekking, herkomst naam en natuurlijk voorkomen",
+			"parent": "40",
+			"terms": [
+				"Samenstelling van de aardkorst",
+				"Abundantie",
+				"Atoommassa",
+				"Herkomst van elementen",
+				"Naamgeving van elementen",
+				"Natuurlijk voorkomen van elementen",
+				"Ontdekking van elementen",
+				"Ertsen",
+				"Ontdekking van de elementen",
+				"Samenstelling van de lithosfeer",
+				"Voorkomen van elementen in de natuur"
+			]
+		},
+		{
+			"id": "41",
+			"page": 111,
+			"title": "Molaire iongeleidbaarheden",
+			"subject": "scheikunde",
+			"terms": ["Molaire ionengeleidbaarheid", "Molaire iongeleidbaarheid", "Ionlading"]
+		},
+		{
+			"id": "42",
+			"page": 112,
+			"title": "Smelt- en kookpunten",
+			"subject": "scheikunde",
+			"terms": ["Kookpunt van verbindingen", "Smeltpunt van verbindingen", "Sublimatiepunt"]
+		},
+		{
+			"id": "42A",
+			"page": 112,
+			"title": "Anorganische verbindingen",
+			"parent": "42",
+			"terms": ["Kookpunt van anorganische verbindingen", "Smeltpunt van anorganische verbindingen"]
+		},
+		{
+			"id": "42B",
+			"page": 114,
+			"title": "Organische verbindingen",
+			"parent": "42",
+			"terms": ["Kookpunt van organische verbindingen", "Smeltpunt van organische verbindingen"]
+		},
+		{
+			"id": "43",
+			"page": 116,
+			"title": "Dichtheden en molariteiten",
+			"subject": "scheikunde",
+			"terms": ["Dichtheid van oplossingen", "Massaprocent", "Molariteit"]
+		},
+		{
+			"id": "43A",
+			"page": 116,
+			"title": "Veel gebruikte oplossingen",
+			"parent": "43"
+		},
+		{
+			"id": "43B",
+			"page": 116,
+			"offset": 0.561,
+			"title": "Handelsoplossingen",
+			"parent": "43"
+		},
+		{
+			"id": "44",
+			"page": 117,
+			"title": "Oplosbaarheid van gassen",
+			"subject": "scheikunde",
+			"terms": ["Wet van Henry", "Oplosbaarheid van gassen in water"]
+		},
+		{
+			"id": "44A",
+			"page": 117,
+			"title": "Gassen in water",
+			"parent": "44",
+			"terms": ["Oplosbaarheid van gassen in water"]
+		},
+		{
+			"id": "44B",
+			"page": 117,
+			"offset": 0.485,
+			"title": "Zuurstof in chloridehoudend water",
+			"parent": "44"
+		},
+		{
+			"id": "45",
+			"page": 118,
+			"title": "Oplosbaarheid van vaste stoffen en vloeistoffen",
+			"subject": "scheikunde",
+			"terms": ["Oplosbaarheid van vaste stoffen in water"]
+		},
+		{
+			"id": "45A",
+			"page": 118,
+			"title": "Zouten in water: schematisch overzicht",
+			"parent": "45",
+			"terms": ["Oplosbaarheid van zouten in water", "Oplosbaarheidstabel"]
+		},
+		{
+			"id": "45B",
+			"page": 118,
+			"offset": 0.623,
+			"title": "Zouten in water: kwantitatieve gegevens",
+			"parent": "45",
+			"terms": ["Oplosbaarheid van zouten in water"]
+		},
+		{
+			"id": "45C",
+			"page": 119,
+			"offset": 0.407,
+			"title": "In verschillende oplosmiddelen",
+			"parent": "45",
+			"terms": [
+				"Oplosbaarheid in verschillende oplosmiddelen",
+				"Oplosbaarheid van vloeistoffen in water"
+			]
+		},
+		{
+			"id": "46",
+			"page": 120,
+			"title": "Oplosbaarheidsproducten",
+			"subject": "scheikunde",
+			"terms": ["Oplosbaarheid", "Oplosbaarheidsproduct", "Ks"]
+		},
+		{
+			"id": "47",
+			"page": 121,
+			"title": "Dissociatieconstanten van complexe ionen",
+			"subject": "scheikunde",
+			"terms": ["Dissociatieconstante van complexe ionen", "EDTA-complexen", "Evenwichtsreactie"]
+		},
+		{
+			"id": "48",
+			"page": 122,
+			"title": "Standaardelektrodepotentialen",
+			"subject": "scheikunde",
+			"terms": [
+				"Standaardelektrodepotentiaal",
+				"Redoxpotentiaal",
+				"Evenwichtsreactie",
+				"Halfreacties",
+				"Redoxreacties",
+				"Normaalpotentiaal",
+				"Oxidatoren",
+				"Reductoren"
+			]
+		},
+		{
+			"id": "49",
+			"page": 124,
+			"title": "Zuur- en baseconstanten",
+			"subject": "scheikunde",
+			"terms": [
+				"Baseconstante",
+				"Kb",
+				"Basen",
+				"Evenwichtsconstante",
+				"Zuurconstante",
+				"Kz",
+				"pKz",
+				"pKb"
+			]
+		},
+		{
+			"id": "50",
+			"page": 126,
+			"title": "Ionisatieconstanten van zuivere vloeistoffen",
+			"subject": "scheikunde",
+			"terms": ["Autoprotolyseconstante", "Evenwichtsconstante", "Ionisatieconstante", "Kw"]
+		},
+		{
+			"id": "50A",
+			"page": 126,
+			"title": "Water bij verschillende temperaturen",
+			"parent": "50"
+		},
+		{
+			"id": "50B",
+			"page": 126,
+			"offset": 0.375,
+			"title": "Andere vloeistoffen",
+			"parent": "50"
+		},
+		{
+			"id": "51",
+			"page": 127,
+			"title": "Evenwichtsconstanten van gasreacties",
+			"subject": "scheikunde",
+			"terms": ["Evenwichtsconstante van gasreacties"]
+		},
+		{
+			"id": "52",
+			"page": 128,
+			"title": "Indicatoren",
+			"subject": "scheikunde",
+			"terms": ["Zuur-base-indicatoren", "Kleuren van indicatoren", "Omslagtraject van indicatoren"]
+		},
+		{
+			"id": "52A",
+			"page": 128,
+			"title": "Zuur-base-indicatoren",
+			"parent": "52",
+			"terms": ["pH", "Zuurgraad"]
+		},
+		{
+			"id": "52B",
+			"page": 128,
+			"offset": 0.592,
+			"title": "Redoxindicatoren",
+			"parent": "52",
+			"terms": ["Overgangspotentiaal"]
+		},
+		{
+			"id": "53",
+			"page": 129,
+			"title": "Gegevens van bindingen",
+			"subject": "scheikunde",
+			"terms": ["Chemische binding"]
+		},
+		{
+			"id": "53A",
+			"page": 129,
+			"title": "Bindingslengten",
+			"parent": "53",
+			"terms": ["Atoomafstand"]
+		},
+		{
+			"id": "53B",
+			"page": 129,
+			"offset": 0.454,
+			"title": "Bindingshoeken",
+			"parent": "53",
+			"terms": ["Valentiehoek"]
+		},
+		{
+			"id": "54",
+			"page": 130,
+			"title": "Reactiemechanismen",
+			"subject": "scheikunde"
+		},
+		{
+			"id": "54A",
+			"page": 130,
+			"title": "Nucleofiele substitutie volgens SN2",
+			"parent": "54"
+		},
+		{
+			"id": "54B",
+			"page": 130,
+			"offset": 0.238,
+			"title": "Nucleofiele substitutie volgens SN1",
+			"parent": "54"
+		},
+		{
+			"id": "54C",
+			"page": 130,
+			"offset": 0.577,
+			"title": "Elektrofiele aromatische substitutie SEAr",
+			"parent": "54"
+		},
+		{
+			"id": "54D",
+			"page": 130,
+			"offset": 0.778,
+			"title": "Eliminatiereactie volgens E2",
+			"parent": "54"
+		},
+		{
+			"id": "54E",
+			"page": 131,
+			"title": "Eliminatiereactie volgens E1",
+			"parent": "54"
+		},
+		{
+			"id": "54F",
+			"page": 131,
+			"offset": 0.408,
+			"title": "Elektrofiele additie",
+			"parent": "54"
+		},
+		{
+			"id": "55",
+			"page": 132,
+			"title": "Dipoolmomenten",
+			"subject": "scheikunde",
+			"terms": ["Dipoolmoment"]
+		},
+		{
+			"id": "55A",
+			"page": 132,
+			"title": "Anorganische stoffen",
+			"parent": "55",
+			"terms": ["Dipoolmoment van anorganische verbindingen"]
+		},
+		{
+			"id": "55B",
+			"page": 132,
+			"offset": 0.3,
+			"title": "Organische stoffen",
+			"parent": "55",
+			"terms": ["Dipoolmoment van organische verbindingen"]
+		},
+		{
+			"id": "56",
+			"page": 133,
+			"title": "Verbrandingswarmten",
+			"subject": "scheikunde",
+			"terms": ["Verbrandingswarmte", "Verbrandingsenthalpie"]
+		},
+		{
+			"id": "57",
+			"page": 134,
+			"title": "Vormingswarmten",
+			"subject": "scheikunde",
+			"terms": ["Vormingswarmte", "Vormingsenthalpie"]
+		},
+		{
+			"id": "57A",
+			"page": 134,
+			"title": "Anorganische stoffen",
+			"parent": "57",
+			"terms": ["Vormingswarmte van anorganische verbindingen"]
+		},
+		{
+			"id": "57B",
+			"page": 135,
+			"title": "Organische stoffen",
+			"parent": "57",
+			"terms": ["Vormingswarmte van organische verbindingen"]
+		},
+		{
+			"id": "58",
+			"page": 135,
+			"offset": 0.507,
+			"title": "Bindingsenergieën",
+			"subject": "scheikunde",
+			"terms": ["Chemische binding", "Bindingsenergie"]
+		},
+		{
+			"id": "59",
+			"page": 136,
+			"title": "Sublimatie- en verdampingswarmten",
+			"subject": "scheikunde",
+			"terms": [
+				"Sublimatiewarmte",
+				"Verdampingswarmte",
+				"Verdampingsenthalpie",
+				"Sublimatie-enthalpie"
+			]
+		},
+		{ "id": "59A", "page": 136, "title": "Vaste stoffen", "parent": "59" },
+		{
+			"id": "59B",
+			"page": 136,
+			"offset": 0.375,
+			"title": "Vloeistoffen",
+			"parent": "59",
+			"terms": ["Verdampingswarmte van vloeistoffen"]
+		},
+		{
+			"id": "60",
+			"page": 136,
+			"offset": 0.631,
+			"title": "Roosterenergieën",
+			"subject": "scheikunde",
+			"terms": ["Roosterenergie"]
+		},
+		{
+			"id": "61",
+			"page": 137,
+			"title": "Hydratatie-energieën",
+			"subject": "scheikunde",
+			"terms": ["Hydratatie-energie"]
+		},
+		{
+			"id": "62",
+			"page": 137,
+			"offset": 0.322,
+			"title": "Ionisatie-energieën en elektronenaffiniteiten",
+			"subject": "scheikunde"
+		},
+		{
+			"id": "62A",
+			"page": 137,
+			"offset": 0.322,
+			"title": "Ionisatie-energieën",
+			"parent": "62",
+			"terms": ["Ionisatie-energie"]
+		},
+		{
+			"id": "62B",
+			"page": 137,
+			"offset": 0.64,
+			"title": "Elektronenaffiniteiten",
+			"parent": "62",
+			"terms": ["Elektronenaffiniteit"]
+		},
+		{
+			"id": "63",
+			"page": 138,
+			"title": "Absolute entropieën",
+			"subject": "scheikunde",
+			"terms": ["Absolute entropie"]
+		},
+		{
+			"id": "63A",
+			"page": 138,
+			"title": "Elementen",
+			"parent": "63",
+			"terms": ["Absolute entropie van elementen"]
+		},
+		{
+			"id": "63B",
+			"page": 138,
+			"offset": 0.346,
+			"title": "Anorganische stoffen",
+			"parent": "63",
+			"terms": ["Absolute entropie van anorganische verbindingen"]
+		},
+		{
+			"id": "63C",
+			"page": 138,
+			"offset": 0.701,
+			"title": "Organische stoffen",
+			"parent": "63",
+			"terms": ["Absolute entropie van organische verbindingen"]
+		},
+		{
+			"id": "64",
+			"page": 139,
+			"title": "Chemie en milieu",
+			"subject": "scheikunde"
+		},
+		{
+			"id": "64A",
+			"page": 139,
+			"title": "Gemiddelde samenstelling van onvervuild zeewater",
+			"parent": "64",
+			"terms": ["Droge massa", "Samenstelling van zeewater"]
+		},
+		{
+			"id": "64B",
+			"page": 139,
+			"offset": 0.33,
+			"title": "Verbranding in lucht",
+			"parent": "64",
+			"terms": ["Onvolledige verbranding"]
+		},
+		{
+			"id": "65",
+			"page": 139,
+			"offset": 0.739,
+			"title": "Eigenschappen van chemicaliën",
+			"subject": "scheikunde",
+			"terms": ["Kleuren van chemische stoffen"]
+		},
+		{
+			"id": "65A",
+			"page": 139,
+			"offset": 0.739,
+			"title": "Vlamkleuringen",
+			"parent": "65",
+			"terms": ["Vlamkleur"]
+		},
+		{
+			"id": "65B",
+			"page": 140,
+			"title": "Kleuren van chemicaliën",
+			"parent": "65",
+			"terms": ["Eigenschappen van chemicaliën"]
+		},
+		{
+			"id": "66",
+			"page": 142,
+			"title": "Naamgeving chemische stoffen",
+			"subject": "scheikunde",
+			"terms": [
+				"Naamgeving van chemische stoffen",
+				"Chemische nomenclatuur",
+				"Rationele naam in de chemie"
+			]
+		},
+		{
+			"id": "66A",
+			"page": 142,
+			"title": "Triviale namen",
+			"parent": "66",
+			"terms": ["Freonen", "Triviale naam"]
+		},
+		{
+			"id": "66B",
+			"page": 145,
+			"title": "Enkele formules en hun namen",
+			"parent": "66",
+			"terms": ["Ionformules", "Molecuulformules"]
+		},
+		{
+			"id": "66C",
+			"page": 146,
+			"title": "Numerieke voorvoegsels",
+			"parent": "66"
+		},
+		{
+			"id": "66D",
+			"page": 146,
+			"offset": 0.484,
+			"title": "Systematische naamgeving van organische verbindingen",
+			"parent": "66",
+			"terms": [
+				"Achtervoegsel van karakteristieke groep",
+				"Regels voor systematische namen",
+				"Stamnaam",
+				"Systematische namen van chemische stoffen",
+				"Voorvoegsels van karakteristieke groepen"
+			]
+		},
+		{
+			"id": "66E",
+			"page": 150,
+			"title": "Macromoleculaire materialen en ISO-code",
+			"parent": "66",
+			"terms": [
+				"Codering van materialen",
+				"ISO-lettercodering van chemische stoffen",
+				"Lettercodering van macromoleculaire materialen",
+				"Kunststoffen",
+				"Polymeren",
+				"Materialen en codering van chemische stoffen",
+				"Thermoharders",
+				"Thermoplasten"
+			]
+		},
+		{
+			"id": "66F",
+			"page": 151,
+			"title": "Nomenclatuur bij copolymeren",
+			"parent": "66"
+		},
+		{
+			"id": "66G",
+			"page": 152,
+			"title": "IUPAC-naamgeving van anorganische entiteiten",
+			"parent": "66",
+			"terms": ["IUPAC-naamgeving van anorganische verbindingen"]
+		},
+		{
+			"id": "67",
+			"page": 155,
+			"title": "Structuurformules en structuren",
+			"subject": "scheikunde",
+			"terms": ["Biochemie", "Structuur van biochemische stoffen"]
+		},
+		{
+			"id": "67A",
+			"page": 155,
+			"title": "Macromoleculaire materialen",
+			"parent": "67",
+			"terms": ["Kunststoffen", "Polymeren"]
+		},
+		{
+			"id": "67A1",
+			"page": 155,
+			"offset": 0.085,
+			"title": "Tijdbalk",
+			"parent": "67A",
+			"terms": ["Tijdbalk van macromoleculaire materialen"]
+		},
+		{
+			"id": "67A2",
+			"page": 156,
+			"offset": 0.085,
+			"title": "Indeling",
+			"parent": "67A",
+			"terms": [
+				"Copolymeren",
+				"Elastomeer",
+				"Homopolymeer",
+				"Indeling van macromoleculaire materialen",
+				"Terpolymeer",
+				"Thermoharders",
+				"Thermoplasten"
+			]
+		},
+		{
+			"id": "67A3",
+			"page": 158,
+			"offset": 0.085,
+			"title": "Additieven",
+			"parent": "67A",
+			"terms": ["Additieven in macromoleculaire materialen"]
+		},
+		{
+			"id": "67A4",
+			"page": 158,
+			"offset": 0.346,
+			"title": "Weekmakers",
+			"parent": "67A"
+		},
+		{ "id": "67B", "page": 160, "title": "Nieuwe materialen", "parent": "67" },
+		{
+			"id": "67C",
+			"page": 160,
+			"offset": 0.632,
+			"title": "Hardheidsschaal van Mohs",
+			"parent": "67",
+			"terms": ["Schaal van Mohs"]
+		},
+		{
+			"id": "67D",
+			"page": 161,
+			"title": "Kristalstructuren",
+			"parent": "67",
+			"terms": ["Kristalroosters", "Kristalstructuur"]
+		},
+		{
+			"id": "67D1",
+			"page": 161,
+			"offset": 0.085,
+			"title": "Kristalroosters, technisch keramiek",
+			"parent": "67D"
+		},
+		{
+			"id": "67D2",
+			"page": 162,
+			"offset": 0.085,
+			"title": "Bravaisroosters",
+			"parent": "67D",
+			"terms": ["Kristalroosters"]
+		},
+		{
+			"id": "67E",
+			"page": 164,
+			"title": "Allotropie bij koolstof",
+			"parent": "67"
+		},
+		{
+			"id": "67F",
+			"page": 165,
+			"title": "Sachariden, koolhydraten",
+			"parent": "67",
+			"subject": "biologie",
+			"terms": ["Suikers"]
+		},
+		{
+			"id": "67F1",
+			"page": 165,
+			"offset": 0.085,
+			"title": "Monosachariden",
+			"parent": "67F",
+			"terms": ["Glucose"]
+		},
+		{
+			"id": "67F2",
+			"page": 165,
+			"offset": 0.492,
+			"title": "Disachariden",
+			"parent": "67F"
+		},
+		{
+			"id": "67F3",
+			"page": 166,
+			"offset": 0.085,
+			"title": "Polysachariden",
+			"parent": "67F"
+		},
+		{
+			"id": "67G",
+			"page": 166,
+			"offset": 0.749,
+			"title": "Vetten, vetzuren en fosfolipiden",
+			"parent": "67",
+			"subject": "biologie",
+			"terms": ["Lipiden"]
+		},
+		{
+			"id": "67G1",
+			"page": 166,
+			"offset": 0.779,
+			"title": "Vetten",
+			"parent": "67G"
+		},
+		{
+			"id": "67G2",
+			"page": 167,
+			"offset": 0.085,
+			"title": "Vetzuren",
+			"parent": "67G"
+		},
+		{
+			"id": "67G3",
+			"page": 167,
+			"offset": 0.585,
+			"title": "Fosfolipiden",
+			"parent": "67G"
+		},
+		{
+			"id": "67H",
+			"page": 168,
+			"title": "Aminozuren en eiwitten",
+			"parent": "67",
+			"subject": "biologie",
+			"terms": ["Hemoglobine"]
+		},
+		{
+			"id": "67H1",
+			"page": 168,
+			"offset": 0.085,
+			"title": "Aminozuren van eiwitten",
+			"parent": "67H"
+		},
+		{
+			"id": "67H2",
+			"page": 169,
+			"offset": 0.085,
+			"title": "Molecuulstructuren van eiwitten",
+			"parent": "67H",
+			"terms": [
+				"α-helix",
+				"β-plaatstructuur",
+				"Peptidebinding",
+				"Peptidegroep",
+				"Primaire structuur",
+				"Secundaire structuur",
+				"Tertiaire structuur",
+				"Quaternaire structuur",
+				"Eiwitstructuur"
+			]
+		},
+		{
+			"id": "67I",
+			"page": 170,
+			"title": "Heem, fotopigmenten",
+			"parent": "67",
+			"subject": "biologie"
+		},
+		{
+			"id": "67J",
+			"page": 170,
+			"offset": 0.786,
+			"title": "Ureum",
+			"parent": "67",
+			"subject": "biologie"
+		},
+		{
+			"id": "67K",
+			"page": 171,
+			"title": "Hormonen van de mens",
+			"parent": "67",
+			"subject": "biologie",
+			"terms": ["Insuline"]
+		},
+		{
+			"id": "67K1",
+			"page": 171,
+			"offset": 0.085,
+			"title": "Derivaten van tyrosine",
+			"parent": "67K"
+		},
+		{
+			"id": "67K2",
+			"page": 171,
+			"offset": 0.275,
+			"title": "Steroïden",
+			"parent": "67K"
+		},
+		{
+			"id": "67K3",
+			"page": 171,
+			"offset": 0.677,
+			"title": "Peptidehormonen",
+			"parent": "67K"
+		},
+		{
+			"id": "67K4",
+			"page": 172,
+			"offset": 0.085,
+			"title": "Insuline",
+			"parent": "67K"
+		},
+		{
+			"id": "67L",
+			"page": 173,
+			"title": "Transmitters en dragers",
+			"parent": "67",
+			"subject": "biologie",
+			"terms": ["ATP", "Dragermoleculen", "Energiedragers", "NADH", "Signaaldrager"]
+		},
+		{
+			"id": "68",
+			"page": 174,
+			"title": "Dissimilatie",
+			"subject": "biologie",
+			"terms": ["ATP", "Verbranding in de cel", "NADH"]
+		},
+		{
+			"id": "68A",
+			"page": 174,
+			"title": "Overzicht dissimilatie van glucose",
+			"parent": "68",
+			"terms": ["Alcoholische gisting", "Glycolyse"]
+		},
+		{
+			"id": "68B",
+			"page": 175,
+			"title": "Glycolyse en gisting",
+			"parent": "68",
+			"terms": ["Alcoholische gisting", "Glucose", "Melkzuurgisting"]
+		},
+		{
+			"id": "68C",
+			"page": 176,
+			"title": "Citroenzuurcyclus",
+			"parent": "68",
+			"terms": ["Krebscyclus"]
+		},
+		{
+			"id": "68D",
+			"page": 176,
+			"offset": 0.554,
+			"title": "Oxidatieve fosforylering, ademhalingsketen",
+			"parent": "68"
+		},
+		{
+			"id": "68E",
+			"page": 177,
+			"title": "Dissimilatie van eiwitten, koolhydraten en vetten",
+			"parent": "68",
+			"terms": ["Lipiden", "Vetzuren"]
+		},
+		{
+			"id": "69",
+			"page": 177,
+			"offset": 0.592,
+			"title": "Fotosynthese",
+			"subject": "biologie",
+			"terms": ["ATP", "Fotosystemen", "NADH"]
+		},
+		{
+			"id": "69A",
+			"page": 177,
+			"offset": 0.592,
+			"title": "Overzicht fotosynthese, koolstofassimilatie",
+			"parent": "69",
+			"terms": ["Calvincyclus"]
+		},
+		{
+			"id": "69B",
+			"page": 178,
+			"title": "Lichtreactie",
+			"parent": "69",
+			"terms": [
+				"Lichtreactie van de fotosynthese",
+				"Membraanreactie",
+				"Redoxpotentiaal bij fotosynthese"
+			]
+		},
+		{
+			"id": "69B1",
+			"page": 178,
+			"offset": 0.085,
+			"title": "Niet-cyclische fotofosforylering: energieverloop",
+			"parent": "69B"
+		},
+		{
+			"id": "69B2",
+			"page": 178,
+			"offset": 0.431,
+			"title": "Niet-cyclische fotofosforylering: membraanreacties",
+			"parent": "69B"
+		},
+		{
+			"id": "69B3",
+			"page": 178,
+			"offset": 0.724,
+			"title": "Cyclische fotofosforylering: membraanreacties",
+			"parent": "69B"
+		},
+		{
+			"id": "69C",
+			"page": 179,
+			"title": "Donkerreactie, calvincyclus",
+			"parent": "69",
+			"terms": ["Donkerreactie van de fotosynthese"]
+		},
+		{
+			"id": "69C1",
+			"page": 179,
+			"offset": 0.085,
+			"title": "Calvincyclus, schema",
+			"parent": "69C",
+			"terms": ["Glucose"]
+		},
+		{
+			"id": "69C2",
+			"page": 179,
+			"offset": 0.546,
+			"title": "Reactieschema regeneratie",
+			"parent": "69C"
+		},
+		{
+			"id": "69D",
+			"page": 179,
+			"offset": 0.786,
+			"title": "Chemosynthese",
+			"parent": "69"
+		},
+		{
+			"id": "70",
+			"page": 180,
+			"title": "Chromosomen van de mens",
+			"subject": "biologie",
+			"terms": ["DNA"]
+		},
+		{
+			"id": "70A",
+			"page": 180,
+			"title": "Structuur van een chromosoom",
+			"parent": "70",
+			"terms": ["Dubbele helix", "Histon", "Methylering", "Nucleosoom"]
+		},
+		{
+			"id": "70B",
+			"page": 180,
+			"offset": 0.576,
+			"title": "Karyogram",
+			"parent": "70"
+		},
+		{ "id": "70C", "page": 181, "title": "Bandenpatroon", "parent": "70" },
+		{
+			"id": "70D",
+			"page": 182,
+			"title": "Genlocaties",
+			"parent": "70",
+			"terms": ["Genlocaties bij de mens", "Genlocaties van de mens"]
+		},
+		{
+			"id": "71",
+			"page": 183,
+			"title": "DNA/RNA",
+			"subject": "biologie",
+			"terms": ["DNA-streng", "Splicing"]
+		},
+		{
+			"id": "71A",
+			"page": 183,
+			"title": "Nucleïnebasen, structuurformules",
+			"parent": "71",
+			"terms": ["Methylering", "Structuurformules van nucleïnebasen"]
+		},
+		{
+			"id": "71B",
+			"page": 183,
+			"offset": 0.501,
+			"title": "Basenkoppels",
+			"parent": "71",
+			"terms": ["Basenparen"]
+		},
+		{
+			"id": "71C",
+			"page": 184,
+			"title": "Bouw van DNA en RNA",
+			"parent": "71",
+			"terms": ["DNA-molecuul"]
+		},
+		{
+			"id": "71D",
+			"page": 184,
+			"offset": 0.685,
+			"title": "Schema replicatie",
+			"parent": "71",
+			"terms": ["Leidende streng", "Polymerase", "Replicatie van DNA en RNA", "Volgende streng"]
+		},
+		{
+			"id": "71E",
+			"page": 185,
+			"title": "Transcriptie en translatie",
+			"parent": "71",
+			"terms": [
+				"Anticodon",
+				"Antisense",
+				"Coderende streng",
+				"Codon",
+				"Codons van DNA",
+				"Matrijsstreng",
+				"Niet-coderende streng",
+				"Sense",
+				"Template-streng",
+				"Translatie van RNA"
+			]
+		},
+		{
+			"id": "71F",
+			"page": 185,
+			"offset": 0.54,
+			"title": "Schema regeling transcriptie",
+			"parent": "71",
+			"terms": ["Polymerase", "Promotor", "Transcriptiefactor"]
+		},
+		{
+			"id": "71G",
+			"page": 186,
+			"title": "Genetische code",
+			"parent": "71",
+			"terms": ["Aminozuren", "Capping", "Leucine", "Genetische code van RNA"]
+		},
+		{
+			"id": "71H",
+			"page": 187,
+			"title": "Introns en exons",
+			"parent": "71",
+			"terms": ["Eiwitsynthese", "Exon", "Intron"]
+		},
+		{
+			"id": "71I",
+			"page": 187,
+			"offset": 0.555,
+			"title": "DNA-reparatie",
+			"parent": "71",
+			"terms": ["Reparatie van DNA"]
+		},
+		{
+			"id": "71J",
+			"page": 188,
+			"title": "Schema translatie, eiwitsynthese",
+			"parent": "71",
+			"terms": ["Genetische code", "Peptidebinding", "Translatie van RNA"]
+		},
+		{
+			"id": "71K",
+			"page": 189,
+			"title": "RNA",
+			"parent": "71",
+			"terms": ["Codons van DNA", "Soorten RNA", "Structuur van t-RNA"]
+		},
+		{
+			"id": "71K1",
+			"page": 189,
+			"offset": 0.085,
+			"title": "Soorten RNA",
+			"parent": "71K"
+		},
+		{
+			"id": "71K2",
+			"page": 189,
+			"offset": 0.292,
+			"title": "Structuren van tRNA",
+			"parent": "71K",
+			"terms": ["Anticodon"]
+		},
+		{ "id": "71L", "page": 190, "title": "Apoptose", "parent": "71" },
+		{
+			"id": "71M",
+			"page": 191,
+			"title": "DNA-techniek",
+			"parent": "71",
+			"terms": ["Cas", "Gentechnologie", "PCR-methode", "Plasmiden", "Primer"]
+		},
+		{
+			"id": "71M1",
+			"page": 191,
+			"offset": 0.085,
+			"title": "Gebruik van plasmiden",
+			"parent": "71M"
+		},
+		{
+			"id": "71M2",
+			"page": 191,
+			"offset": 0.577,
+			"title": "Natuurlijke CRISPR-werking in een bacterie",
+			"parent": "71M",
+			"terms": ["CRISPR-Cas"]
+		},
+		{
+			"id": "71M3",
+			"page": 192,
+			"offset": 0.085,
+			"title": "Polymerase-kettingreactie (PCR-methode)",
+			"parent": "71M"
+		},
+		{
+			"id": "72",
+			"page": 192,
+			"offset": 0.523,
+			"title": "Absorptiespectra van enkele fotopigmenten",
+			"subject": "biologie",
+			"terms": [
+				"Absorptiespectra van fotopigmenten",
+				"Chlorofyl",
+				"Bladgroen",
+				"Golflengte van absorptietoppen",
+				"Infrarood",
+				"IR",
+				"Ultraviolet",
+				"UV"
+			]
+		},
+		{
+			"id": "73",
+			"page": 193,
+			"title": "Papierchromatografie met bladpigmenten",
+			"subject": "biologie",
+			"terms": ["Chromatografie", "Rf-waarde"]
+		},
+		{
+			"id": "74",
+			"page": 193,
+			"offset": 0.214,
+			"title": "pH-traject van enkele lichaamsvloeistoffen",
+			"subject": "biologie",
+			"terms": ["pH van lichaamsvloeistoffen", "pH-traject van lichaamsvloeistoffen"]
+		},
+		{
+			"id": "75",
+			"page": 193,
+			"offset": 0.384,
+			"title": "Osmotische waarden",
+			"subject": "biologie",
+			"terms": ["Glucose", "Osmotische waarde", "Ureum"]
+		},
+		{
+			"id": "76",
+			"page": 194,
+			"title": "Celdeling",
+			"subject": "biologie",
+			"terms": ["Chromosomen"]
+		},
+		{
+			"id": "76A",
+			"page": 194,
+			"title": "Celcyclus",
+			"parent": "76",
+			"terms": ["Interfase"]
+		},
+		{
+			"id": "76B",
+			"page": 194,
+			"offset": 0.539,
+			"title": "Mitose en meiose",
+			"parent": "76",
+			"terms": ["Centriole"]
+		},
+		{
+			"id": "76B1",
+			"page": 194,
+			"offset": 0.569,
+			"title": "Mitose",
+			"parent": "76B",
+			"terms": ["Profase", "Metafase", "Anafase", "Telofase"]
+		},
+		{
+			"id": "76B2",
+			"page": 195,
+			"offset": 0.085,
+			"title": "Meiose I; met crossing-over",
+			"parent": "76B"
+		},
+		{
+			"id": "76B3",
+			"page": 195,
+			"offset": 0.401,
+			"title": "Meiose II",
+			"parent": "76B"
+		},
+		{
+			"id": "76B4",
+			"page": 195,
+			"offset": 0.8,
+			"title": "Telomeer van de mens",
+			"parent": "76B"
+		},
+		{
+			"id": "77",
+			"page": 196,
+			"title": "Virussen",
+			"subject": "biologie",
+			"terms": ["Virus"]
+		},
+		{
+			"id": "77A",
+			"page": 196,
+			"title": "Enkele virusvormen",
+			"parent": "77",
+			"terms": ["Vorm van virussen", "Vormen van virussen"]
+		},
+		{
+			"id": "77B",
+			"page": 196,
+			"offset": 0.539,
+			"title": "Indeling van virussen bij dieren naar type nucleïnezuur",
+			"parent": "77",
+			"terms": ["DNA-virus", "Indeling van dierlijke virussen"]
+		},
+		{
+			"id": "77C",
+			"page": 197,
+			"title": "Cyclus HIV-virus",
+			"parent": "77",
+			"terms": ["HIV-cyclus"]
+		},
+		{
+			"id": "77D",
+			"page": 198,
+			"title": "Cyclus DNA-virus",
+			"parent": "77",
+			"terms": ["DNA-cyclus van virussen"]
+		},
+		{
+			"id": "78",
+			"page": 198,
+			"offset": 0.523,
+			"title": "De vier rijken",
+			"subject": "biologie",
+			"terms": ["Bacterie", "Dierenrijk", "Plantenrijk", "Schimmels"]
+		},
+		{
+			"id": "79",
+			"page": 199,
+			"title": "Cellen",
+			"subject": "biologie",
+			"terms": ["Cel"]
+		},
+		{
+			"id": "79A",
+			"page": 199,
+			"title": "Bacteriecel",
+			"parent": "79",
+			"terms": ["Bouw van een bacterie", "Flagel", "Zweepdraad", "Plasmiden"]
+		},
+		{
+			"id": "79B",
+			"page": 200,
+			"title": "Plantaardige cel",
+			"parent": "79",
+			"terms": ["Centriole", "Plantencel"]
+		},
+		{
+			"id": "79C",
+			"page": 200,
+			"offset": 0.539,
+			"title": "Dierlijke cel",
+			"parent": "79",
+			"terms": ["Dierencel"]
+		},
+		{
+			"id": "79D",
+			"page": 201,
+			"title": "Enkele organellen van de cel",
+			"parent": "79",
+			"terms": ["Celorganellen", "Celmembraan", "Cytoskelet", "Exocytose"]
+		},
+		{
+			"id": "80",
+			"page": 202,
+			"title": "Dierlijke weefsels",
+			"subject": "biologie",
+			"terms": ["Weefsels van dierlijke cellen"]
+		},
+		{
+			"id": "80A",
+			"page": 202,
+			"title": "Stamcellen",
+			"parent": "80",
+			"terms": ["Stamcel"]
+		},
+		{
+			"id": "80B",
+			"page": 202,
+			"offset": 0.276,
+			"title": "Dekweefsel (epitheel)",
+			"parent": "80"
+		},
+		{
+			"id": "80C",
+			"page": 202,
+			"offset": 0.524,
+			"title": "Steunweefsel",
+			"parent": "80",
+			"terms": ["Beenweefsel", "Bindweefsel", "Osteon"]
+		},
+		{ "id": "80D", "page": 203, "title": "Bindweefsel", "parent": "80" },
+		{
+			"id": "80E",
+			"page": 203,
+			"offset": 0.323,
+			"title": "Spierweefsel",
+			"parent": "80",
+			"terms": ["Hart", "Hartspierweefsel"]
+		},
+		{
+			"id": "81",
+			"page": 204,
+			"title": "Plantaardige weefsels",
+			"subject": "biologie"
+		},
+		{ "id": "81A", "page": 204, "title": "Dekweefsel", "parent": "81" },
+		{
+			"id": "81B",
+			"page": 204,
+			"offset": 0.215,
+			"title": "Deelweefsel",
+			"parent": "81",
+			"terms": ["Cambium"]
+		},
+		{
+			"id": "81C",
+			"page": 204,
+			"offset": 0.462,
+			"title": "Parenchym",
+			"parent": "81"
+		},
+		{
+			"id": "81D",
+			"page": 204,
+			"offset": 0.693,
+			"title": "Steunweefsel",
+			"parent": "81"
+		},
+		{
+			"id": "81E",
+			"page": 205,
+			"title": "Transportweefsel",
+			"parent": "81",
+			"terms": ["Xyleem", "Houtvaten", "Floëem", "Zeefvaten"]
+		},
+		{
+			"id": "82",
+			"page": 206,
+			"title": "Voeding en vertering",
+			"subject": "biologie",
+			"terms": ["Spijsvertering"]
+		},
+		{
+			"id": "82A",
+			"page": 206,
+			"title": "Vitaminen",
+			"parent": "82",
+			"terms": ["ADH-waarden", "ADI-waarden", "Vitamines"]
+		},
+		{ "id": "82B", "page": 208, "title": "E-nummers", "parent": "82" },
+		{
+			"id": "82C",
+			"page": 210,
+			"title": "Verteringsorganen",
+			"parent": "82",
+			"terms": [
+				"Alvleesklier",
+				"Pancreas",
+				"Darm",
+				"Darmvlok",
+				"Maagdarmkanaal",
+				"Spijsverteringskanaal",
+				"Vertering bij de mens",
+				"Spijsverteringsorganen"
+			]
+		},
+		{
+			"id": "82D",
+			"page": 211,
+			"title": "Leverlobje",
+			"parent": "82",
+			"terms": ["Gal", "Poortader"]
+		},
+		{
+			"id": "82E",
+			"page": 211,
+			"offset": 0.369,
+			"title": "Verteringsenzymen",
+			"parent": "82",
+			"terms": [
+				"Alvleesklier",
+				"Pancreas",
+				"Enzymen van de spijsvertering",
+				"Koolhydraten",
+				"Lipase",
+				"Verteringsenzymen van de mens",
+				"Pepsine",
+				"Sachariden",
+				"Suikers",
+				"Substraatconcentratie",
+				"Amylase",
+				"Trypsine",
+				"Maltase",
+				"Lactase",
+				"Sacharase"
+			]
+		},
+		{
+			"id": "82F",
+			"page": 212,
+			"title": "Samenstelling verteringssappen",
+			"parent": "82",
+			"terms": ["Lipase", "Pepsine", "Amylase", "Trypsine", "Maltase", "Lactase", "Sacharase"]
+		},
+		{
+			"id": "82G",
+			"page": 213,
+			"title": "Vertering",
+			"parent": "82",
+			"terms": ["Lipase", "Micel", "Pepsine"]
+		},
+		{
+			"id": "83",
+			"page": 214,
+			"title": "Ademhaling",
+			"subject": "biologie",
+			"terms": ["Long", "Longen", "Ademhaling van de mens"]
+		},
+		{
+			"id": "83A",
+			"page": 214,
+			"title": "Longen",
+			"parent": "83",
+			"terms": [
+				"Bouw van de longen",
+				"Wet van Fick",
+				"Longblaasjes",
+				"Alveoli",
+				"Longtrechtertje",
+				"Microscopisch beeld van een longblaasje",
+				"Stembanden",
+				"Strottenhoofd",
+				"Surfactant"
+			]
+		},
+		{
+			"id": "83B",
+			"page": 215,
+			"title": "Respirogram",
+			"parent": "83",
+			"terms": ["Adembewegingen", "Longvolume"]
+		},
+		{
+			"id": "83C",
+			"page": 215,
+			"offset": 0.693,
+			"title": "Samenstelling gassen in lucht en bloed",
+			"parent": "83",
+			"terms": [
+				"Samenstelling van ademlucht",
+				"Gassen in het bloed",
+				"CO₂-uitwisseling",
+				"Koolstofdioxide in de longen",
+				"Longblaasjes",
+				"Alveoli",
+				"Samenstelling van adem",
+				"Samenstelling van gassen in lucht en bloed",
+				"Zuurstof in de longen"
+			]
+		},
+		{
+			"id": "83D",
+			"page": 216,
+			"title": "Zuurstofverzadigingsdiagrammen",
+			"parent": "83",
+			"terms": ["Hemoglobine", "Zuurstof in het bloed", "Zuurstofverzadiging"]
+		},
+		{
+			"id": "83E",
+			"page": 217,
+			"title": "Transport van gassen in het bloed",
+			"parent": "83",
+			"terms": [
+				"CO₂-uitwisseling",
+				"Hemoglobine",
+				"Longblaasjes",
+				"Alveoli",
+				"Uitwisseling van CO₂"
+			]
+		},
+		{
+			"id": "84",
+			"page": 218,
+			"title": "Bloed en bloedsomloop",
+			"subject": "biologie",
+			"terms": ["Hart"]
+		},
+		{
+			"id": "84A",
+			"page": 218,
+			"title": "Bloedsomloop volwassene",
+			"parent": "84",
+			"terms": ["Aorta", "Poortader"]
+		},
+		{
+			"id": "84B",
+			"page": 219,
+			"title": "Bloedsomloop foetus",
+			"parent": "84",
+			"terms": ["Aorta", "Foetale bloedsomloop", "Navelstreng", "Poortader"]
+		},
+		{
+			"id": "84C",
+			"page": 220,
+			"title": "Hart en bloedvaten",
+			"parent": "84",
+			"terms": ["Aorta", "Endotheel", "Kransslagader"]
+		},
+		{
+			"id": "84C1",
+			"page": 220,
+			"offset": 0.085,
+			"title": "Hart",
+			"parent": "84C",
+			"terms": [
+				"Boezem",
+				"Hartkamer",
+				"Hartklep",
+				"Longslagader",
+				"Longader",
+				"Holle ader",
+				"Kransader"
+			]
+		},
+		{
+			"id": "84C2",
+			"page": 220,
+			"offset": 0.631,
+			"title": "Bloedvaten",
+			"parent": "84C",
+			"terms": ["Slagader", "Ader", "Haarvat"]
+		},
+		{
+			"id": "84D",
+			"page": 221,
+			"title": "Werking van het hart",
+			"parent": "84",
+			"terms": [
+				"Aorta",
+				"Bloeddruk",
+				"Cardiogram",
+				"ECG",
+				"Elektrocardiogram",
+				"Fysiologie van het hart",
+				"Sinusknoop",
+				"Systole"
+			]
+		},
+		{
+			"id": "84D1",
+			"page": 221,
+			"offset": 0.085,
+			"title": "Hartcyclus",
+			"parent": "84D"
+		},
+		{
+			"id": "84D2",
+			"page": 221,
+			"offset": 0.431,
+			"title": "Prikkelgeleiding van het hart",
+			"parent": "84D"
+		},
+		{
+			"id": "84D3",
+			"page": 222,
+			"offset": 0.085,
+			"title": "Relatie tussen bloeddruk, stroomsterkte, ECG en harttonen",
+			"parent": "84D"
+		},
+		{
+			"id": "84E",
+			"page": 223,
+			"title": "Bloeddruk",
+			"parent": "84",
+			"terms": ["Systole"]
+		},
+		{
+			"id": "84E1",
+			"page": 223,
+			"offset": 0.085,
+			"title": "Bloeddruk in het bloedvatenstelsel",
+			"parent": "84E"
+		},
+		{
+			"id": "84E2",
+			"page": 223,
+			"offset": 0.55,
+			"title": "Bloeddruk als functie van de leeftijd",
+			"parent": "84E"
+		},
+		{
+			"id": "84F",
+			"page": 223,
+			"offset": 0.848,
+			"title": "Bloedverdeling over de organen",
+			"parent": "84",
+			"terms": ["Bloedverdeling in organen"]
+		},
+		{
+			"id": "84G",
+			"page": 224,
+			"title": "Vorming weefselvloeistof",
+			"parent": "84",
+			"terms": ["Resorptie", "Starling-mechanisme", "Vorming van weefselvloeistof"]
+		},
+		{
+			"id": "84H",
+			"page": 225,
+			"title": "Samenstelling van bloed",
+			"parent": "84"
+		},
+		{
+			"id": "84I",
+			"page": 226,
+			"title": "Bloedcellen: ontwikkeling",
+			"parent": "84",
+			"terms": [
+				"Ontwikkeling van bloedcellen",
+				"Macrofaag",
+				"Plasmacel",
+				"Stamcel",
+				"T-helpercel",
+				"Thymus",
+				"B-cel",
+				"T-cytotoxische cel",
+				"NK-cel",
+				"Geheugencel",
+				"Granulocyt",
+				"Rode bloedcel",
+				"Bloedplaatjes",
+				"Dendritische cel"
+			]
+		},
+		{
+			"id": "84J",
+			"page": 226,
+			"offset": 0.647,
+			"title": "Afweer",
+			"parent": "84",
+			"terms": [
+				"Fagocyt",
+				"Lysis",
+				"Lysozym",
+				"Opsonisatie",
+				"Suppressor",
+				"Chemotaxis",
+				"Fagocytose"
+			]
+		},
+		{
+			"id": "84J1",
+			"page": 226,
+			"offset": 0.678,
+			"title": "Complementsysteem",
+			"parent": "84J"
+		},
+		{
+			"id": "84J2",
+			"page": 227,
+			"offset": 0.085,
+			"title": "Niet-specifieke barrières tegen binnendringen van micro-organismen",
+			"parent": "84J"
+		},
+		{
+			"id": "84J3",
+			"page": 227,
+			"offset": 0.415,
+			"title": "Niet-specifieke en specifieke afweer",
+			"parent": "84J"
+		},
+		{
+			"id": "84J4",
+			"page": 227,
+			"offset": 0.677,
+			"title": "Ontstekingsreactie",
+			"parent": "84J"
+		},
+		{
+			"id": "84K",
+			"page": 228,
+			"title": "Antistoffen",
+			"parent": "84",
+			"terms": [
+				"Afweer",
+				"Antilichamen",
+				"Immunoglobulinen",
+				"Immuniteit",
+				"Macrofaag",
+				"Placenta",
+				"Moederkoek"
+			]
+		},
+		{
+			"id": "84L",
+			"page": 229,
+			"title": "Immuniteit",
+			"parent": "84",
+			"terms": ["Cellulaire immuniteit", "Humorale immuniteit", "Lysis", "Macrofaag", "T-helpercel"]
+		},
+		{
+			"id": "84L1",
+			"page": 229,
+			"offset": 0.085,
+			"title": "Antigeenpresentatie",
+			"parent": "84L",
+			"terms": ["Dendritische cel"]
+		},
+		{
+			"id": "84L2",
+			"page": 230,
+			"offset": 0.085,
+			"title": "Humorale en cellulaire immuniteit",
+			"parent": "84L",
+			"terms": ["Dendritische cel", "Plasmacel"]
+		},
+		{
+			"id": "84M",
+			"page": 232,
+			"title": "Allergische reacties",
+			"parent": "84",
+			"terms": ["Mestcel", "Plasmacel", "Suppressor"]
+		},
+		{
+			"id": "84N",
+			"page": 232,
+			"offset": 0.493,
+			"title": "Lymfevaten en lymfoïde organen",
+			"parent": "84",
+			"terms": ["Macrofaag", "Lymfevaten en lymfoïde organen van de mens", "Thymus"]
+		},
+		{
+			"id": "84O",
+			"page": 234,
+			"title": "Bloedstolling",
+			"parent": "84",
+			"terms": ["Fibrinogeen", "Fibrine", "Stolling van bloed", "Trombine"]
+		},
+		{
+			"id": "85",
+			"page": 235,
+			"title": "Uitscheiding",
+			"subject": "biologie",
+			"terms": ["Uitscheiding bij de mens"]
+		},
+		{
+			"id": "85A",
+			"page": 235,
+			"title": "Nieren",
+			"parent": "85",
+			"terms": [
+				"Aorta",
+				"Glomerulus",
+				"Kapsel van Bowman",
+				"Lis van Henle",
+				"Nieren van de mens",
+				"Verzamelbuisje",
+				"Nierbuisje",
+				"Urineleider",
+				"Nierbekken"
+			]
+		},
+		{
+			"id": "85B",
+			"page": 236,
+			"title": "Samenstelling bloedplasma en urine",
+			"parent": "85",
+			"terms": ["Samenstelling van bloed", "Samenstelling van bloedplasma en urine", "Voorurine"]
+		},
+		{
+			"id": "85C",
+			"page": 236,
+			"offset": 0.369,
+			"title": "Concentratieveranderingen in een niereenheid, nefron",
+			"parent": "85",
+			"terms": ["Kapsel van Bowman", "Lis van Henle", "Nieren"]
+		},
+		{
+			"id": "85D",
+			"page": 237,
+			"title": "Osmoregulatie",
+			"parent": "85",
+			"terms": ["ADH", "Antidiuretisch hormoon", "Aldosteron", "Bloeddruk"]
+		},
+		{
+			"id": "86",
+			"page": 238,
+			"title": "Voortplanting",
+			"subject": "biologie",
+			"terms": ["Geslachtsorganen", "Voortplanting van de mens"]
+		},
+		{
+			"id": "86A",
+			"page": 238,
+			"title": "Geslachtsorganen man",
+			"parent": "86",
+			"terms": [
+				"Flagel",
+				"Zweepdraad",
+				"Geslachtsorganen van de man",
+				"Prostaat",
+				"Testis",
+				"Zaadbal"
+			]
+		},
+		{
+			"id": "86A1",
+			"page": 238,
+			"offset": 0.085,
+			"title": "Ligging in het lichaam",
+			"parent": "86A"
+		},
+		{
+			"id": "86A2",
+			"page": 238,
+			"offset": 0.492,
+			"title": "Zaadbuisje, spermacel",
+			"parent": "86A"
+		},
+		{
+			"id": "86B",
+			"page": 239,
+			"title": "Geslachtsorganen vrouw",
+			"parent": "86",
+			"terms": ["Follikel", "Geslachtsorganen van de vrouw", "Ovarium", "Eierstok"]
+		},
+		{
+			"id": "86B1",
+			"page": 239,
+			"offset": 0.085,
+			"title": "Ligging in het lichaam",
+			"parent": "86B"
+		},
+		{
+			"id": "86B2",
+			"page": 239,
+			"offset": 0.492,
+			"title": "Clitoriscomplex onderaanzicht",
+			"parent": "86B"
+		},
+		{
+			"id": "86C",
+			"page": 240,
+			"title": "Menstruatiecyclus",
+			"parent": "86",
+			"terms": [
+				"Follikel",
+				"Geel lichaam",
+				"Corpus luteum",
+				"Oestrogeen",
+				"Ovulatie",
+				"Eisprong",
+				"Progesteron",
+				"FSH",
+				"LH",
+				"Menstruatie"
+			]
+		},
+		{
+			"id": "86D",
+			"page": 241,
+			"title": "Oögenese en spermatogenese",
+			"parent": "86",
+			"terms": [
+				"Geel lichaam",
+				"Corpus luteum",
+				"Oöcyt",
+				"Eicel",
+				"Ovarium",
+				"Eierstok",
+				"Spermatocyt",
+				"Zaadcel"
+			]
+		},
+		{
+			"id": "86E",
+			"page": 242,
+			"title": "Bevruchting en ontwikkeling",
+			"parent": "86",
+			"terms": [
+				"Navelstreng",
+				"Oestrogeen",
+				"Ontwikkeling van het embryo",
+				"Placenta",
+				"Moederkoek",
+				"Progesteron",
+				"Trofoblast",
+				"Zwangerschap"
+			]
+		},
+		{ "id": "87", "page": 244, "title": "Zintuigen", "subject": "biologie" },
+		{
+			"id": "87A",
+			"page": 244,
+			"title": "Huid",
+			"parent": "87",
+			"terms": [
+				"Epidermis",
+				"Haar",
+				"Langerhanscel",
+				"Lederhuid",
+				"Melanocyt",
+				"Huid van de mens",
+				"Opperhuid",
+				"Pigmentcel",
+				"Thermoreceptor",
+				"Warmtezintuig",
+				"Onderhuid",
+				"Koudezintuig",
+				"Tastzintuig",
+				"Drukzintuig"
+			]
+		},
+		{
+			"id": "87B",
+			"page": 245,
+			"title": "Warmteregulatie",
+			"parent": "87",
+			"terms": ["Temperatuurregeling"]
+		},
+		{
+			"id": "87C",
+			"page": 246,
+			"title": "Oog",
+			"parent": "87",
+			"terms": [
+				"Chiasma opticum",
+				"Hoornvlies",
+				"Oog van de mens",
+				"Zicht van de mens",
+				"Netvlies",
+				"Staafje",
+				"Kegeltje"
+			]
+		},
+		{
+			"id": "87C1",
+			"page": 246,
+			"offset": 0.085,
+			"title": "Oog met oogspieren",
+			"parent": "87C"
+		},
+		{
+			"id": "87C2",
+			"page": 246,
+			"offset": 0.413,
+			"title": "Horizontale doorsnede linker oog en structuur netvlies",
+			"parent": "87C"
+		},
+		{
+			"id": "87C3",
+			"page": 247,
+			"offset": 0.085,
+			"title": "Netvlies detail",
+			"parent": "87C"
+		},
+		{
+			"id": "87C4",
+			"page": 247,
+			"offset": 0.353,
+			"title": "Beeldverwerking in de hersenen",
+			"parent": "87C"
+		},
+		{
+			"id": "87D",
+			"page": 248,
+			"title": "Oor en evenwicht",
+			"parent": "87",
+			"terms": ["Evenwichtsorgaan", "Gehoor", "Gehoororgaan", "Slakkenhuis"]
+		},
+		{
+			"id": "88",
+			"page": 249,
+			"title": "Zenuwstelsel",
+			"subject": "biologie",
+			"terms": ["Zenuwstelsel van de mens"]
+		},
+		{
+			"id": "88A",
+			"page": 249,
+			"title": "Zenuwcellen",
+			"parent": "88",
+			"terms": [
+				"Axon",
+				"Dendriet",
+				"Cellichaam",
+				"Sensorische zenuwcel",
+				"Motorische zenuwcel",
+				"Schakelneuron"
+			]
+		},
+		{
+			"id": "88B",
+			"page": 250,
+			"title": "Indelingen zenuwstelsel",
+			"parent": "88",
+			"terms": [
+				"Indeling van het zenuwstelsel",
+				"Orthosympathisch zenuwstelsel",
+				"Parasympathisch zenuwstelsel",
+				"Centraal zenuwstelsel",
+				"Perifeer zenuwstelsel",
+				"Animaal zenuwstelsel",
+				"Autonoom zenuwstelsel"
+			]
+		},
+		{
+			"id": "88C",
+			"page": 250,
+			"offset": 0.4,
+			"title": "Anatomie van de hersenen",
+			"parent": "88",
+			"terms": ["Hypofyse", "Hypothalamus", "Neuron", "Zenuwcel", "Schorsvelden"]
+		},
+		{
+			"id": "88C1",
+			"page": 250,
+			"offset": 0.431,
+			"title": "Mediane doorsnede",
+			"parent": "88C",
+			"terms": [
+				"Mediane doorsnede van de hersenen",
+				"Grote hersenen",
+				"Kleine hersenen",
+				"Hersenstam",
+				"Thalamus",
+				"Hersenbalk",
+				"Verlengde merg"
+			]
+		},
+		{
+			"id": "88C2",
+			"page": 251,
+			"offset": 0.085,
+			"title": "Schorsvelden",
+			"parent": "88C",
+			"terms": ["Centrale groeve"]
+		},
+		{
+			"id": "88C3",
+			"page": 251,
+			"offset": 0.338,
+			"title": "Projectie van lichaamsfuncties langs de centrale groeve",
+			"parent": "88C"
+		},
+		{
+			"id": "88C4",
+			"page": 251,
+			"offset": 0.693,
+			"title": "Limbisch systeem en invloed zintuiggebieden",
+			"parent": "88C"
+		},
+		{
+			"id": "88D",
+			"page": 252,
+			"title": "Ionenverdeling bij rustpotentiaal",
+			"parent": "88"
+		},
+		{
+			"id": "88E",
+			"page": 252,
+			"offset": 0.462,
+			"title": "Werking kalium-natriumpomp",
+			"parent": "88",
+			"terms": ["Natrium-kaliumpomp", "Kalium- en natriumuitwisseling", "Natriumionen", "K-Na-pomp"]
+		},
+		{
+			"id": "88F",
+			"page": 253,
+			"title": "Uitwisseling K⁺ en Na⁺ door celmembraan bij actiepotentiaal",
+			"parent": "88",
+			"terms": [
+				"Depolarisatie",
+				"Drempelpotentiaal",
+				"Geleiding van K⁺ en Na⁺ door het membraan",
+				"Natrium-kaliumpomp",
+				"Kalium- en natriumuitwisseling",
+				"Natriumionen",
+				"Uitwisseling van K⁺ en Na⁺",
+				"Repolarisatie",
+				"Hyperpolarisatie"
+			]
+		},
+		{
+			"id": "88G",
+			"page": 254,
+			"title": "Bouw en werking synaps",
+			"parent": "88",
+			"terms": [
+				"Actiepotentiaal",
+				"Axon",
+				"Excitatie",
+				"Kalium- en natriumuitwisseling",
+				"Motoreiwit",
+				"Natriumionen",
+				"Uitwisseling van K⁺ en Na⁺"
+			]
+		},
+		{
+			"id": "88H",
+			"page": 254,
+			"offset": 0.508,
+			"title": "Aanmaak en afbraak van acetylcholine",
+			"parent": "88",
+			"terms": ["Synaps"]
+		},
+		{
+			"id": "88I",
+			"page": 255,
+			"title": "Neurotransmitters",
+			"parent": "88",
+			"terms": [
+				"Aanmaak en afbraak van acetylcholine",
+				"Adrenaline",
+				"Excitatie",
+				"Orthosympathisch zenuwstelsel",
+				"Parasympathisch zenuwstelsel",
+				"Transmitters en dragers"
+			]
+		},
+		{
+			"id": "88J",
+			"page": 256,
+			"title": "Schema van het ruggenmerg",
+			"parent": "88",
+			"terms": ["Axon", "Innervatie"]
+		},
+		{
+			"id": "88K",
+			"page": 256,
+			"offset": 0.662,
+			"title": "Kniepeesreflex",
+			"parent": "88",
+			"terms": ["Houdingsreflex van het been"]
+		},
+		{
+			"id": "88L",
+			"page": 257,
+			"title": "Autonoom zenuwstelsel",
+			"parent": "88",
+			"terms": [
+				"Alvleesklier",
+				"Pancreas",
+				"Innervatie",
+				"Orthosympathisch zenuwstelsel",
+				"Parasympathisch zenuwstelsel"
+			]
+		},
+		{
+			"id": "89",
+			"page": 258,
+			"title": "Hormoonstelsel",
+			"subject": "biologie",
+			"terms": ["Hormonen van de mens"]
+		},
+		{
+			"id": "89A",
+			"page": 258,
+			"title": "Hormonen van de mens",
+			"parent": "89",
+			"terms": [
+				"ADH",
+				"Antidiuretisch hormoon",
+				"Adrenaline",
+				"Aldosteron",
+				"Alvleesklier",
+				"Pancreas",
+				"Eilandjes van Langerhans",
+				"Hypofyse",
+				"Hypothalamus",
+				"Oestrogeen",
+				"Ovarium",
+				"Eierstok",
+				"Ovulatie",
+				"Eisprong",
+				"Placenta",
+				"Moederkoek",
+				"Progesteron",
+				"Testosteron",
+				"Oxytocine",
+				"Vasopressine",
+				"Groeihormoon",
+				"FSH",
+				"LH",
+				"TSH",
+				"ACTH",
+				"Prolactine",
+				"Thyroxine",
+				"Calcitonine",
+				"Parathormoon",
+				"Insuline",
+				"Glucagon",
+				"Oestradiol",
+				"HCG",
+				"EPO",
+				"Renine",
+				"Gastrine",
+				"Secretine",
+				"Cortisol",
+				"Noradrenaline",
+				"Schildklier",
+				"Bijschildklier",
+				"Bijnier",
+				"Testis"
+			]
+		},
+		{
+			"id": "89B",
+			"page": 259,
+			"offset": 0.662,
+			"title": "Werkingsmechanismen van hormonen in cellen",
+			"parent": "89",
+			"terms": ["Hormonen in de cel"]
+		},
+		{
+			"id": "89C",
+			"page": 260,
+			"title": "Hormonen en hun terugkoppeling",
+			"parent": "89",
+			"terms": ["ADH", "Antidiuretisch hormoon", "Terugkoppeling van hormonen"]
+		},
+		{
+			"id": "90",
+			"page": 261,
+			"title": "Beweging en coördinatie",
+			"subject": "biologie",
+			"terms": ["Spier", "Spieren"]
+		},
+		{
+			"id": "90A",
+			"page": 261,
+			"title": "Energiebronnen van een spier bij lichte training",
+			"parent": "90",
+			"terms": ["ATP", "Creatinefosfaat", "Spieren van de mens", "Spierstelsel"]
+		},
+		{
+			"id": "90B",
+			"page": 261,
+			"offset": 0.478,
+			"title": "Langzame en snelle spiervezels",
+			"parent": "90",
+			"terms": ["Spieren van de mens"]
+		},
+		{
+			"id": "90C",
+			"page": 262,
+			"title": "Motorische eenheden van een dwarsgestreepte spier",
+			"parent": "90",
+			"terms": ["Actine", "Spieren van de mens", "Myosine"]
+		},
+		{
+			"id": "90D",
+			"page": 263,
+			"title": "Skelet",
+			"parent": "90",
+			"terms": ["Botten", "Gewricht"]
+		},
+		{
+			"id": "91",
+			"page": 264,
+			"title": "De anatomie van de plant en haar voeding",
+			"subject": "biologie",
+			"terms": ["Planten", "Plantaardige weefsels", "Xyleem", "Houtvaten", "Floëem", "Zeefvaten"]
+		},
+		{
+			"id": "91A",
+			"page": 264,
+			"title": "Blad",
+			"parent": "91",
+			"terms": ["Cuticula", "Epidermis", "Opperhuid"]
+		},
+		{
+			"id": "91B",
+			"page": 264,
+			"offset": 0.524,
+			"title": "Wortel",
+			"parent": "91"
+		},
+		{
+			"id": "91C",
+			"page": 265,
+			"title": "Stengel",
+			"parent": "91",
+			"terms": ["Cambium", "Epidermis", "Opperhuid", "Verhoute stam"]
+		},
+		{
+			"id": "91C1",
+			"page": 265,
+			"offset": 0.085,
+			"title": "Ruimtelijk schema van een stengel met vaatbundel",
+			"parent": "91C"
+		},
+		{
+			"id": "91C2",
+			"page": 265,
+			"offset": 0.416,
+			"title": "Dwarsdoorsnede driejarige lindetak",
+			"parent": "91C",
+			"terms": ["Linde", "Parenchym", "Vaatbundel"]
+		},
+		{
+			"id": "91D",
+			"page": 266,
+			"title": "Plantenvoedingsstoffen, nutriënten",
+			"parent": "91"
+		},
+		{
+			"id": "91D1",
+			"page": 266,
+			"offset": 0.085,
+			"title": "Macronutriënten",
+			"parent": "91D"
+		},
+		{
+			"id": "91D2",
+			"page": 266,
+			"offset": 0.431,
+			"title": "Micronutriënten",
+			"parent": "91D"
+		},
+		{
+			"id": "92",
+			"page": 267,
+			"title": "Systematiek",
+			"subject": "biologie",
+			"terms": [
+				"Diersoorten",
+				"Diversiteit van planten en dieren",
+				"Indeling van het planten- en dierenrijk",
+				"Plantenrijk",
+				"Biologische systematiek"
+			]
+		},
+		{
+			"id": "92A",
+			"page": 267,
+			"title": "Afstamming",
+			"parent": "92",
+			"terms": ["Bacterie", "Schimmels"]
+		},
+		{
+			"id": "92B",
+			"page": 267,
+			"offset": 0.563,
+			"title": "Diversiteit",
+			"parent": "92"
+		},
+		{ "id": "93", "page": 268, "title": "Ecologie", "subject": "biologie" },
+		{
+			"id": "93A",
+			"page": 268,
+			"title": "Energiestroom",
+			"parent": "93",
+			"terms": [
+				"Energie in het ecosysteem",
+				"Energiestroom in het ecosysteem",
+				"Producent",
+				"Reducent"
+			]
+		},
+		{
+			"id": "93A1",
+			"page": 268,
+			"offset": 0.085,
+			"title": "Energiestroom door een ecosysteem in %",
+			"parent": "93A"
+		},
+		{
+			"id": "93A2",
+			"page": 268,
+			"offset": 0.524,
+			"title": "Energiestroom op trofisch niveau n",
+			"parent": "93A",
+			"terms": ["Voedselpiramide"]
+		},
+		{
+			"id": "93B",
+			"page": 269,
+			"title": "Ecosysteem",
+			"parent": "93",
+			"terms": ["Consument", "Producent"]
+		},
+		{
+			"id": "93C",
+			"page": 269,
+			"offset": 0.615,
+			"title": "Eilandtheorie van McArthur en Wilson",
+			"parent": "93",
+			"terms": ["Eilandtheorie van MacArthur en Wilson"]
+		},
+		{
+			"id": "93D",
+			"page": 270,
+			"title": "Populaties",
+			"parent": "93",
+			"terms": ["Genotype", "Predator-prooirelatie", "S-kromme"]
+		},
+		{
+			"id": "93D1",
+			"page": 270,
+			"offset": 0.085,
+			"title": "Groeifuncties",
+			"parent": "93D",
+			"terms": ["J-kromme"]
+		},
+		{
+			"id": "93D2",
+			"page": 270,
+			"offset": 0.352,
+			"title": "Predator-prooirelaties, empirisch onderzoek",
+			"parent": "93D"
+		},
+		{
+			"id": "93D3",
+			"page": 270,
+			"offset": 0.675,
+			"title": "Verdeling van allelen van een gen in een populatie",
+			"parent": "93D",
+			"terms": ["Verdeling van allelen in een populatie", "Wet van Hardy-Weinberg"]
+		},
+		{
+			"id": "93E",
+			"page": 271,
+			"title": "Stabiliteit en verandering",
+			"parent": "93",
+			"terms": ["Detritus", "Voedselweb", "Voedselketen"]
+		},
+		{
+			"id": "93E1",
+			"page": 271,
+			"offset": 0.085,
+			"title": "Voedselweb (Tjeukemeer)",
+			"parent": "93E"
+		},
+		{
+			"id": "93E2",
+			"page": 271,
+			"offset": 0.484,
+			"title": "Piramide van productiviteit",
+			"parent": "93E",
+			"terms": ["Biomassa"]
+		},
+		{
+			"id": "93E3",
+			"page": 271,
+			"offset": 0.693,
+			"title": "Verzamelingen van soorten van hetzelfde trofische niveau",
+			"parent": "93E",
+			"terms": ["Trofisch niveau", "Voedselpiramide"]
+		},
+		{
+			"id": "93E4",
+			"page": 272,
+			"offset": 0.085,
+			"title": "Bodemecologie",
+			"parent": "93E",
+			"terms": ["Bodemorganismen", "Nematode"]
+		},
+		{
+			"id": "93E5",
+			"page": 273,
+			"offset": 0.085,
+			"title": "Bodemecologie (soorten)",
+			"parent": "93E",
+			"terms": ["Bodemorganismen"]
+		},
+		{
+			"id": "93F",
+			"page": 274,
+			"title": "Koolstofkringloop",
+			"parent": "93",
+			"terms": ["Kringlopen"]
+		},
+		{
+			"id": "93G",
+			"page": 275,
+			"title": "Stikstofkringloop",
+			"parent": "93",
+			"terms": ["Consument", "Kringlopen", "Producent", "Reducent", "Stikstofassimilatie"]
+		},
+		{ "id": "94", "page": 276, "title": "Evolutie", "subject": "biologie" },
+		{
+			"id": "94A",
+			"page": 276,
+			"title": "Geologische tijdrekening",
+			"parent": "94"
+		},
+		{
+			"id": "94B",
+			"page": 277,
+			"title": "Mens en mensachtigen",
+			"parent": "94",
+			"terms": ["Fossiele vondsten", "Hersenvolume", "Neanderthaler"]
+		},
+		{
+			"id": "94C",
+			"page": 278,
+			"title": "Endosymbiosetheorie van Margulis",
+			"parent": "94"
+		},
+		{
+			"id": "94D",
+			"page": 279,
+			"title": "Antibiotica",
+			"parent": "94",
+			"terms": ["Antibioticum"]
+		},
+		{
+			"id": "94E",
+			"page": 279,
+			"offset": 0.634,
+			"title": "Prionen",
+			"parent": "94",
+			"terms": ["Prion", "Suppressor"]
+		},
+		{
+			"id": "95",
+			"page": 280,
+			"title": "ADI-waarden",
+			"subject": "biologie",
+			"terms": ["Aanvaardbare dagelijkse inname", "Biologie en milieu", "LD50"]
+		},
+		{ "id": "95A", "page": 280, "title": "Contaminanten", "parent": "95" },
+		{
+			"id": "95B",
+			"page": 280,
+			"offset": 0.592,
+			"title": "Additieven",
+			"parent": "95",
+			"terms": ["ADI-waarde van contaminanten", "Voeding"]
+		},
+		{
+			"id": "96",
+			"page": 282,
+			"title": "Veiligheid en milieu",
+			"subject": "algemeen",
+			"terms": [
+				"Brandbare stoffen",
+				"Eerste hulp",
+				"EHBO",
+				"Explosieve stoffen",
+				"Giftige stoffen",
+				"Ongelukken met chemicaliën",
+				"Bijtende stoffen",
+				"Gevaarlijke stoffen",
+				"Symbolen voor veiligheid en milieu",
+				"Vergiftiging",
+				"Vervuilingscoëfficiënt"
+			]
+		},
+		{
+			"id": "96A",
+			"page": 282,
+			"title": "Gevaarlijke chemicaliën",
+			"parent": "96",
+			"terms": ["Grenswaarde"]
+		},
+		{
+			"id": "96B",
+			"page": 286,
+			"title": "Gevarenklassen in GHS",
+			"parent": "96",
+			"terms": [
+				"Gevaarlijke chemicaliën",
+				"Gevaarsymbolen van chemicaliën",
+				"Globally Harmonized System"
+			]
+		},
+		{
+			"id": "96C",
+			"page": 288,
+			"title": "Waarschuwingsborden",
+			"parent": "96"
+		},
+		{
+			"id": "96D",
+			"page": 288,
+			"offset": 0.539,
+			"title": "Recycleersymbolen",
+			"parent": "96"
+		},
+		{
+			"id": "96E",
+			"page": 289,
+			"title": "Gevarenaanduidingen en voorzorgsmaatregelen (H- en P-zinnen)",
+			"parent": "96",
+			"terms": ["Gevaaraanduidingen", "GHS", "Globally Harmonized System"]
+		},
+		{
+			"id": "97",
+			"page": 293,
+			"title": "Groene chemie",
+			"subject": "algemeen"
+		},
+		{
+			"id": "97A",
+			"page": 293,
+			"title": "Uitgangspunten en begrippen",
+			"parent": "97",
+			"terms": ["Atoomeconomie", "E-factor", "Rendement"]
+		},
+		{
+			"id": "97B",
+			"page": 294,
+			"title": "Schaarste van elementen",
+			"parent": "97"
+		},
+		{
+			"id": "97C",
+			"page": 295,
+			"title": "Recyclepercentages van een aantal metalen",
+			"parent": "97",
+			"terms": ["Recyclepercentages van metalen", "Recycling van metalen"]
+		},
+		{
+			"id": "97D",
+			"page": 296,
+			"title": "Impact productie metalen op klimaatverandering",
+			"parent": "97"
+		},
+		{
+			"id": "97E",
+			"page": 297,
+			"title": "Impact productie metalen op terrestrische verzuring",
+			"parent": "97"
+		},
+		{
+			"id": "97F",
+			"page": 298,
+			"title": "Impact productie metalen op zoetwatereutrofiëring",
+			"parent": "97",
+			"terms": ["Eutrofiëring"]
+		},
+		{
+			"id": "97G",
+			"page": 299,
+			"title": "Impact productie metalen op menselijke gezondheid",
+			"parent": "97",
+			"terms": ["Gezondheidseffecten van de productie van metalen"]
+		},
+		{
+			"id": "97H",
+			"page": 300,
+			"title": "Impact productie bouwmaterialen",
+			"parent": "97",
+			"terms": ["Klimaatverandering"]
+		},
+		{
+			"id": "98",
+			"page": 313,
+			"title": "Molaire massa's van veel gebruikte stoffen",
+			"subject": "algemeen",
+			"terms": ["Molaire massa van stoffen"]
+		},
+		{
+			"id": "99",
+			"page": 314,
+			"title": "Periodiek systeem der elementen",
+			"subject": "algemeen",
+			"terms": [
+				"Relatieve atoommassa",
+				"Atoomnummer",
+				"Elektronenconfiguratie",
+				"Gegevens van elementen",
+				"Symbool van elementen",
+				"Massagetal",
+				"Orbitalen",
+				"Oxidatiegetal",
+				"Periodiek systeem van de elementen",
+				"Symbolen van elementen",
+				"Transuranen"
+			]
+		},
+		{
+			"id": "100",
+			"page": 316,
+			"title": "Afstandschaal in de natuurwetenschappen",
+			"subject": "algemeen",
+			"terms": [
+				"Afstand",
+				"Big bang",
+				"Oerknal",
+				"Biologische afmetingen",
+				"Lengte",
+				"Machten van 10",
+				"Orde van grootte",
+				"Lengteschaal",
+				"Machten van tien"
+			]
+		}
+	]
 }
