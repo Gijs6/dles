@@ -102,10 +102,6 @@ a {
 	outline-offset: 2px;
 }
 
-.tabular {
-	font-variant-numeric: tabular-nums;
-}
-
 .button {
 	display: inline-flex;
 	align-items: center;

@@ -32,7 +32,7 @@
 </script>
 
 <div class="countdown">
-	<output class="countdown__value tabular" role="timer" aria-live="off" aria-labelledby={id}
+	<output class="countdown__value" role="timer" aria-live="off" aria-labelledby={id}
 		>{text}</output
 	>
 	<span class="countdown__label" {id}>{label}</span>

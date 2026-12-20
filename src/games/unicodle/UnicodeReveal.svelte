@@ -50,7 +50,7 @@
 	<dl class="unicode-reveal__facts">
 		{#each rows as [label, value] (label)}
 			<dt class="unicode-reveal__term">{label}</dt>
-			<dd class="unicode-reveal__value tabular">{value}</dd>
+			<dd class="unicode-reveal__value">{value}</dd>
 		{/each}
 	</dl>
 	<div class="unicode-reveal__actions">

@@ -51,10 +51,10 @@
 	<ol class="stats-view__bars">
 		{#each stats.buckets as bucket (bucket.label)}
 			<li class="stats-view__row">
-				<span class="stats-view__label tabular">{bucket.label}</span>
+				<span class="stats-view__label">{bucket.label}</span>
 				<span class="stats-view__track">
 					<span
-						class="stats-view__bar tabular"
+						class="stats-view__bar"
 						class:stats-view__bar--miss={bucket.miss}
 						class:stats-view__bar--today={bucket.today}
 						style:width="{(bucket.count / peak) * 100}%">{bucket.count}</span

@@ -83,7 +83,7 @@
 <div class="review" style={themeVars(config)}>
 	<aside>
 		<h1>Crops nakijken</h1>
-		<p class="counts tabular">
+		<p class="counts">
 			{counts.approved} goed, {counts.rejected} afgekeurd, {counts.open} open
 		</p>
 		<select bind:value={filter}>
@@ -139,7 +139,7 @@
 				<span class="tool">
 					{edge}
 					<button type="button" onclick={() => nudge(edge, -STEP)}>−</button>
-					<span class="tabular">{entry.crop ? entry.crop[edge].toFixed(3) : '–'}</span>
+					<span>{entry.crop ? entry.crop[edge].toFixed(3) : '–'}</span>
 					<button type="button" onclick={() => nudge(edge, STEP)}>+</button>
 				</span>
 			{/each}
