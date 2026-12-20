@@ -147,7 +147,7 @@
 	{hero}
 	{status}
 	{action}
-	{left}
+	left={played.length ? left : undefined}
 	archive={puzzleHref(puzzle, `/${t.path.archive}`)}
 	stats={puzzle.key}
 />

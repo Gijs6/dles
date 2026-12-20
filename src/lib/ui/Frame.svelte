@@ -10,7 +10,8 @@
 		action,
 		left,
 		archive = null,
-		stats = null
+		stats = null,
+		wide = false
 	}: {
 		hero: Snippet;
 		stage?: Snippet;
@@ -19,12 +20,17 @@
 		left?: Snippet;
 		archive?: string | null;
 		stats?: string | null;
+		wide?: boolean;
 	} = $props();
 
 	const { game, t, href, openHelp, openStats } = useGame();
+
+	const play = $derived(!!(stage || status || action));
+	const split = $derived(play && !!left);
+	const roomy = $derived(split || wide);
 </script>
 
-<header class="frame__header">
+<header class="frame__header" class:frame__header--wide={roomy}>
 	<a class="frame__name" href={href('/')}>{game.name}</a>
 	<nav class="frame__nav" aria-label={t.options}>
 		<button
@@ -53,16 +59,22 @@
 	</nav>
 </header>
 
-<main class="frame__main">
+<main class="frame__main" class:frame__main--wide={roomy} class:frame__main--split={split}>
 	<div class="frame__hero">{@render hero()}</div>
-	{#if stage}
-		<div class="frame__stage">{@render stage()}</div>
+	{#if play}
+		<div class="frame__column">
+			{#if stage}
+				<div class="frame__stage">{@render stage()}</div>
+			{/if}
+			{@render status?.()}
+			{#if action}
+				<div class="frame__action">{@render action()}</div>
+			{/if}
+		</div>
 	{/if}
-	{@render status?.()}
-	{#if action}
-		<div class="frame__action">{@render action()}</div>
+	{#if left}
+		<div class="frame__column">{@render left()}</div>
 	{/if}
-	{@render left?.()}
 </main>
 
 <footer class="frame__footer">
@@ -129,11 +141,23 @@
 		}
 	}
 
+	.frame__header,
+	.frame__main {
+		--page: var(--wide);
+	}
+
 	.frame__main {
 		display: flex;
 		flex-direction: column;
 		gap: 12px;
 		padding: 0 12px;
+	}
+
+	.frame__column {
+		display: flex;
+		flex-direction: column;
+		gap: 12px;
+		min-width: 0;
 	}
 
 	.frame__hero {
@@ -165,7 +189,7 @@
 
 	@media (min-width: 768px) {
 		.frame__header {
-			margin: 16px max(12px, calc((100% - var(--wide) - 48px) / 2)) 0;
+			margin: 16px max(12px, calc((100% - var(--page) - 48px) / 2)) 0;
 			padding: 0 24px;
 		}
 
@@ -175,7 +199,7 @@
 
 		.frame__main {
 			gap: 16px;
-			padding: 0 max(24px, calc((100% - var(--wide)) / 2));
+			padding: 0 max(24px, calc((100% - var(--page)) / 2));
 		}
 
 		.frame__hero {
@@ -185,6 +209,36 @@
 
 		.frame__action {
 			padding: 18px 20px;
+		}
+	}
+
+	@media (min-width: 768px) {
+		.frame__column {
+			gap: 16px;
+		}
+	}
+
+	@media (min-width: 1100px) {
+		.frame__header--wide,
+		.frame__main--wide {
+			--page: var(--wider);
+		}
+
+		.frame__main--split {
+			display: grid;
+			grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+			align-items: start;
+			column-gap: 20px;
+			row-gap: 16px;
+		}
+
+		.frame__main--split .frame__hero {
+			grid-column: 1 / -1;
+		}
+
+		.frame__main--split .frame__column {
+			position: sticky;
+			top: 16px;
 		}
 	}
 </style>

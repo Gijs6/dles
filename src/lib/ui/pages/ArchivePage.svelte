@@ -67,75 +67,83 @@
 {/snippet}
 
 {#snippet left()}
-	{#each months as month (month.key)}
-		{@const title = formatDate(month.first, locale, { month: 'long', year: 'numeric' })}
-		<Card {title} extra={note}>
-			<table class="archive-page__calendar">
-				<caption class="visually-hidden">{title}</caption>
-				<thead>
-					<tr>
-						{#each t.weekdays as name (name)}
-							<th class="archive-page__weekday" scope="col">{name}</th>
-						{/each}
-					</tr>
-				</thead>
-				<tbody>
-					{#each weeks(month) as week, w (w)}
+	<div class="archive-page__months" class:archive-page__months--split={months.length > 1}>
+		{#each months as month (month.key)}
+			{@const title = formatDate(month.first, locale, { month: 'long', year: 'numeric' })}
+			<Card {title} extra={note}>
+				<table class="archive-page__calendar">
+					<caption class="visually-hidden">{title}</caption>
+					<thead>
 						<tr>
-							{#each week as date, d (d)}
-								<td class="archive-page__day">
-									{#if date}
-										{@const info = describe(date)}
-										<a
-											href={puzzleHref(puzzle, date === today ? '' : `/${t.path.day}/${date}`)}
-											class="archive-page__cell archive-page__cell--{info.cls}"
-											class:archive-page__cell--today={date === today}
-											aria-current={date === today ? 'date' : undefined}
-											aria-label={info.label}
-										>
-											<span class="archive-page__date" aria-hidden="true"
-												>{Number(date.slice(8))}</span
-											>
-											{#if info.mark}<span class="archive-page__mark" aria-hidden="true"
-													>{info.mark}</span
-												>{/if}
-										</a>
-									{/if}
-								</td>
+							{#each t.weekdays as name (name)}
+								<th class="archive-page__weekday" scope="col">{name}</th>
 							{/each}
 						</tr>
-					{/each}
-				</tbody>
-			</table>
-			<ul class="archive-page__legend">
-				<li class="archive-page__key">
-					<span class="archive-page__swatch archive-page__swatch--won" aria-hidden="true"></span>{t
-						.legend.won}
-				</li>
-				<li class="archive-page__key">
-					<span class="archive-page__swatch archive-page__swatch--late" aria-hidden="true"></span>{t
-						.legend.late}
-				</li>
-				<li class="archive-page__key">
-					<span class="archive-page__swatch archive-page__swatch--lost" aria-hidden="true"></span>{t
-						.legend.lost}
-				</li>
-				<li class="archive-page__key">
-					<span class="archive-page__swatch archive-page__swatch--playing" aria-hidden="true"
-					></span>{t.playing.toLowerCase()}
-				</li>
-			</ul>
-		</Card>
-	{/each}
+					</thead>
+					<tbody>
+						{#each weeks(month) as week, w (w)}
+							<tr>
+								{#each week as date, d (d)}
+									<td class="archive-page__day">
+										{#if date}
+											{@const info = describe(date)}
+											<a
+												href={puzzleHref(puzzle, date === today ? '' : `/${t.path.day}/${date}`)}
+												class="archive-page__cell archive-page__cell--{info.cls}"
+												class:archive-page__cell--today={date === today}
+												aria-current={date === today ? 'date' : undefined}
+												aria-label={info.label}
+											>
+												<span class="archive-page__date" aria-hidden="true"
+													>{Number(date.slice(8))}</span
+												>
+												{#if info.mark}<span class="archive-page__mark" aria-hidden="true"
+														>{info.mark}</span
+													>{/if}
+											</a>
+										{/if}
+									</td>
+								{/each}
+							</tr>
+						{/each}
+					</tbody>
+				</table>
+				<ul class="archive-page__legend">
+					<li class="archive-page__key">
+						<span class="archive-page__swatch archive-page__swatch--won" aria-hidden="true"
+						></span>{t.legend.won}
+					</li>
+					<li class="archive-page__key">
+						<span class="archive-page__swatch archive-page__swatch--late" aria-hidden="true"
+						></span>{t.legend.late}
+					</li>
+					<li class="archive-page__key">
+						<span class="archive-page__swatch archive-page__swatch--lost" aria-hidden="true"
+						></span>{t.legend.lost}
+					</li>
+					<li class="archive-page__key">
+						<span class="archive-page__swatch archive-page__swatch--playing" aria-hidden="true"
+						></span>{t.playing.toLowerCase()}
+					</li>
+				</ul>
+			</Card>
+		{/each}
+	</div>
 {/snippet}
 
-<Frame {hero} {left} stats={puzzle.key} />
+<Frame {hero} {left} stats={puzzle.key} wide={months.length > 1} />
 
 <style>
 	.archive-page__hero {
 		display: flex;
 		flex-direction: column;
 		gap: 6px;
+	}
+
+	.archive-page__months {
+		display: grid;
+		gap: 12px;
+		align-items: start;
 	}
 
 	.archive-page__label {
@@ -285,8 +293,14 @@
 	}
 
 	@media (min-width: 768px) {
-		.archive-page__calendar {
-			max-width: 532px;
+		.archive-page__months {
+			gap: 16px;
+		}
+	}
+
+	@media (min-width: 1100px) {
+		.archive-page__months--split {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
 		}
 	}
 </style>

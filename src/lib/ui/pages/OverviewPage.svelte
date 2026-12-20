@@ -99,7 +99,7 @@
 	</ul>
 {/snippet}
 
-<Frame {hero} {left} stats={null} />
+<Frame {hero} {left} stats={null} wide />
 
 <style>
 	.overview-page__hero {
