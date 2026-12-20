@@ -3,6 +3,8 @@ node_modules
 build
 .cache
 .data
+.binas
+binas.pdf
 .env
 VERSION
 vite.config.ts.timestamp-*

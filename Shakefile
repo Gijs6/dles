@@ -2,6 +2,7 @@
 
 setup() {
   i:npm_install
+  command -v pdfimages >/dev/null || _shake_err "missing: pdfimages (poppler)"
 }
 
 serve() {
@@ -25,11 +26,13 @@ data() {
   case "${1:-}" in
     stations) npm run data:stations ;;
     unicodle) npm run data:unicodle ;;
-    *) _shake_err "usage: shake $TARGET <stations|unicodle>" ;;
+    binasdle) npm run data:binasdle ;;
+    *) _shake_err "usage: shake $TARGET <stations|unicodle|binasdle>" ;;
   esac
 }
 
 deploy() {
+  [ -f binas.pdf ] || _shake_err "binas.pdf is missing"
   test || _shake_err "tests failed"
   i:version
   lift deploy dles && echo "Deployed dles"

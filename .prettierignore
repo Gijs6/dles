@@ -2,5 +2,7 @@ package-lock.json
 **/.svelte-kit
 **/build
 .data
+.binas
 src/data/unicodle
 src/data/*.json
+src/data/binasdle/book.json

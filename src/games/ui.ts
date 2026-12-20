@@ -4,6 +4,7 @@ import inwonerdle from './inwonerdle/ui.ts';
 import reizigerdle from './reizigerdle/ui.ts';
 import reistijdle from './reistijdle/ui.ts';
 import unicodle from './unicodle/ui.ts';
+import binasdle from './binasdle/ui.ts';
 
 export const UI: Record<string, GameUi> = {
 	gemeentle,
@@ -11,4 +12,5 @@ export const UI: Record<string, GameUi> = {
 	reizigerdle,
 	reistijdle,
 	unicodle,
+	binasdle
 };

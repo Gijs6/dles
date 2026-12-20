@@ -4,6 +4,7 @@ import inwonerdle from './inwonerdle/config.ts';
 import reizigerdle from './reizigerdle/config.ts';
 import reistijdle from './reistijdle/config.ts';
 import unicodle from './unicodle/config.ts';
+import binasdle from './binasdle/config.ts';
 
 export const GAMES: GameConfig[] = [
 	gemeentle,
@@ -11,6 +12,7 @@ export const GAMES: GameConfig[] = [
 	reizigerdle,
 	reistijdle,
 	unicodle,
+	binasdle
 ];
 
 export function findGame(id: string): GameConfig | undefined {

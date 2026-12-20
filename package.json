@@ -14,6 +14,7 @@
 		"format": "prettier --write .",
 		"data:stations": "node scripts/stations.ts",
 		"data:unicodle": "node scripts/unicodle.ts",
+		"data:binasdle": "node scripts/binasdle.ts propose && node scripts/binasdle.ts cut",
 		"check:gemeenten": "node scripts/check-gemeenten.ts"
 	},
 	"devDependencies": {
