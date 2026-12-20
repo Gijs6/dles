@@ -1,8 +1,10 @@
 import type { GameUi } from '#lib/ui/context.ts';
 import gemeentle from './gemeentle/ui.ts';
 import inwonerdle from './inwonerdle/ui.ts';
+import reizigerdle from './reizigerdle/ui.ts';
 
 export const UI: Record<string, GameUi> = {
 	gemeentle,
 	inwonerdle,
+	reizigerdle,
 };
