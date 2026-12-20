@@ -20,6 +20,7 @@ export interface Station {
 	lat: number;
 	lon: number;
 	reizigers: number;
+	class: number;
 }
 
 export const gemeenten: Gemeente[] = Object.entries(
