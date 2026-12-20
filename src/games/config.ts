@@ -1,8 +1,10 @@
 import type { GameConfig } from '#lib/config.ts';
 import gemeentle from './gemeentle/config.ts';
+import inwonerdle from './inwonerdle/config.ts';
 
 export const GAMES: GameConfig[] = [
 	gemeentle,
+	inwonerdle,
 ];
 
 export function findGame(id: string): GameConfig | undefined {
