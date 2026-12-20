@@ -2,11 +2,13 @@ import type { GameConfig } from '#lib/config.ts';
 import gemeentle from './gemeentle/config.ts';
 import inwonerdle from './inwonerdle/config.ts';
 import reizigerdle from './reizigerdle/config.ts';
+import reistijdle from './reistijdle/config.ts';
 
 export const GAMES: GameConfig[] = [
 	gemeentle,
 	inwonerdle,
 	reizigerdle,
+	reistijdle,
 ];
 
 export function findGame(id: string): GameConfig | undefined {

@@ -10,5 +10,9 @@ export const variables = defineEnvVars({
 	DATA_DIR: {
 		schema: optional,
 		description: 'Writable folder with one subfolder per game for caches (default .data).'
+	},
+	NS_API_KEY: {
+		schema: optional,
+		description: 'Key for the NS Reisinformatie API, used by the Reistijdle warmer.'
 	}
 });
