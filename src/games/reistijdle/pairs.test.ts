@@ -22,9 +22,7 @@ describe('pairsFor', () => {
 
 	it('is stable per day and differs between days', () => {
 		expect(pairsFor('seed', EPOCH, list)).toEqual(pairsFor('seed', EPOCH, list));
-		expect(pairsFor('seed', EPOCH, list)).not.toEqual(
-			pairsFor('seed', addDays(EPOCH, 1), list)
-		);
+		expect(pairsFor('seed', EPOCH, list)).not.toEqual(pairsFor('seed', addDays(EPOCH, 1), list));
 	});
 
 	it('goes from well-known to obscure stations, one tier per ride', () => {
